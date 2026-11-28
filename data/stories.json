@@ -1,6 +1,116 @@
 {
- "updated": "2026-11-28T16:53:41.957289+00:00",
+ "updated": "2026-11-28T23:41:43.297071+00:00",
  "stories": [
+  {
+   "id": "1cd49b99b243",
+   "headline": "Spain holds snap election that could bring far‑right Vox to power for first time since Franco",
+   "summary": "Spain is holding a snap general election, with the ruling Socialist party facing a possible coalition that includes the far‑right Vox party. A victory for Vox would mark the first time the far right could govern since the country’s transition to democracy, potentially reshaping domestic policies and Spain’s role in the EU.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "Europe"
+   ],
+   "inside": "Spanish citizens will decide whether a far‑right party joins the government, which could alter policies on the economy, immigration, social rights and public services, directly affecting everyday life.",
+   "beyond": "A far‑right government in Spain could influence EU policy coordination, affect relations with neighboring European countries, and embolden similar movements across the continent.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Spain to vote in election that could put far right in power for first time since Franco",
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+    }
+   ],
+   "published": "2026-11-28T11:00:39+00:00",
+   "updated": "2026-11-28T23:41:43.297071+00:00"
+  },
+  {
+   "id": "3842ecb85184",
+   "headline": "Explosion at Afghan school kills 10 and injures 110 children",
+   "summary": "A blast that originated at a nearby mining explosives depot detonated at a primary and middle school in Kunar province, Afghanistan, killing 10 people and wounding 110, most of them children. Officials blame negligence at the depot for the tragedy.",
+   "country": "Afghanistan",
+   "regions": [
+    "Pakistan",
+    "Central Asia"
+   ],
+   "inside": "Families in Kunar lost children and many more were injured, prompting school closures and a wave of grief and fear throughout the local community.",
+   "beyond": "The incident raises security concerns for neighboring Pakistan and may affect regional humanitarian aid and education assistance programs.",
+   "category": "Politics & law",
+   "importance": 60,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5ee73f794a40b201b3e3190b20319b3a",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+     "name": "The Guardian",
+     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+    }
+   ],
+   "published": "2026-11-28T11:32:37+00:00",
+   "updated": "2026-11-28T23:41:43.297071+00:00"
+  },
+  {
+   "id": "b33ea9f735a0",
+   "headline": "US, Mexico and Bolivia lose measles elimination status as global deaths hit historic low",
+   "summary": "The World Health Organization reports that worldwide measles deaths have fallen to a historic low, but the United States, Mexico and Bolivia have each lost their measles elimination status this month. The setback signals a resurgence of the disease in these nations and raises concerns about potential outbreaks and cross‑border transmission.",
+   "country": "United States",
+   "regions": [
+    "Mexico",
+    "Bolivia",
+    "Global"
+   ],
+   "inside": "People in the United States now face a higher risk of measles outbreaks, prompting renewed vaccination campaigns and possible public‑health restrictions.",
+   "beyond": "The loss of elimination status increases the chance of measles spreading to neighboring countries, especially Mexico and other nations in the Americas, affecting travel and regional health security.",
+   "category": "Health",
+   "importance": 65,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2025-WHO-measles-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+    }
+   ],
+   "published": "2026-11-27T12:00:00+00:00",
+   "updated": "2026-11-28T23:41:43.297071+00:00"
+  },
   {
    "id": "8310d666859d",
    "headline": "Israeli strike kills two Médecins Sans Frontières staff in Gaza clinic",
@@ -1722,117 +1832,6 @@
    ],
    "published": "2026-11-21T12:00:00+00:00",
    "updated": "2026-11-22T09:51:04.831124+00:00"
-  },
-  {
-   "id": "221cd0d83698",
-   "headline": "Mexican forces capture top cartel leader known as “El Chapo Isidro”",
-   "summary": "Mexican military special‑forces raided Sinaloa and arrested Fausto Isidro Meza Flores, a top drug‑trafficking boss on the FBI’s most‑wanted list. The arrest triggered gun battles and heightened violence in the region, and it is expected to influence U.S. drug‑enforcement efforts.",
-   "country": "Mexico",
-   "regions": [
-    "United States",
-    "Central America"
-   ],
-   "inside": "Residents of Sinaloa face increased security operations and a surge in violence as rival groups react to the power vacuum left by the arrest.",
-   "beyond": "The United States, which had listed the suspect among its most‑wanted fugitives, may see shifts in drug‑trafficking routes and a need for heightened border‑security measures.",
-   "category": "Politics & law",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://i.guim.co.uk/img/media/109833a4d1387ede241180856c6e37007aa8a6a3/264_354_897_717/master/897.jpg?width=140&quality=85&auto=format&fit=max&s=8e424ac24ad3eb43602b54fde7ef7bfb",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/21/alleged-mexican-drug-cartel-boss-el-chapo-isidro-meza-flores-arrested",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Who is El Chapo Isidro, the alleged cartel boss arrested in Mexico?",
-     "url": "https://www.aljazeera.com/news/2026/11/21/who-is-el-chapo-isidro-the-alleged-cartel-boss-arrested-in-mexico?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested in special forces raid",
-     "url": "https://www.theguardian.com/world/2026/nov/21/alleged-mexican-drug-cartel-boss-el-chapo-isidro-meza-flores-arrested"
-    },
-    {
-     "name": "NPR",
-     "title": "Mexico detains top cartel boss 'El Chapo Isidro,' setting off violence",
-     "url": "https://www.npr.org/2026/11/21/nx-s1-6049672/cartel-boss-el-chapo-isidro-detained"
-    }
-   ],
-   "published": "2026-11-21T16:03:16+00:00",
-   "updated": "2026-11-21T20:32:02.261159+00:00"
-  },
-  {
-   "id": "286cc01f5f7e",
-   "headline": "Russia launches large‑scale drone and missile barrage on Ukraine, killing at least nine",
-   "summary": "Russia fired more than 400 drones and 110 missiles across Ukraine, striking Kyiv and President Zelensky’s hometown. The attacks killed at least nine people and wounded dozens, highlighting the ongoing conflict and Ukraine’s push to join NATO.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "NATO"
-   ],
-   "inside": "The strikes caused civilian deaths, dozens of injuries, and widespread fear and disruption for residents of Kyiv and central Ukraine.",
-   "beyond": "The attacks heighten security concerns for neighboring states and NATO members, reinforcing the geopolitical tension surrounding Ukraine’s NATO aspirations.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/a1864982-e5d3-11f1-8806-1bac47ab2f5d/w:1024/p:16x9/EN-20261121-180653-181143-CS-01.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/russia-launches-ballistic-missile-attack-on-zelensky-s-hometown-in-central-ukraine",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Deadly attack in Kyiv as Russia launches barrage against Ukraine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/aje-onl-nf_deadly-attack-in-kyiv-as-russia-launches-barrage-211126?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Russia launches ballistic missile attack on Zelensky's hometown in central Ukraine",
-     "url": "https://www.france24.com/en/russia-launches-ballistic-missile-attack-on-zelensky-s-hometown-in-central-ukraine"
-    }
-   ],
-   "published": "2026-11-21T18:42:38+00:00",
-   "updated": "2026-11-21T20:32:02.261159+00:00"
-  },
-  {
-   "id": "fd52e88d6863",
-   "headline": "Widespread Gang Violence and Climate Shocks Leave Millions Hungry in Haiti",
-   "summary": "Persistent insecurity, armed gang violence, and economic instability have combined with climate shocks to severely impact Haiti's agricultural sector. As a consequence of failed harvests and displacement, millions of Haitians are currently unable to meet their basic food needs.",
-   "country": "Haiti",
-   "regions": [],
-   "inside": "Millions of residents face acute hunger and displacement, while farmers are forced to abandon homes and grapple with damaged harvests under the threat of armed gangs.",
-   "beyond": "",
-   "category": "Conflict",
-   "importance": 56,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 0,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-05-2024-UNICEF-Haiti-12.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168834"
-    }
-   ],
-   "published": "2026-11-21T12:00:00+00:00",
-   "updated": "2026-11-21T20:32:02.261159+00:00"
   }
  ]
 }
