@@ -1,6 +1,89 @@
 {
- "updated": "2026-11-28T23:41:43.297071+00:00",
+ "updated": "2026-11-29T07:29:20.862430+00:00",
  "stories": [
+  {
+   "id": "24e54fd9fa0b",
+   "headline": "Spain's election could shift EU policies on migration, defence and Gaza",
+   "summary": "Spain is holding a national election that may bring a conservative‑far‑right coalition to power. A loss for Prime Minister Pedro Sánchez could change Madrid’s stance on migration, defence cooperation and the war in Gaza, with implications for the wider European Union.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "Gaza",
+    "Middle East"
+   ],
+   "inside": "The election will decide which party governs Spain, influencing domestic policies on migration, security, the economy and social services that affect all Spaniards.",
+   "beyond": "A right‑leaning government could alter EU‑wide migration rules, defence coordination and the EU’s diplomatic position on the Gaza conflict, affecting other European states and the broader Middle‑East region.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/4f9f20ae-ebb8-11f1-a2c8-1991d4929b54/w:1024/p:16x9/2026-11-28T203834Z-1525824542-RC24XOAQTLVU-RTRMADP-3-SPAIN-ELECTION.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+   "sources": [
+    {
+     "name": "DW",
+     "title": "As Spain votes, what could change for Europe?",
+     "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "France 24",
+     "title": "Spain votes in election that could see far-right Vox enter government",
+     "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+    }
+   ],
+   "published": "2026-11-28T11:24:00+00:00",
+   "updated": "2026-11-29T07:29:20.862430+00:00"
+  },
+  {
+   "id": "ce8a6cac762f",
+   "headline": "France and seven other nations urge Palestinian Authority to hold elections by early 2027",
+   "summary": "France, the United Kingdom, Canada and five other European countries have called on the Palestinian Authority to schedule its postponed parliamentary and presidential elections for the first quarter of 2027, rather than the September date set by President Mahmoud Abbas. The statement links continued international support for the PA to progress on democratic reforms.",
+   "country": "Palestine",
+   "regions": [
+    "France",
+    "United Kingdom",
+    "Canada",
+    "Germany",
+    "Netherlands",
+    "Sweden",
+    "Denmark",
+    "Italy"
+   ],
+   "inside": "Palestinians would be urged to vote earlier, potentially reshaping the political landscape of the West Bank and Gaza and affecting governance, public services, and civil rights.",
+   "beyond": "The pressure from Western governments could influence regional diplomatic dynamics, affect Israel‑Palestine relations, and signal broader international expectations for democratic processes in the Middle East.",
+   "category": "Politics & law",
+   "importance": 51,
+   "confidence": 8,
+   "scores": {
+    "scale": 5,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 4
+   },
+   "image": "https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "France and seven other countries call for Palestinian elections in early 2027",
+     "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eight European countries call on Palestinian Authority to hold elections",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
+    }
+   ],
+   "published": "2026-11-28T20:04:16+00:00",
+   "updated": "2026-11-29T07:29:20.862430+00:00"
+  },
   {
    "id": "1cd49b99b243",
    "headline": "Spain holds snap election that could bring far‑right Vox to power for first time since Franco",
