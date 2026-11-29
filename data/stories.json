@@ -1,6 +1,95 @@
 {
- "updated": "2026-11-29T07:29:20.862430+00:00",
+ "updated": "2026-11-29T16:56:56.576227+00:00",
  "stories": [
+  {
+   "id": "2ecc9aa2f571",
+   "headline": "Israeli leaders meet to negotiate a national unity government",
+   "summary": "Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government after the recent election left no clear majority. The talks focus on power‑sharing arrangements that could end the political deadlock and shape Israel's domestic and foreign policies.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "Israelis face continued political uncertainty; a unity government could restore stable governance, affect economic policy and security decisions that impact daily life.",
+   "beyond": "Regional actors and the United States monitor the outcome, as Israel's leadership influences the Israeli‑Palestinian conflict and broader Middle‑East stability.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/cfabf1aa-ebef-11f1-976c-81bc2b1dcd65/w:1024/p:16x9/2026-11-23T132900Z-496643064-RC2PTOACXLRR-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+    },
+    {
+     "name": "France 24",
+     "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+     "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+    }
+   ],
+   "published": "2026-11-29T11:46:08+00:00",
+   "updated": "2026-11-29T16:56:56.576227+00:00"
+  },
+  {
+   "id": "c82c4e782f39",
+   "headline": "Spain holds snap election as Prime Minister Pedro Sanchez votes",
+   "summary": "Spanish Prime Minister Pedro Sanchez cast his ballot in a snap parliamentary election that could determine whether he remains in power. The vote is being watched closely both within Spain and across Europe as it may reshape the country's political direction.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "Portugal",
+    "France",
+    "Italy"
+   ],
+   "inside": "Spanish voters are heading to the polls, and the election outcome will directly shape domestic policies, the economy, and civil rights under the next government.",
+   "beyond": "The result could shift the balance of power within the EU, affecting coalition building, policy priorities, and Spain's influence on European decisions, which in turn may impact neighboring countries.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/e400c560-ebe8-11f1-8183-77d069279b82/w:1024/p:16x9/EN-20261129-100758-101212-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Spain votes in snap election: PM Sanchez fights to stay in power",
+     "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power"
+    }
+   ],
+   "published": "2026-11-29T12:15:03+00:00",
+   "updated": "2026-11-29T16:56:56.576227+00:00"
+  },
   {
    "id": "24e54fd9fa0b",
    "headline": "Spain's election could shift EU policies on migration, defence and Gaza",
@@ -1847,74 +1936,6 @@
    ],
    "published": "2026-11-22T12:00:00+00:00",
    "updated": "2026-11-22T17:50:02.520485+00:00"
-  },
-  {
-   "id": "f908da6e29c9",
-   "headline": "South Korean education minister resigns amid AI‑assisted exam cheating scandal",
-   "summary": "South Korea's education minister stepped down after a scandal involving AI‑driven cheating during the nation’s crucial university entrance exams. The incident exposed gaps in exam security and prompted emergency measures that caused widespread disruption.",
-   "country": "South Korea",
-   "regions": [],
-   "inside": "Students and their families face uncertainty over exam fairness and future university placements, while schools scramble to tighten security and restore confidence.",
-   "beyond": "The scandal may prompt other countries to review their own exam security protocols, but direct effects remain limited.",
-   "category": "Politics & law",
-   "importance": 52,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 2,
-    "durability": 5
-   },
-   "image": "https://i.guim.co.uk/img/media/3d9052371f434580f71c25a962110e47f2e6a076/605_0_6228_4986/master/6228.jpg?width=140&quality=85&auto=format&fit=max&s=b27cbf562e91080e6b506b93ff0b44c3",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "South Korea education minister resigns after AI cheating scandal engulfs university exams",
-     "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
-    },
-    {
-     "name": "BBC News",
-     "title": "South Korea education minister resigns over exam cheating scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-22T05:04:39+00:00",
-   "updated": "2026-11-22T09:51:04.831124+00:00"
-  },
-  {
-   "id": "af765c390991",
-   "headline": "Midwife flees as fighting intensifies in Yemen, leaving clinic destroyed",
-   "summary": "Escalating fighting around Taiz in southwestern Yemen forced midwife Anisa Fadhl to abandon her home and clinic, which were later looted and destroyed. The loss of maternal health services underscores the dire humanitarian situation for pregnant women in the war zone.",
-   "country": "Yemen",
-   "regions": [
-    "Saudi Arabia",
-    "Oman"
-   ],
-   "inside": "Yemeni residents, especially pregnant women, lose access to essential maternity care as clinics are destroyed and health workers flee, exposing them to life‑threatening conditions.",
-   "beyond": "The conflict drives displacement and refugee flows into neighboring Saudi Arabia and Oman, increasing regional humanitarian burdens and security concerns.",
-   "category": "Conflict",
-   "importance": 76,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 4,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168851",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168851"
-    }
-   ],
-   "published": "2026-11-21T12:00:00+00:00",
-   "updated": "2026-11-22T09:51:04.831124+00:00"
   }
  ]
 }
