@@ -1,6 +1,201 @@
 {
- "updated": "2026-11-30T00:17:25.978209+00:00",
+ "updated": "2026-11-30T11:36:09.324136+00:00",
  "stories": [
+  {
+   "id": "cbab9c1becb1",
+   "headline": "North Korean leader Kim Jong-un to make state visit to China at Xi's invitation",
+   "summary": "Kim Jong-un will travel to China for his first official state visit, invited by President Xi Jinping, to deepen bilateral cooperation. The meeting is expected to have implications for regional security and could influence US‑North Korea diplomatic dynamics.",
+   "country": "North Korea",
+   "regions": [
+    "China",
+    "United States",
+    "South Korea",
+    "Japan",
+    "East Asia"
+   ],
+   "inside": "North Koreans could see increased economic or political support from China, potentially easing some sanctions or providing aid, which would affect daily life and the regime's stability.",
+   "beyond": "The visit may shift the balance of US‑North Korea talks, raise security concerns in South Korea and Japan, and signal China's role in regional geopolitics.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/c14eae5a-cfc9-11f1-9f80-4b25c96ec90e/w:1024/p:16x9/2026-10-24T062102Z-944458173-RC299OAVSF6R-RTRMADP-3-CHINA-NORTHKOREA.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "North Korea’s Kim to meet with Xi on first official state visit to China",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+    },
+    {
+     "name": "NPR",
+     "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+    },
+    {
+     "name": "BBC News",
+     "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+     "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+    },
+    {
+     "name": "BBC News",
+     "title": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "published": "2026-11-30T02:28:04+00:00",
+   "updated": "2026-11-30T11:36:09.324136+00:00"
+  },
+  {
+   "id": "b02b0abd11a9",
+   "headline": "Spain's conservatives win election and must rely on far‑right parties to form a government",
+   "summary": "The centre‑right People's Party secured a parliamentary majority in Spain but fell short of an absolute majority, requiring the support of the far‑right Vox party to govern. The outcome marks the first time since the Franco era that a far‑right party could influence national policy, raising concerns about shifts in immigration, social and economic policies. Coalition talks are expected to begin soon, with implications for Spain's domestic agenda and its stance within the EU.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "Portugal",
+    "France"
+   ],
+   "inside": "Spanish citizens may see changes to immigration rules, social legislation and public services as the new government balances the People's Party agenda with Vox's far‑right demands.",
+   "beyond": "The coalition could push the EU toward tighter immigration controls and inspire similar right‑wing alliances in other European nations, affecting cross‑border migration and political dynamics.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/efde91b0-ec9b-11f1-b1a0-f9cf020caef6/w:1024/p:16x9/EN-20261130-080416-081058-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Spain's conservative party wins, but will need far-right to govern",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Spain’s far right is triumphant, but the left is not defeated",
+     "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
+     "url": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco"
+    },
+    {
+     "name": "France 24",
+     "title": "Spain: Right and far right parties win legislative elections",
+     "url": "https://www.france24.com/en/video/20261130-spain-right-and-far-right-parties-win-legislative-elections"
+    },
+    {
+     "name": "France 24",
+     "title": "Coalition talks to begin as Spain's right-wing parties win elections",
+     "url": "https://www.france24.com/en/video/20261130-coalition-talks-to-begin-as-spain-s-right-wing-parties-win-elections"
+    },
+    {
+     "name": "France 24",
+     "title": "Spain’s Alberto Nunez Feijoo: The ‘moderate’ technocrat willing to do deals with far right",
+     "url": "https://www.france24.com/en/video/20261130-spain-s-alberto-nunez-feijoo-the-moderate-technocrat-willing-to-do-deals-with-far-right"
+    }
+   ],
+   "published": "2026-11-29T22:23:49+00:00",
+   "updated": "2026-11-30T11:36:09.324136+00:00"
+  },
+  {
+   "id": "e52c8d89507c",
+   "headline": "Former Philippine President Duterte Begins ICC Trial on Drug War Crimes",
+   "summary": "The International Criminal Court opened a trial in The Hague against former Philippine president Rodrigo Duterte, accusing him of crimes against humanity for his anti‑drug campaign that allegedly caused around 30,000 deaths. Duterte has pleaded not guilty and faces the possibility of life imprisonment if convicted.",
+   "country": "Philippines",
+   "regions": [
+    "Netherlands"
+   ],
+   "inside": "The trial addresses the alleged killings of tens of thousands of Filipinos, raising hopes for accountability and potentially influencing future domestic drug policies and justice for victims' families.",
+   "beyond": "The case sets a precedent for holding former heads of state accountable in an international court, signalling to other nations that alleged crimes against humanity may be subject to ICC jurisdiction.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/1e9ab09e-ec9f-11f1-8988-7f8fe5b7a3f8/w:1024/p:16x9/AP26334333685485.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Ex-Philippine leader Duterte goes on trial for crimes against humanity",
+     "url": "https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity"
+    }
+   ],
+   "published": "2026-11-30T03:09:22+00:00",
+   "updated": "2026-11-30T11:36:09.324136+00:00"
+  },
+  {
+   "id": "eadbefcc7e08",
+   "headline": "Young innovator tackles global water crisis from Baltimore to Tajikistan",
+   "summary": "The piece profiles Noemi Florea, who after witnessing communities in Baltimore without clean water, is developing solutions to address water scarcity worldwide. Her work spans from the United States to Tajikistan, underscoring the pervasive nature of the water crisis even in affluent nations.",
+   "country": "United States",
+   "regions": [
+    "Tajikistan",
+    "Global"
+   ],
+   "inside": "Residents in Baltimore and similar U.S. neighborhoods experience limited access to safe drinking water, affecting health and daily life.",
+   "beyond": "Florea's initiatives aim to bring affordable water technologies to Tajikistan and other countries, potentially improving water security across borders.",
+   "category": "Health",
+   "importance": 85,
+   "confidence": 6,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
+    }
+   ],
+   "published": "2026-11-29T12:00:00+00:00",
+   "updated": "2026-11-30T11:36:09.324136+00:00"
+  },
   {
    "id": "dec205c28471",
    "headline": "Spain's right‑wing parties win parliamentary majority, ending Sánchez's rule",
