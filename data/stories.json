@@ -1,6 +1,297 @@
 {
- "updated": "2026-11-29T16:56:56.576227+00:00",
+ "updated": "2026-11-30T00:17:25.978209+00:00",
  "stories": [
+  {
+   "id": "dec205c28471",
+   "headline": "Spain's right‑wing parties win parliamentary majority, ending Sánchez's rule",
+   "summary": "Spain's general election resulted in a coalition of the centre‑right People's Party and the far‑right Vox securing a parliamentary majority, ending eight years of socialist government under Pedro Sánchez. The outcome paves the way for the first participation of a far‑right party in a Spanish national government since the Franco era, with implications for domestic policy and Spain's role in the EU.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "France",
+    "Portugal"
+   ],
+   "inside": "The new right‑wing coalition will shape policies on the economy, social issues, and regional autonomy, directly influencing the daily lives of Spain's 47 million citizens.",
+   "beyond": "Spain's shift toward the right could affect EU decision‑making on migration, climate policy, and fiscal rules, and may influence political dynamics in neighboring countries such as France and Portugal.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/3de4f708-ec3f-11f1-8506-1991d4929b54/w:1024/p:16x9/2026-11-29T213156Z-834738592-RC2XXOAUWU6V-RTRMADP-3-SPAIN-ELECTION.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Spain election live: Sanchez concedes as right-wing parties win majority of seats",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Right, far-right parties set to win Spain’s elections",
+     "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+    }
+   ],
+   "published": "2026-11-29T16:40:41+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "d9303cb88aa8",
+   "headline": "Spain holds pivotal election with potential far‑right gains",
+   "summary": "Spain is conducting a crucial election that could see the far‑right make gains and possibly unseat Prime Minister Pedro Sánchez. The outcome will shape the country's political direction and may influence broader European politics.",
+   "country": "Spain",
+   "regions": [
+    "European Union",
+    "France",
+    "Portugal"
+   ],
+   "inside": "Spanish voters are deciding whether the left‑wing government stays in power, which will affect domestic policies on the economy, social rights, and public services.",
+   "beyond": "A shift toward the right could alter Spain's stance within the EU, affecting collective decisions on migration, climate policy, and regional security, and may influence neighboring countries' political calculations.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/193cfe30-ec32-11f1-8df8-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T194942Z-1847615930-RC2VXOAYAGNT-RTRMADP-3-SPAIN-ELECTION.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    },
+    {
+     "name": "France 24",
+     "title": "Spain vote count under way in election that could see right unseat Sanchez",
+     "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez"
+    }
+   ],
+   "published": "2026-11-29T09:38:16+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "1632ae82580d",
+   "headline": "Pakistan announces troop deployment to Saudi Arabia to reinforce defenses against Houthi attacks",
+   "summary": "Pakistan's military said it will send troops to Saudi Arabia to help strengthen the kingdom's defenses against attacks by Yemen's Iran‑backed Houthi rebels. The deployment signals deeper security cooperation in the Gulf and could shift the regional balance of power.",
+   "country": "Saudi Arabia",
+   "regions": [
+    "Pakistan",
+    "Yemen",
+    "Iran",
+    "Gulf Cooperation Council states"
+   ],
+   "inside": "Saudi residents may see an increased security presence and potentially reduced risk from Houthi missile and drone attacks as Pakistani troops bolster defenses.",
+   "beyond": "The move could heighten tensions with Iran and the Houthi movement, affecting neighboring Gulf states and drawing in broader international actors concerned with regional stability.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/85e46f50-ec19-11f1-ad48-f9cf020caef6/w:1024/p:16x9/EN-20261129-170914-171056-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+    },
+    {
+     "name": "France 24",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+     "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
+    }
+   ],
+   "published": "2026-11-29T11:29:44+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "6dead00c43de",
+   "headline": "Switzerland approves loosening of arms export rules, permitting sales to 36 Western nations",
+   "summary": "Swiss voters backed a referendum that relaxes the country's long‑standing neutrality‑based restrictions on arms exports. The new rules allow weapons to be sold to 36 Western countries even if those states are involved in armed conflict, marking a shift in Switzerland's traditional stance.",
+   "country": "Switzerland",
+   "regions": [
+    "Western Europe",
+    "North America",
+    "NATO member states"
+   ],
+   "inside": "The change could boost Switzerland's defence‑industry revenues but sparks domestic debate over abandoning the historic policy of strict neutrality.",
+   "beyond": "Armed forces in the 36 eligible Western countries may receive Swiss weapons, potentially influencing ongoing wars and altering regional security dynamics.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 5,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Switzerland votes to ease strict arms export rules",
+     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Switzerland votes to ease strict restrictions on arms exports",
+     "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+    }
+   ],
+   "published": "2026-11-29T14:09:46+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "605dbab21450",
+   "headline": "Greece's Crete sees massive migrant arrival as over 1,700 rescued or land",
+   "summary": "More than 1,000 migrants were rescued at sea and around 700 reached Crete in a 48‑hour period, overwhelming the island's reception facilities. The influx is described by Greece's migration minister as the most difficult arrival of the year, highlighting strains on local services and prompting broader EU migration concerns.",
+   "country": "Greece",
+   "regions": [
+    "European Union",
+    "Turkey",
+    "Mediterranean region"
+   ],
+   "inside": "Greek authorities and local communities on Crete are coping with overcrowded reception centers, stretched emergency services, and the need to provide shelter and basic care for the newly arrived migrants.",
+   "beyond": "The surge adds pressure on EU migration policy, may trigger increased cooperation or tension with neighboring countries such as Turkey, and could influence broader regional discussions on refugee flows across the Mediterranean.",
+   "category": "Migration",
+   "importance": 59,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/6dd32e8a-ec08-11f1-bf5d-1991d4929b54/w:1024/p:16x9/2026-11-29T114154Z-892825875-RC2MXOAQEIHK-RTRMADP-3-MIGRATION-GREECE.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
+     "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Over 1,000 migrants rescued off Greek coast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+    }
+   ],
+   "published": "2026-11-29T15:51:34+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "3f9754f52c8d",
+   "headline": "Israel greenlights pilot International Stabilization Force in Gaza to disarm Hamas",
+   "summary": "Israel's caretaker government approved a pilot deployment of the US‑backed International Stabilization Force into the Gaza Strip, aiming to disarm Hamas. The move follows a U.S.-brokered cease‑fire framework and marks the first entry of foreign troops into the territory.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories (Gaza)",
+    "United States",
+    "Egypt",
+    "Jordan",
+    "Lebanon"
+   ],
+   "inside": "Gaza residents will experience the presence of foreign troops, which could lead to security operations, displacement, and changes to daily life, while Israelis anticipate a reduction in Hamas capabilities.",
+   "beyond": "The deployment involves U.S.-backed forces and may shift regional power dynamics, affecting neighboring countries and international diplomatic relations.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+    }
+   ],
+   "published": "2026-11-29T21:15:54+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
+  {
+   "id": "878e919a6305",
+   "headline": "UN relief chief condemns Israeli strike that killed two MSF workers in Gaza clinic",
+   "summary": "UN Secretary‑General António Guterres expressed outrage after an Israeli airstrike hit a Médecins Sans Frontières clinic in Gaza City, killing two of its staff. The incident underscores the danger to humanitarian workers and the strain on health services amid the ongoing conflict.",
+   "country": "Palestinian territories",
+   "regions": [
+    "Israel",
+    "Middle East",
+    "International community"
+   ],
+   "inside": "Gaza residents face reduced access to medical care and heightened fear as the strike killed two aid workers, directly impacting families and the broader health system.",
+   "beyond": "The killing has drawn international condemnation, potentially affecting Israel's diplomatic relations and the delivery of humanitarian aid across the region.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+    }
+   ],
+   "published": "2026-11-29T12:00:00+00:00",
+   "updated": "2026-11-30T00:17:25.978209+00:00"
+  },
   {
    "id": "2ecc9aa2f571",
    "headline": "Israeli leaders meet to negotiate a national unity government",
@@ -1828,114 +2119,6 @@
    ],
    "published": "2026-11-23T12:00:00+00:00",
    "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "85c87ef6748c",
-   "headline": "Drone strikes damage homes and UN building in Khartoum, killing civilians",
-   "summary": "Drone attacks in Sudan's capital damaged residential buildings and a United Nations facility, with the Sudanese army blaming Ethiopia for the strikes. The Rapid Support Forces' drones also killed civilians, underscoring the intensifying aerial warfare in the four‑year conflict.",
-   "country": "Sudan",
-   "regions": [
-    "Ethiopia"
-   ],
-   "inside": "Residents of Khartoum have lost homes and face heightened danger as drone strikes kill civilians and damage civilian infrastructure.",
-   "beyond": "The accusation against Ethiopia could strain diplomatic ties and destabilize the broader Horn of Africa region.",
-   "category": "Conflict",
-   "importance": 76,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/1c5eb51c-e693-11f1-9b46-13439ca2fe89/w:1024/p:16x9/5b43f69bec605872bb956153617567218ceba021.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/africa/20261122-drone-strikes-hit-homes-and-un-building-in-sudan-s-khartoum",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Drone strikes hit homes and UN building in Sudan's Khartoum",
-     "url": "https://www.france24.com/en/africa/20261122-drone-strikes-hit-homes-and-un-building-in-sudan-s-khartoum"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Civilians killed in RSF drone strikes in Sudan",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/civilians-killed-in-rsf-drone-strikes-in-sudan?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-22T16:38:14+00:00",
-   "updated": "2026-11-22T23:36:42.203339+00:00"
-  },
-  {
-   "id": "a13ce2be8e70",
-   "headline": "COP31 climate summit ends without deal following rejection of draft text",
-   "summary": "The COP31 UN climate negotiations in Turkey concluded without an agreement after several participants rejected the final draft. The European Union, the United Kingdom, and developing allies opposed the text because it omitted any reference to fossil fuels following pushback from oil-producing nations.",
-   "country": "Global",
-   "regions": [
-    "Turkey",
-    "European Union",
-    "United Kingdom"
-   ],
-   "inside": "The failure to adopt a consensus text stalls international climate action and coordinated emission reduction goals across participating nations.",
-   "beyond": "Diplomatic rifts between oil-producing countries and a coalition comprising the EU, the UK, and developing nations have left future multilateral climate commitments in uncertainty.",
-   "category": "Climate & disasters",
-   "importance": 75,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/f4d171fdee03f0450e71d98657eea9f310f36fd9/435_0_3766_3014/master/3766.jpg?width=140&quality=85&auto=format&fit=max&s=1d4e5cb91f44ed77668a8862b38fa660",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Cop31 climate talks break down as key deal rejected",
-     "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "‘Disappointing’: Delegates react after COP31 climate talks end without deal",
-     "url": "https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-22T16:14:46+00:00",
-   "updated": "2026-11-22T17:50:02.520485+00:00"
-  },
-  {
-   "id": "0e71b2d3ffbf",
-   "headline": "COP31 ends without a climate agreement, UN chief stresses clear scientific consensus",
-   "summary": "The United Nations climate summit COP31 concluded without a new pact, as negotiators could not bridge divisions over fossil‑fuel policies. UN Secretary‑General António Guterres called the outcome a deeply disappointing setback despite clear scientific evidence of climate urgency.",
-   "country": "Global",
-   "regions": [
-    "All countries"
-   ],
-   "inside": "People worldwide continue to face heightened climate risks and uncertainty about future emissions reductions due to the lack of new commitments.",
-   "beyond": "The failure to reach a deal hampers international cooperation, influencing national climate policies, investment decisions, and diplomatic relations across nations.",
-   "category": "Climate & disasters",
-   "importance": 84,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_COP31-Close1.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168855",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168855"
-    }
-   ],
-   "published": "2026-11-22T12:00:00+00:00",
-   "updated": "2026-11-22T17:50:02.520485+00:00"
   }
  ]
 }
