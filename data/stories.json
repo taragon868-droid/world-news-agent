@@ -1,6 +1,304 @@
 {
- "updated": "2026-11-30T11:36:09.324136+00:00",
+ "updated": "2026-12-01T02:05:23.088698+00:00",
  "stories": [
+  {
+   "id": "6622dde81b54",
+   "headline": "Former Philippine President Rodrigo Duterte faces ICC trial for alleged crimes against humanity",
+   "summary": "The International Criminal Court in The Hague has begun hearing the case against former Philippine president Rodrigo Duterte, who is accused of crimes against humanity for his \"war on drugs\" campaign. Duterte has pleaded not guilty, marking the first time an Asian leader has been tried at the ICC. The trial raises questions about accountability for state‑led violence and could set a precedent for future prosecutions.",
+   "country": "Philippines",
+   "regions": [
+    "Netherlands (The Hague)",
+    "International Criminal Court member states",
+    "Asia"
+   ],
+   "inside": "Filipinos are directly affected as the trial revisits the deaths of thousands during Duterte's anti‑drug campaign, influencing public trust in institutions and potential reparations for victims' families.",
+   "beyond": "The case impacts other countries by reinforcing the ICC's jurisdiction over former heads of state, potentially deterring similar policies and shaping international human‑rights law.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+     "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+    }
+   ],
+   "published": "2026-11-30T02:00:50+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "a10bbfc0a969",
+   "headline": "UN condemns Myanmar airstrikes as Ebola death toll surpasses 6,000 in the Democratic Republic of Congo",
+   "summary": "The UN human rights chief denounced continued airstrikes by Myanmar's military despite a genocide ruling, while the Ebola outbreak in the Democratic Republic of Congo has killed over 6,000 people. Additional crises include a school blast in Afghanistan and attacks on Niger's soldiers.",
+   "country": "Myanmar",
+   "regions": [
+    "Democratic Republic of Congo",
+    "Afghanistan",
+    "Niger",
+    "Gambia"
+   ],
+   "inside": "Civilians in Myanmar are being targeted by military airstrikes, facing loss of life, injury, and displacement as the conflict escalates.",
+   "beyond": "The violence in Myanmar risks regional instability and refugee flows, while the Ebola outbreak threatens neighboring countries with potential cross‑border spread of the disease.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-11-2024-UNICEF-Myanmar.JPG/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168905"
+    },
+    {
+     "name": "France 24",
+     "title": "Ebola deaths in DR Congo top 6,000",
+     "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "a325daff1d84",
+   "headline": "Spanish Prime Minister Pedro Sánchez resigns as party leader after election defeat, opening path for right‑wing coalition",
+   "summary": "Pedro Sánchez stepped down as leader of Spain's Socialist Party following a snap election loss that gave the right‑wing People's Party a majority. The outcome may lead to a coalition with the anti‑immigration Vox party, reshaping Spain's domestic policies and its role in the EU.",
+   "country": "Spain",
+   "regions": [
+    "European Union"
+   ],
+   "inside": "Spanish citizens could see changes in economic policy, social reforms, and immigration rules as a new right‑wing government takes power.",
+   "beyond": "Spain's shift may influence EU budget negotiations, migration policy, and the broader balance of power within the European Union.",
+   "category": "Politics & law",
+   "importance": 65,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+    },
+    {
+     "name": "BBC News",
+     "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-11-30T15:19:59+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "b073a03c0e39",
+   "headline": "Israel approves first deployment of international peacekeepers to Gaza, briefed to US President",
+   "summary": "Israel has agreed to allow an international stabilization force to be deployed in Gaza as part of a US‑backed cease‑fire plan. US officials briefed President Trump on the development, marking a step toward implementing the cease‑fire despite ongoing disputes over Hamas disarmament.",
+   "country": "Israel",
+   "regions": [
+    "United States",
+    "Palestinian territories",
+    "Middle East"
+   ],
+   "inside": "Residents of Gaza could see foreign peacekeepers on the ground, which may reduce violence and alter daily security conditions.",
+   "beyond": "The deployment involves the United States and signals a shift in regional dynamics, potentially affecting neighboring countries and broader Middle‑East stability.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/dd1a9bc8-ecfa-11f1-8f0d-1991d4929b54/w:1024/p:16x9/AP26146232383911.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Board of Peace officials brief Trump on Gaza stabilization force",
+     "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+     "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
+    }
+   ],
+   "published": "2026-11-30T18:13:33+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "5d106cb73df3",
+   "headline": "Former Syrian general arrested in Lebanon on chemical weapons and crimes‑against‑humanity charges",
+   "summary": "Lebanon has detained Bassam al‑Hassan, a former senior Syrian military officer who oversaw Syria’s chemical weapons programme and is wanted for crimes against humanity, including the kidnapping of an American journalist. The arrest highlights Lebanon’s cooperation with international justice and could have repercussions for Syrian‑Lebanese relations and U.S. interests in the region.",
+   "country": "Lebanon",
+   "regions": [
+    "Syria",
+    "United States",
+    "Middle East"
+   ],
+   "inside": "Lebanese authorities’ arrest of al‑Hassan demonstrates the country’s willingness to act against high‑profile war‑crimes suspects, potentially affecting domestic security and the public’s perception of the justice system.",
+   "beyond": "The detention may pressure the Syrian regime over its chemical‑weapons program, satisfy U.S. calls for accountability for the kidnapping of journalist Austin Tice, and influence broader regional diplomatic dynamics.",
+   "category": "Politics & law",
+   "importance": 56,
+   "confidence": 9,
+   "scores": {
+    "scale": 4,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+    }
+   ],
+   "published": "2026-11-30T19:37:09+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "32c219dd5943",
+   "headline": "UN review of nuclear weapons ban treaty warns of rising nuclear risks",
+   "summary": "The first review conference of the Treaty on the Prohibition of Nuclear Weapons opened at UN headquarters, with Secretary‑General António Guterres saying nuclear dangers are increasing and urging all remaining states to ratify the pact. The meeting highlights global security concerns and the push for broader disarmament.",
+   "country": "Global",
+   "regions": [
+    "United States",
+    "Russia",
+    "China",
+    "North Korea",
+    "India",
+    "Pakistan"
+   ],
+   "inside": "People worldwide face the existential threat of nuclear weapons, and a stronger ban treaty could lower that risk and improve overall safety.",
+   "beyond": "The treaty’s progress influences nuclear‑armed states and international non‑proliferation regimes, shaping security policies and diplomatic relations across continents.",
+   "category": "Politics & law",
+   "importance": 94,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 10,
+    "cross_border": 10,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-03-2024-Bikini-Atoll-nuclear-test.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168903"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "5e802bbd1416",
+   "headline": "Israel clears first international troops to enter Gaza for disarmament amid ongoing conflict",
+   "summary": "Israel has permitted the first foreign troops to move into Gaza to disarm Hamas, but strikes continue and humanitarian aid remains limited, leaving over a million people living in winter tents. The deployment is tied to a stalled US‑brokered peace plan and could shape regional dynamics.",
+   "country": "Israel",
+   "regions": [
+    "Palestine (Gaza)",
+    "United States",
+    "United Nations",
+    "Egypt",
+    "Jordan",
+    "Lebanon"
+   ],
+   "inside": "Gaza residents face continued violence, restricted aid and harsh winter conditions as more than a million live in temporary shelters.",
+   "beyond": "The presence of international troops and the peace plan involve the US, UN and neighboring Middle‑East states, influencing regional security and diplomatic relations.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/16-09-2026_UNNews_Gaza_Collapsed_Building_Children.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
+  {
+   "id": "6558816ba1c0",
+   "headline": "WFP expands emergency food aid in southern Yemen amid rising conflict‑driven hunger",
+   "summary": "The United Nations World Food Programme is increasing food and nutrition assistance in three southern governorates of Yemen as intensified fighting drives up hunger and displacement. The boost aims to reach thousands of vulnerable families facing acute food insecurity.",
+   "country": "Yemen",
+   "regions": [],
+   "inside": "People in the three targeted governorates will receive additional food parcels and nutrition support, helping families coping with hunger and forced displacement caused by the conflict.",
+   "beyond": "The worsening humanitarian situation may prompt greater regional and international aid involvement and could affect neighboring stability, but direct impacts on other countries are limited.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/22-12-2021_WFP_Yemen-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168898"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T02:05:23.088698+00:00"
+  },
   {
    "id": "cbab9c1becb1",
    "headline": "North Korean leader Kim Jong-un to make state visit to China at Xi's invitation",
@@ -2044,276 +2342,6 @@
    ],
    "published": "2026-11-23T12:00:00+00:00",
    "updated": "2026-11-24T04:49:10.274018+00:00"
-  },
-  {
-   "id": "b5b81b0987c1",
-   "headline": "COP31 climate summit ends without agreement, first failure in 17 years",
-   "summary": "The UN climate summit COP31 in Antalya concluded without a binding pact, marking the first collapse of the conference in 17 years. Delegates could not resolve disputes over fossil‑fuel phase‑out and financing for vulnerable nations, leaving global climate‑action targets and funding uncertain.",
-   "country": "Global",
-   "regions": [
-    "Turkey",
-    "Australia",
-    "Africa",
-    "Asia",
-    "Latin America",
-    "Small Island Developing States"
-   ],
-   "inside": "In Turkey, the host nation faces diplomatic disappointment and potential economic repercussions from the lack of climate‑finance commitments and criticism over the summit’s outcome.",
-   "beyond": "The failure delays worldwide climate finance and emissions‑reduction commitments, worsening climate risks for vulnerable countries across Africa, Asia, Latin America and small island states.",
-   "category": "Climate & disasters",
-   "importance": 85,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4edf/live/0b9a5c60-e70e-11f1-a094-5fdc692f3e33.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "What's next after no deal at COP31 climate talks?",
-     "url": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Five takeaways from the failed climate talks COP31",
-     "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "COP31 has failed. The climate system is working as designed",
-     "url": "https://www.aljazeera.com/opinions/2026/11/23/cop31-has-failed-the-climate-system-is-working-as-designed?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Why did COP31 climate talks collapse without a deal?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/why-did-cop31-climate-talks-collapse-without-a-deal?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Cop31 collapses: why did climate talks fall apart? - The Latest",
-     "url": "https://www.theguardian.com/news/audio/2026/nov/23/cop31-collapses-why-did-climate-talks-fall-apart-the-latest"
-    }
-   ],
-   "published": "2026-11-23T05:34:39+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "84a71a80ed4c",
-   "headline": "India pledges $1.6 bn flood relief and infrastructure aid to Nepal as new prime minister seeks closer ties",
-   "summary": "India announced a $1.6 billion package for flood relief, port access and a new railway service for Nepal. Prime Minister Balendra Shah visited New Delhi, emphasizing economic cooperation while postponing contentious territorial issues.",
-   "country": "Nepal",
-   "regions": [
-    "India",
-    "South Asia"
-   ],
-   "inside": "The aid will fund reconstruction after deadly floods, improve transport links and boost trade, directly benefiting millions of Nepali citizens.",
-   "beyond": "India’s commitment deepens its strategic and economic influence in Nepal, affecting regional trade dynamics and diplomatic balances in South Asia.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25f9/live/8fa3a390-e71d-11f1-914b-6d226d813a52.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "India pledges $1.6bn to Nepal in reset of ties",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "DW",
-     "title": "Nepal's new PM eyes closer ties with India amid lingering disputes",
-     "url": "https://www.dw.com/en/nepal-s-new-pm-eyes-closer-ties-with-india-amid-lingering-disputes/a-80021769?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
-     "url": "https://www.aljazeera.com/news/2026/11/23/india-pledges-1-6bn-in-flood-relief-for-nepal?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-23T13:39:30+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "6e4fb4168ed0",
-   "headline": "UN chief decries failed COP31 talks, urges stronger climate action",
-   "summary": "Secretary‑General António Guterres expressed disappointment that the COP31 climate negotiations collapsed during his visit to Barbados. He called for tougher measures on fossil fuels, increased climate finance and greater support for vulnerable nations.",
-   "country": "Global",
-   "regions": [
-    "Barbados",
-    "Small island developing states",
-    "Developing countries"
-   ],
-   "inside": "People in Barbados see the UN leader highlighting their climate vulnerability and urging immediate action that could affect local policies and aid.",
-   "beyond": "The appeal is aimed at governments worldwide, seeking to shape emissions targets, finance flows and climate‑justice commitments that impact many nations.",
-   "category": "Climate & disasters",
-   "importance": 81,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_SG-Mottley-presser.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168856"
-    }
-   ],
-   "published": "2026-11-22T12:00:00+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "b6f8417c285e",
-   "headline": "UN chief calls for global AI safety framework amid warnings of historic power shift",
-   "summary": "UN Secretary‑General António Guterres urged member states to start discussions on a multilateral framework to manage AI risks, saying the technology is driving the biggest transfer of power in human history. He highlighted the need for coordinated safeguards to protect societies and economies worldwide.",
-   "country": "Global",
-   "regions": [],
-   "inside": "People around the world could be directly affected by AI‑related risks to privacy, employment, and safety, making international regulation relevant to their daily lives.",
-   "beyond": "A global AI safety framework would shape how nations develop, deploy, and regulate AI, influencing economic competitiveness and security across all countries.",
-   "category": "Technology",
-   "importance": 85,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/23-11-2026-Barbados-Guterres-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168861",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168861"
-    }
-   ],
-   "published": "2026-11-23T12:00:00+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "67d17308d9ce",
-   "headline": "UN Security Council discusses Russian attacks on Ukraine's power grid and Black Sea grain shipments",
-   "summary": "The UN Security Council convened to address Russian winter attacks on Ukraine's energy infrastructure that have left civilians without heat, power and water. It also examined strikes on Black Sea shipping that threaten the flow of Ukrainian grain to import‑dependent nations, raising global food‑security concerns.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Black Sea region",
-    "Egypt",
-    "Turkey",
-    "Middle East",
-    "Africa"
-   ],
-   "inside": "Ukrainian civilians are experiencing cold temperatures, power outages and water shortages as Russian attacks cripple the national power grid.",
-   "beyond": "Disruptions to Black Sea grain shipments endanger food supplies for countries that rely on Ukrainian exports, potentially causing shortages and price spikes worldwide.",
-   "category": "Conflict",
-   "importance": 86,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-UNHCR-Ukraine-winter.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168859"
-    }
-   ],
-   "published": "2026-11-23T12:00:00+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "963c8811d214",
-   "headline": "Fighting in DRC's Ituri Province Disrupts Ebola Response",
-   "summary": "Intense fighting near a hospital in Ituri province has forced WHO and other Ebola responders to take cover for more than a day, halting critical treatment and surveillance. The interruption raises the risk of the outbreak spreading and endangers both patients and health workers.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [
-    "Uganda",
-    "Rwanda",
-    "Burundi",
-    "South Sudan"
-   ],
-   "inside": "People in Ituri face reduced access to Ebola care, higher chances of infection, and delayed treatment as responders are unable to operate safely.",
-   "beyond": "Neighboring countries risk cross‑border transmission of Ebola and may need to strengthen their own surveillance and preparedness measures.",
-   "category": "Health",
-   "importance": 66,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-WHO-DRC-ebola.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168858"
-    }
-   ],
-   "published": "2026-11-23T12:00:00+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
-  },
-  {
-   "id": "786ea1605621",
-   "headline": "UN calls for investigation into attacks on Benghazi port and nearby waters",
-   "summary": "The United Nations Support Mission in Libya has urged an independent probe into recent attacks on Benghazi's port and offshore area. The mission highlighted concerns over security, civilian safety, and the disruption to a key economic hub.",
-   "country": "Libya",
-   "regions": [
-    "Mediterranean shipping lanes",
-    "Tunisia",
-    "Egypt"
-   ],
-   "inside": "Residents and workers in Benghazi face heightened safety risks and potential loss of jobs as port operations are disrupted.",
-   "beyond": "The attacks could impede regional maritime trade, prompting neighboring countries to reassess security measures for vessels transiting the eastern Mediterranean.",
-   "category": "Conflict",
-   "importance": 54,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 6,
-    "cross_border": 4,
-    "durability": 5
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-05-2022_OCHA_Libya.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Libya: UN mission urges probe into Benghazi port attacks",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168857"
-    }
-   ],
-   "published": "2026-11-23T12:00:00+00:00",
-   "updated": "2026-11-23T20:14:26.189494+00:00"
   }
  ]
 }
