@@ -1,6 +1,458 @@
 {
- "updated": "2026-12-01T02:05:23.088698+00:00",
+ "updated": "2026-12-01T19:18:07.557536+00:00",
  "stories": [
+  {
+   "id": "639ca606b864",
+   "headline": "UN says Israel may have committed war crimes and crimes against humanity in Lebanon",
+   "summary": "The UN Office of the High Commissioner for Human Rights says there are reasonable grounds to believe Israel committed war crimes and crimes against humanity during its March 2026 war in Lebanon, citing civilian killings and forced displacement. The report also notes Hezbollah's attacks could amount to war crimes and calls for accountability and the return of displaced Lebanese.",
+   "country": "Lebanon",
+   "regions": [
+    "Israel",
+    "Middle East"
+   ],
+   "inside": "Lebanese civilians have been killed, injured, and forced from their homes, creating a humanitarian crisis in the south of the country.",
+   "beyond": "The accusations increase regional tension, draw international scrutiny on Israel, and could affect diplomatic and security dynamics across the Middle East and beyond.",
+   "category": "Conflict",
+   "importance": 79,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/a7e71e72e3b43da49a949cfb54bf16092912b2ff/38_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=8e44e70bf938dbca01dfbaf392d31161",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+     "name": "The Guardian",
+     "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+    },
+    {
+     "name": "DW",
+     "title": "Israel might have committed war crimes in Lebanon — UN",
+     "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "UN News",
+     "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+    },
+    {
+     "name": "France 24",
+     "title": "UN says Israel likely committed war crimes in Lebanon",
+     "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "UN: Israel committed war crimes in Lebanon",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-01T10:38:36+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "b339af672eb3",
+   "headline": "Nvidia CEO Jensen Huang testifies before US Congress over alleged ties to Chinese spy",
+   "summary": "Nvidia chief Jensen Huang appeared before two congressional committees to answer questions about a reported relationship with a suspected Chinese intelligence operative and the possible national‑security implications for the United States. The hearing underscores growing US scrutiny of Chinese influence in the AI sector and could shape future policy toward Nvidia and the broader tech industry.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "global AI market"
+   ],
+   "inside": "US lawmakers are probing whether Nvidia’s leadership may have exposed sensitive AI technology to China, which could lead to regulatory actions, restrictions on exports, or impacts on the company’s stock and jobs.",
+   "beyond": "The case may heighten US‑China tensions, affect global supply chains for AI chips, and influence how other countries approach partnerships with Chinese tech entities.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/2fa729d6-ed98-11f1-90f3-f3f429403790/w:1024/p:16x9/EN-20261201-150209-150553-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Nvidia's Huang appears for questioning at US Congress",
+     "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-01T15:17:44+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "52b0a99c42f7",
+   "headline": "Former Philippine President Duterte faces ICC trial for alleged drug‑war crimes",
+   "summary": "Rodrigo Duterte, the Philippines' former president, has been brought before the International Criminal Court on charges of crimes against humanity linked to his anti‑drug campaign. The trial raises questions about accountability for state‑led violence and could set a precedent for future ICC prosecutions.",
+   "country": "Philippines",
+   "regions": [
+    "Netherlands (The Hague)",
+    "International community"
+   ],
+   "inside": "Filipinos may see the trial as a test of whether leaders can be held accountable for human‑rights abuses, influencing public trust in the justice system and future policy on drug enforcement.",
+   "beyond": "The case could influence how the ICC approaches similar allegations in other nations, affecting international norms on state conduct and potentially prompting other countries to face comparable scrutiny.",
+   "category": "Politics & law",
+   "importance": 79,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Can Duterte’s ICC trial set precedent for international justice?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/1/can-dutertes-icc-trial-set-a-precedent-for-international-justice?traffic_source=rss"
+    }
+   ],
+   "published": "2026-11-30T10:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "25c13d026234",
+   "headline": "Retired Israeli generals intervene as settler attacks on Palestinians and churches rise in West Bank",
+   "summary": "Retired Israeli generals are stepping in to protect Palestinians harvesting olives from a surge in West Bank settler violence, while recent attacks on churches have sparked global outrage. The incidents underscore escalating tensions and the involvement of former military figures in civilian protection.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "West Bank",
+    "Global"
+   ],
+   "inside": "Palestinian farmers face attacks and intimidation while working their olive groves, and retired Israeli generals are attempting to shield them from settler aggression.",
+   "beyond": "The attacks on Christian churches have drawn condemnation from the international community, influencing diplomatic discussions and relations with countries monitoring the Israeli‑Palestinian conflict.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5b9/live/7a1af270-ed7c-11f1-b51d-fbf7c298adc7.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israeli settler attacks on West Bank churches draw global outrage",
+     "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-01T06:12:20+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "ccc3fa4200c5",
+   "headline": "Houthi missile strike near Saudi border kills dozens of Yemeni soldiers",
+   "summary": "A Houthi missile attack near the Saudi Arabian border killed about 60 Yemeni soldiers and wounded more than 150, according to Yemeni military sources. The strike represents a sharp escalation in the fighting between the Iran‑backed Houthis and the Saudi‑supported Yemeni government. It raises the risk of broader regional confrontation.",
+   "country": "Yemen",
+   "regions": [
+    "Saudi Arabia"
+   ],
+   "inside": "The attack directly killed and injured Yemeni troops, weakening the government's military capacity and affecting the families of the soldiers.",
+   "beyond": "The strike heightens tensions with Saudi Arabia, its main security partner, and could destabilize the wider Gulf region, potentially impacting oil markets and regional security arrangements.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/a1a0c6574defdde3ca7536f425657c895d05a4e0/81_0_5215_4172/master/5215.jpg?width=140&quality=85&auto=format&fit=max&s=3b26260e7819c7f2e48a246678d495e7",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+     "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+    },
+    {
+     "name": "France 24",
+     "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+     "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"
+    }
+   ],
+   "published": "2026-12-01T12:40:28+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "a156ca07042c",
+   "headline": "Ford to close Cologne plant, ending over a century of car production in Germany",
+   "summary": "Ford announced it will shut its Cologne factory, ending more than 100 years of car manufacturing in Germany and cutting about 2,300 jobs. The move reflects weak demand, competition from Chinese manufacturers and challenges in the electric‑vehicle transition.",
+   "country": "Germany",
+   "regions": [
+    "United States",
+    "China",
+    "European Union"
+   ],
+   "inside": "Around 2,300 German workers will lose their jobs and the local supply chain and economy will feel the impact of the plant closure.",
+   "beyond": "The shutdown affects Ford's global operations, especially its US headquarters, and highlights competitive pressure from Chinese automakers, influencing broader trade and industry dynamics.",
+   "category": "Economy & trade",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 5,
+    "cross_border": 4,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/e582ac97106135f996ff8f9bf677f92cb6830181/17_1006_4944_3955/master/4944.jpg?width=140&quality=85&auto=format&fit=max&s=55489237a588c0fa626d2f64621c926f",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Ford to end car production in Germany after nearly a century",
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+    },
+    {
+     "name": "BBC News",
+     "title": "Ford to end car production in Germany after more than 100 years",
+     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-01T12:52:57+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "373c5a48c4ec",
+   "headline": "Extremist attacks on West Bank churches spark international condemnation",
+   "summary": "Israeli militants set fire to two churches and a monastery in the occupied West Bank, damaging religious sites and spray‑painting \"holy war\" graffiti. The attacks drew condemnation from the US envoy and prompted Italy to consider a boycott of settler products, underscoring rising tensions in the region.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "United States",
+    "Italy"
+   ],
+   "inside": "Palestinian residents of the West Bank saw their churches and a monastery damaged, raising fears for personal safety and religious freedom.",
+   "beyond": "The incident prompted diplomatic criticism from the United States and spurred Italy to weigh trade measures against Israeli settlement products, affecting international relations.",
+   "category": "Conflict",
+   "importance": 59,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+    }
+   ],
+   "published": "2026-12-01T13:46:27+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "8afb3ab581e5",
+   "headline": "UN warns funding cuts and discrimination threaten global effort to end AIDS by 2030",
+   "summary": "The United Nations says the world now has the science and tools to eradicate AIDS by 2030, but recent funding reductions, persistent inequality and discriminatory laws are jeopardising that goal. It calls on governments and donors to act urgently as World AIDS Day approaches.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People living with HIV worldwide risk losing access to life‑saving treatment and prevention services if funding and legal barriers are not addressed.",
+   "beyond": "Continued gaps in AIDS response can increase transmission across borders, strain health systems and undermine global public‑health security.",
+   "category": "Health",
+   "importance": 86,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 8,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/27-07-2026-UNICEF-Mali.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Access is key to ending AIDS, UN warns, in call to action",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168904"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "131dd211012e",
+   "headline": "UN report warns digital tools are expanding human trafficking worldwide",
+   "summary": "The UN Office on Drugs and Crime says artificial intelligence and other emerging technologies are giving traffickers new ways to recruit, control and profit from victims. The report calls this a new era of human trafficking that heightens risks for millions globally.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People are increasingly exposed to online recruitment, deception and exploitation as traffickers use AI‑driven platforms and digital services to lure and manage victims.",
+   "beyond": "The digital nature of these tactics enables traffickers to operate across borders, making the problem a transnational security and law‑enforcement challenge for many countries.",
+   "category": "Other",
+   "importance": 80,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168900"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "60044e7b0961",
+   "headline": "UN warns thousands of Ukrainian homes in occupied territories face illegal confiscation",
+   "summary": "UN human‑rights monitors say that thousands of Ukrainians who fled their homes during Russia's full‑scale invasion are now at risk of having their property seized in occupied regions. The alleged confiscations violate international law and threaten displaced families' rights and livelihoods.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Displaced Ukrainians risk losing ownership of their homes, facing legal uncertainty, loss of assets, and reduced ability to return after the conflict.",
+   "beyond": "The confiscations strain Russia‑Ukraine relations, draw international condemnation, and may influence diplomatic and legal actions by other states and multilateral bodies.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168897"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "4af3665b117e",
+   "headline": "UN says locating Syria’s 250,000 missing persons vital for peace and stability",
+   "summary": "The United Nations warns that around 250,000 people remain missing in Syria and that uncovering their fate is essential for the country’s reconciliation and stability. Resolving these disappearances is viewed as a cornerstone for addressing human‑rights abuses and advancing the peace process.",
+   "country": "Syria",
+   "regions": [
+    "Turkey",
+    "Iraq",
+    "Lebanon",
+    "Jordan"
+   ],
+   "inside": "Families of the missing live in prolonged uncertainty, hindering personal closure and broader social cohesion within Syria.",
+   "beyond": "Unresolved disappearances strain relations with neighboring states hosting Syrian refugees and complicate international humanitarian and legal efforts.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 4,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/06-05-2025-IIMP-%20Syria2.JPG/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168908"
+    }
+   ],
+   "published": "2026-12-01T12:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
+  {
+   "id": "614b564ebd1c",
+   "headline": "UN reports record 1.5 million internally displaced in Haiti, hundreds of thousands forcibly returned from abroad",
+   "summary": "The International Organization for Migration says Haiti now has about 1.5 million internally displaced people, the highest number ever recorded. In the same period more than 283,000 Haitians were forcibly returned from neighboring countries, underscoring a deepening humanitarian and migration crisis.",
+   "country": "Haiti",
+   "regions": [
+    "Dominican Republic"
+   ],
+   "inside": "Millions of Haitians have been forced to abandon their homes, facing loss of shelter, livelihoods, and access to basic services across the country.",
+   "beyond": "Neighbouring states, especially the Dominican Republic, are compelled to return large numbers of Haitian migrants, creating diplomatic and migration‑management challenges.",
+   "category": "Migration",
+   "importance": 81,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168907"
+    }
+   ],
+   "published": "2026-12-01T12:00:00+00:00",
+   "updated": "2026-12-01T19:18:07.557536+00:00"
+  },
   {
    "id": "6622dde81b54",
    "headline": "Former Philippine President Rodrigo Duterte faces ICC trial for alleged crimes against humanity",
@@ -1993,355 +2445,6 @@
    ],
    "published": "2026-11-24T12:00:00+00:00",
    "updated": "2026-11-25T02:30:39.393410+00:00"
-  },
-  {
-   "id": "444b8002985c",
-   "headline": "Israeli airstrike kills senior Hamas security chief and six others in Gaza",
-   "summary": "An Israeli airstrike in the Gaza Strip killed Brigadier General Naeem Abu Nahel, the head of Hamas' internal security service, along with six other people, including police officers and a teenager. The attack highlights the intensifying Israel‑Hamas conflict and raises concerns about further escalation in the region.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Egypt",
-    "Jordan",
-    "Lebanon"
-   ],
-   "inside": "Residents of Gaza face the loss of a senior security figure, additional civilian deaths, and heightened fear of continued air strikes, affecting daily safety and stability.",
-   "beyond": "The killing of a high‑ranking Hamas official may impact Israeli‑Hamas negotiations and could increase regional tensions, influencing neighboring countries that are closely monitoring the conflict.",
-   "category": "Conflict",
-   "importance": 74,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/627512ce-e802-11f1-ad6d-1991d4929b54/w:1024/p:16x9/000-D7J44LE.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261124-israeli-strikes-on-gaza-kill-senior-hamas-security-official-and-six-other-people-medics-say",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Israeli strikes on Gaza kill senior Hamas security official and six other people, medics say",
-     "url": "https://www.france24.com/en/middle-east/20261124-israeli-strikes-on-gaza-kill-senior-hamas-security-official-and-six-other-people-medics-say"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Israeli air strike kills senior Hamas security official in Gaza",
-     "url": "https://www.aljazeera.com/news/2026/11/24/israeli-air-strike-kills-senior-hamas-military-official-in-gaza?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Israeli air strike kills Hamas internal security chief in Gaza",
-     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-24T13:07:03+00:00",
-   "updated": "2026-11-24T17:46:42.916240+00:00"
-  },
-  {
-   "id": "ef4727089511",
-   "headline": "UN Security Council debates how AI and drones are reshaping modern warfare",
-   "summary": "The United Nations Security Council met to examine the growing role of artificial intelligence and unmanned drones in armed conflict, including their use in targeting and the spread of disinformation. Delegates discussed the need for new international rules to ensure conflict‑resolution mechanisms can keep pace with these technologies.",
-   "country": "Global",
-   "regions": [
-    "Conflict‑affected regions worldwide",
-    "All UN member states"
-   ],
-   "inside": "People living in war zones could face more precise, automated targeting and heightened exposure to AI‑driven disinformation, affecting their safety and civilian protection.",
-   "beyond": "Countries worldwide may need to revise legal frameworks, defense policies, and diplomatic strategies to address the security and ethical challenges posed by AI and drone warfare.",
-   "category": "Conflict",
-   "importance": 81,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/23-10-2026_UNISFA_Abyei_Pakistan_peacekeepers.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168866"
-    }
-   ],
-   "published": "2026-11-24T12:00:00+00:00",
-   "updated": "2026-11-24T17:46:42.916240+00:00"
-  },
-  {
-   "id": "f00997e2ed72",
-   "headline": "WHO and Ebola responders trapped in DRC hospital as fighting escalates",
-   "summary": "World Health Organization staff and Ebola response teams are stuck inside a hospital in Ituri province, Democratic Republic of the Congo, because of heavy fighting nearby. The situation worsens an already severe Ebola outbreak and raises concerns about violence against women and girls in the area.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [
-    "Uganda",
-    "Rwanda",
-    "Burundi",
-    "South Sudan",
-    "Central African Republic"
-   ],
-   "inside": "Health workers and patients are unable to receive or provide care, leaving the Ebola response crippled and exposing civilians to heightened disease risk and violence.",
-   "beyond": "The disruption could allow Ebola to spread across borders, threatening neighboring countries and adding to regional instability.",
-   "category": "Health",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168865",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168865"
-    }
-   ],
-   "published": "2026-11-24T12:00:00+00:00",
-   "updated": "2026-11-24T17:46:42.916240+00:00"
-  },
-  {
-   "id": "071a95eb87ef",
-   "headline": "UN chief urges Colombia to fully implement landmark peace accord",
-   "summary": "UN Secretary‑General António Guterres praised Colombia’s progress since the 2016 Final Peace Agreement that ended more than five decades of insurgency, but warned that the country must now fully implement the deal’s provisions. He called for renewed commitment to ensure lasting peace and stability.",
-   "country": "Colombia",
-   "regions": [
-    "Venezuela",
-    "Ecuador",
-    "Panama",
-    "Latin America"
-   ],
-   "inside": "Full implementation of the peace deal will affect millions of Colombians by improving security, land restitution, political participation and economic opportunities for former combatants and affected communities.",
-   "beyond": "A stable Colombia reduces the risk of armed groups crossing borders and curbs refugee flows, contributing to greater security and stability in neighboring countries and the broader region.",
-   "category": "Politics & law",
-   "importance": 66,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-12-2026_Colombia_Peace_VerificationMission.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168864"
-    }
-   ],
-   "published": "2026-11-24T12:00:00+00:00",
-   "updated": "2026-11-24T17:46:42.916240+00:00"
-  },
-  {
-   "id": "43e2508d6326",
-   "headline": "UN chief urges creation of a global AI safety framework within a year",
-   "summary": "Secretary‑General Antonio Guterres called on all nations at a summit in Barbados to agree on a worldwide framework for AI oversight within the next twelve months. He warned that without coordinated rules, the rapid growth of artificial intelligence could threaten humanity’s control over its own future.",
-   "country": "Global",
-   "regions": [],
-   "inside": "People around the world could be directly impacted by new AI regulations that shape how the technology is developed, deployed, and monitored, influencing jobs, privacy, and safety.",
-   "beyond": "A unified framework would affect national policies, trade agreements, and security strategies across countries, creating a shared standard for AI governance.",
-   "category": "Technology",
-   "importance": 84,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/f4a8030a-e770-11f1-af10-1bac47ab2f5d/w:1024/p:16x9/5895753bc31b1812a003e5c2e753f80a2e178777.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/americas/20261123-un-chief-antonio-guterres-calls-for-global-ai-safety-framework-within-a-year",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "'Maintain control': UN chief calls for creation of global AI safety framework within a year",
-     "url": "https://www.france24.com/en/americas/20261123-un-chief-antonio-guterres-calls-for-global-ai-safety-framework-within-a-year"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "UN chief calls for world to agree on AI oversight within a year",
-     "url": "https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-23T19:06:15+00:00",
-   "updated": "2026-11-24T04:49:10.274018+00:00"
-  },
-  {
-   "id": "435658bc0d87",
-   "headline": "Ukraine attacks Russian ships in Libyan port, raising war spillover concerns",
-   "summary": "Ukraine claimed responsibility for sinking a Russian warship and a cargo vessel in Libya’s Benghazi port, marking a new geographic extension of the conflict. The incidents, together with a sanctioned ship incident near Finland, highlight the war’s potential to disrupt maritime security across the Mediterranean and Baltic regions.",
-   "country": "Libya",
-   "regions": [
-    "Ukraine",
-    "Russia",
-    "Finland",
-    "Baltic states",
-    "Mediterranean region",
-    "NATO"
-   ],
-   "inside": "The attacks have halted operations at Benghazi’s port, endangering dockworkers, local businesses and the safety of nearby residents.",
-   "beyond": "The strikes risk escalating tensions with Russia and could disrupt international shipping lanes, affecting Finland, other Baltic nations and broader NATO security considerations.",
-   "category": "Conflict",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/dd313f6c-e76f-11f1-85b8-e56ab3dc0809/w:1024/p:16x9/2026-11-23T102302Z-464352545-RC2MTOAS4A1W-RTRMADP-3-UKRAINE-CRISIS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "How far will Ukraine war spread? Kyiv targets Russian vessels in Libya",
-     "url": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya"
-    },
-    {
-     "name": "BBC News",
-     "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-     "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-23T19:41:45+00:00",
-   "updated": "2026-11-24T04:49:10.274018+00:00"
-  },
-  {
-   "id": "91caada7b4c7",
-   "headline": "UK and 13 other nations sanction Myanmar military leaders after ICJ genocide ruling",
-   "summary": "The United Kingdom announced sanctions on five senior Myanmar military officials and formally recognised the International Court of Justice's finding that Myanmar committed genocide against the Rohingya. Together with 13 other countries from Europe, Africa and Oceania, the UK called on Myanmar to comply with its legal obligations, marking a coordinated diplomatic response.",
-   "country": "Myanmar",
-   "regions": [
-    "United Kingdom",
-    "France",
-    "Germany",
-    "Netherlands",
-    "Australia",
-    "Canada",
-    "South Africa",
-    "Kenya",
-    "Papua New Guinea",
-    "New Zealand",
-    "Sweden",
-    "Norway",
-    "Denmark",
-    "Ireland"
-   ],
-   "inside": "The sanctions increase pressure on Myanmar's military, signalling potential accountability for the genocide and offering a measure of international support to the Rohingya and other affected citizens.",
-   "beyond": "The coordinated sanctions and formal recognition of genocide affect diplomatic relations, trade, and aid policies across the involved nations and reinforce the role of international law in addressing human rights abuses.",
-   "category": "Politics & law",
-   "importance": 78,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46f8/live/11f74480-e77a-11f1-978f-df545a5c5c20.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "14 countries acknowledge ICJ ruling of genocide against Rohingya",
-     "url": "https://www.france24.com/en/asia-pacific/20261123-14-countries-acknowledge-icj-ruling-of-genocide-against-rohingya"
-    }
-   ],
-   "published": "2026-11-23T21:03:34+00:00",
-   "updated": "2026-11-24T04:49:10.274018+00:00"
-  },
-  {
-   "id": "792e41a0a3f6",
-   "headline": "NATO pledges space defence amid reports of Russian nuclear‑armed satellite plan",
-   "summary": "NATO chief Mark Rutte said the alliance will protect against threats in space after German media reported that Russia may launch a satellite equipped with a nuclear warhead in the coming weeks. The claim, based on unnamed German military and intelligence sources, raises concerns about the possible destruction of civilian satellites and the disruption of global communications and navigation services.",
-   "country": "Russia",
-   "regions": [
-    "Europe",
-    "United States",
-    "Global"
-   ],
-   "inside": "Russian officials and the defense industry may be involved in developing the alleged nuclear‑armed satellite, but the immediate impact on Russian civilians is limited.",
-   "beyond": "If launched, the weaponised satellite could threaten civilian and military satellites worldwide, disrupting communications, navigation, and financial systems for many countries.",
-   "category": "Politics & law",
-   "importance": 76,
-   "confidence": 6,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/2f1e3dc6-e78d-11f1-9ce0-1bac47ab2f5d/w:1024/p:16x9/EN-20261123-230634-230830-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "NATO vows space defence after Russia nuclear satellite report",
-     "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report"
-    },
-    {
-     "name": "BBC News",
-     "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-     "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-23T22:33:03+00:00",
-   "updated": "2026-11-24T04:49:10.274018+00:00"
-  },
-  {
-   "id": "1a72f7bdfbc7",
-   "headline": "UN warns Gaza war has erased decades of development and urges renewed push for two‑state solution",
-   "summary": "The UN deputy chief said the Gaza war has undone 77 years of human development, leaving Palestinians facing continued violence, displacement and harsh living conditions despite a ceasefire. He called for renewed international support for a two‑state solution to the Israel‑Palestine conflict.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Middle East",
-    "International community"
-   ],
-   "inside": "People in Gaza are still experiencing violence, forced displacement and severe shortages of basic services, reversing years of progress in health, education and infrastructure.",
-   "beyond": "The conflict destabilises the wider region, strains Israel‑Palestine relations and draws diplomatic and humanitarian involvement from neighbouring states and the global community.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/30-10-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Gaza war has undone 77 years of human development, UN warns",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168862"
-    }
-   ],
-   "published": "2026-11-23T12:00:00+00:00",
-   "updated": "2026-11-24T04:49:10.274018+00:00"
   }
  ]
 }
