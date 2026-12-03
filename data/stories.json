@@ -1,6 +1,301 @@
 {
- "updated": "2026-12-02T16:07:31.684769+00:00",
+ "updated": "2026-12-03T18:10:34.165429+00:00",
  "stories": [
+  {
+   "id": "203dd0604ad2",
+   "headline": "Nvidia CEO Jensen Huang testifies before US Senate on China chip exports and alleged spy relationship",
+   "summary": "Nvidia chief executive Jensen Huang appeared before the Senate Banking Committee to answer questions about his personal connection to a woman accused of being a Chinese spy and about the export of advanced AI chips to China. Lawmakers from both parties warned him against covering up any wrongdoing, highlighting concerns over national security and technology transfer.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "global AI market"
+   ],
+   "inside": "US lawmakers are probing possible violations of export controls that could lead to restrictions on Nvidia's sales, affecting the company's workforce, investors, and the broader American tech sector.",
+   "beyond": "The hearing could shape US-China technology relations, potentially limiting China's access to cutting‑edge AI hardware and influencing global supply chains and competitive dynamics.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/85b86814-ef3a-11f1-89b0-abf6b28f8633/w:1024/p:16x9/EN-20261203-160220-171548-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "LIVE: Nvidia CEO Jensen Huang at Senate hearing on China chips, Alice Huang",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
+     "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress"
+    },
+    {
+     "name": "France 24",
+     "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+     "url": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+     "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-03T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "0e6c4eafa413",
+   "headline": "Record-breaking El Niño drives unprecedented global temperature rise",
+   "summary": "The UN's weather agency reports that this year's El Niño is the strongest on record since 1950, pushing global temperatures to new highs. The extreme heat and associated weather disruptions are already affecting communities worldwide and are expected to worsen.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People worldwide are experiencing higher temperatures, more intense heatwaves, floods, and droughts, threatening health, agriculture, and daily livelihoods.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 88,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 10,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Record-breaking El Niño pushes global temperatures to new heights",
+     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "UN News",
+     "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
+    }
+   ],
+   "published": "2026-12-03T09:49:12+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "7dac2d359bf9",
+   "headline": "Russian missiles hit Kyiv shopping centre, killing five and injuring dozens",
+   "summary": "Russian missiles struck a shopping centre in Kyiv’s Obolon district, killing five people and wounding 19, marking the third consecutive day of attacks on the Ukrainian capital. The strikes overwhelmed air defences and added to the chaos and civilian casualties in the city.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Residents and shoppers in Kyiv were directly affected, with fatalities, injuries, and damage to the Oasis mall, while air‑defence systems struggled to intercept the attacks.",
+   "beyond": "The strike highlights the ongoing Russia‑Ukraine war, raising security concerns for neighboring states and prompting further international diplomatic and economic responses.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+    }
+   ],
+   "published": "2026-12-03T16:49:43+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "5875bd3e57ba",
+   "headline": "FAO report finds record food production yet hunger persists, with floods in Gaza and displacement in Mozambique",
+   "summary": "The UN Food and Agriculture Organization reports that global farm output and trade have reached historic highs, but hundreds of millions of people remain food‑insecure. At the same time, severe flooding has hit Gaza, and displacement crises are unfolding in Mozambique. The contrast highlights ongoing vulnerability despite overall agricultural gains.",
+   "country": "Global",
+   "regions": [
+    "Palestine (Gaza)",
+    "Mozambique"
+   ],
+   "inside": "In Gaza, heavy rains have caused flooding that damages homes and infrastructure, while in Mozambique, people are being forced to flee their homes due to displacement pressures. Across the world, millions continue to suffer from hunger despite increased food supplies.",
+   "beyond": "Widespread hunger can destabilize economies and trigger migration, affecting neighboring countries and global markets; the Gaza floods and Mozambique displacement also draw regional humanitarian assistance and may strain international aid resources.",
+   "category": "Economy & trade",
+   "importance": 76,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168920"
+    }
+   ],
+   "published": "2026-12-02T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "6344dbaa9914",
+   "headline": "UN chief warns of looming famine in Somalia, South Sudan and Sudan, urges swift global action",
+   "summary": "UN Secretary‑General António Guterres said warning signs of famine are flashing red in Somalia, South Sudan and Sudan and called for immediate international assistance before children begin dying in the thousands. He stressed that famine is not inevitable if rapid aid is mobilised.",
+   "country": "Somalia",
+   "regions": [
+    "South Sudan",
+    "Sudan",
+    "Horn of Africa"
+   ],
+   "inside": "People in Somalia, South Sudan and Sudan face the imminent threat of widespread starvation, especially among children, if food aid and relief are not quickly scaled up.",
+   "beyond": "The crisis could trigger large refugee movements into neighboring states and require substantial humanitarian funding and coordination from the international community.",
+   "category": "Health",
+   "importance": 78,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168919"
+    }
+   ],
+   "published": "2026-12-02T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "5df74efe346b",
+   "headline": "UN Security Council discusses Yemen’s worsening war, hunger and displacement crisis",
+   "summary": "The UN Security Council convened to address the collapse of Yemen’s 2022 truce, as renewed fighting drives record hunger and mass displacement. The humanitarian emergency is deepening amid economic freefall and shrinking aid budgets.",
+   "country": "Yemen",
+   "regions": [
+    "Saudi Arabia",
+    "Oman",
+    "Gulf region"
+   ],
+   "inside": "Yemenis are confronting intensified combat, soaring food insecurity and large‑scale displacement while aid funding shrinks and the economy collapses.",
+   "beyond": "Neighbouring Gulf states face refugee inflows and heightened security concerns, and the crisis strains international humanitarian and diplomatic efforts.",
+   "category": "Conflict",
+   "importance": 81,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168917"
+    }
+   ],
+   "published": "2026-12-02T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "56ee8c86820a",
+   "headline": "UN Security Council debates measures to protect seafarers amid attacks on global shipping lanes",
+   "summary": "The United Nations Security Council held a high‑level debate on protecting seafarers after attacks on commercial vessels in the Strait of Hormuz, the Red Sea and the Black Sea have killed and injured crew members and disrupted maritime traffic. The discussion highlighted the broader impact on the world’s food and energy supply chains and the need for coordinated action to secure key shipping routes.",
+   "country": "Global",
+   "regions": [
+    "Iran",
+    "United Arab Emirates",
+    "Yemen",
+    "Saudi Arabia",
+    "Egypt",
+    "Ukraine",
+    "Russia",
+    "Turkey"
+   ],
+   "inside": "Seafarers from many nations are facing death, injury and prolonged stranding as attacks on vessels make key routes unsafe, while shipping delays raise the cost of food and fuel for citizens worldwide.",
+   "beyond": "Countries that rely on imported food and energy experience price spikes and supply shortages, and the broader economy suffers from disrupted trade flows across multiple regions.",
+   "category": "Economy & trade",
+   "importance": 84,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 9,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168924"
+    }
+   ],
+   "published": "2026-12-03T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
+  {
+   "id": "306fcc795d6b",
+   "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "summary": "The top UN official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala, causing casualties among staff. The attack underscores the heightened risks to humanitarian operations amid Sudan's ongoing conflict.",
+   "country": "Sudan",
+   "regions": [],
+   "inside": "The strike directly endangers aid workers and civilians in Nyala, disrupting the delivery of essential humanitarian assistance within Sudan.",
+   "beyond": "The incident raises concerns for international aid agencies and could affect the flow of humanitarian aid from neighboring countries and UN operations.",
+   "category": "Conflict",
+   "importance": 52,
+   "confidence": 8,
+   "scores": {
+    "scale": 5,
+    "severity": 7,
+    "cross_border": 3,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/03-12-2026-sudan-OCHA-4.jpeg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+    }
+   ],
+   "published": "2026-12-03T12:00:00+00:00",
+   "updated": "2026-12-03T18:10:34.165429+00:00"
+  },
   {
    "id": "da166a236bb2",
    "headline": "US warns Russia‑Ukraine war could spill over into NATO states",
@@ -2106,294 +2401,6 @@
    ],
    "published": "2026-11-26T12:00:00+00:00",
    "updated": "2026-11-26T21:32:55.036721+00:00"
-  },
-  {
-   "id": "ee1e34064bcb",
-   "headline": "Explosion at Bangkok oil depot creates fireball and thick smoke",
-   "summary": "A large explosion at an oil depot in Bangkok produced a massive fireball and dense black smoke, prompting authorities to order evacuations for nearby residents. While no casualties have been confirmed, the blast raises concerns about safety, air quality, and potential disruptions to fuel supplies.",
-   "country": "Thailand",
-   "regions": [
-    "Myanmar",
-    "Laos",
-    "Cambodia",
-    "Southeast Asia"
-   ],
-   "inside": "People living close to the depot were told to evacuate and faced immediate risks from fire, smoke inhalation, and possible secondary explosions.",
-   "beyond": "The incident could temporarily affect regional fuel availability and influence oil prices across Southeast Asia.",
-   "category": "Energy",
-   "importance": 52,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 3,
-    "durability": 4
-   },
-   "image": "https://s.france24.com/media/display/bb241806-e975-11f1-910a-1991d4929b54/w:1024/p:16x9/AP26330310262383.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/asia-pacific/20261126-huge-explosion-at-oil-depot-in-bangkok-sends-fireball-into-sky",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Huge explosion at oil depot in Bangkok sends fireball into sky",
-     "url": "https://www.france24.com/en/asia-pacific/20261126-huge-explosion-at-oil-depot-in-bangkok-sends-fireball-into-sky"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Explosion rocks Bangkok oil depot",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-26T08:27:20+00:00",
-   "updated": "2026-11-26T10:54:41.458663+00:00"
-  },
-  {
-   "id": "b15305e65488",
-   "headline": "Gaza widows struggle to support families after war",
-   "summary": "Women in Gaza who lost their husbands in the recent conflict now have to provide shelter, water, and education for their children while living in tents. The story highlights their lack of rights and the heavy burden they bear.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Egypt",
-    "Jordan",
-    "Middle East"
-   ],
-   "inside": "Widows in Gaza must find shelter, secure water, and keep their children in school while living in makeshift tents, taking on double responsibilities after losing their spouses.",
-   "beyond": "The humanitarian crisis adds pressure on regional aid efforts and influences diplomatic discussions between Israel, neighboring states, and international donors.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_2.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168875"
-    }
-   ],
-   "published": "2026-11-25T12:00:00+00:00",
-   "updated": "2026-11-26T10:54:41.458663+00:00"
-  },
-  {
-   "id": "7940036035fa",
-   "headline": "US proposes tariffs on 14 trading partners including EU and China",
-   "summary": "The United States announced a proposal to levy up to 20% tariffs on imports from 14 economies, among them the European Union and China, following a probe into alleged excess production. The duties must undergo a public comment period before they can take effect, potentially raising costs for consumers and businesses in the US and abroad.",
-   "country": "United States",
-   "regions": [
-    "China",
-    "European Union",
-    "Other partner economies"
-   ],
-   "inside": "American consumers and businesses could face higher prices for imported goods and exporters may lose access to the US market, affecting jobs and incomes.",
-   "beyond": "China, the EU and the other targeted economies could see reduced export revenues and may consider retaliatory trade measures, influencing global supply chains and prices.",
-   "category": "Economy & trade",
-   "importance": 76,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 9,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91fc/live/6d9c5c50-e908-11f1-99b6-a35a62fa4264.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "US announces new tariffs on host of countries including China",
-     "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "US unveils proposed tariffs on major partners, including EU and China",
-     "url": "https://www.france24.com/en/video/20261125-us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china"
-    },
-    {
-     "name": "France 24",
-     "title": "US unveils proposed tariffs on major partners, including EU and China",
-     "url": "https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china"
-    }
-   ],
-   "published": "2026-11-25T16:21:34+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
-  },
-  {
-   "id": "4ea9865f2a26",
-   "headline": "Fuel tanker crash on Cairo ring road kills at least 30 and injures dozens",
-   "summary": "A fuel tanker overturned on Cairo's ring road, igniting a massive fire that killed at least 30 people and injured more than 25. The blaze destroyed vehicles and caused significant traffic disruption in the capital.",
-   "country": "Egypt",
-   "regions": [],
-   "inside": "Residents and commuters on the ring road were directly affected by the deaths, injuries, and loss of vehicles, while families of victims face grief and potential financial hardship.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 52,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 3
-   },
-   "image": "https://i.guim.co.uk/img/media/84aa3c6fc18f37f32ee06a6059356af2c47baf54/231_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=ccfb32663513ed1aae197a332b0cb6a1",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "At least 30 killed as fuel tanker crash ignites large fire on Cairo highway",
-     "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
-    },
-    {
-     "name": "BBC News",
-     "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-25T22:10:12+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
-  },
-  {
-   "id": "89032c5467f9",
-   "headline": "UN rights chief warns of rising risk of atrocity crimes against Palestinians in West Bank",
-   "summary": "UN human rights chief Volker Türk warned that the risk of atrocity crimes by Israel against Palestinians is widening, citing recent violence in the occupied West Bank that has heightened existential fears among Palestinians. The warning highlights concerns about escalating human‑rights violations and potential broader instability in the region.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "Gaza",
-    "Jordan",
-    "Lebanon",
-    "Middle East"
-   ],
-   "inside": "Palestinians living in the occupied West Bank face heightened existential fears and an increased risk of severe human‑rights abuses, directly affecting their safety and daily life.",
-   "beyond": "The warning may shape international diplomatic responses, affect neighboring states and regional stability, and draw attention from global human‑rights bodies.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/19-08-2026-UNICEF-West-Bank-03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168879"
-    }
-   ],
-   "published": "2026-11-25T12:00:00+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
-  },
-  {
-   "id": "bc5965accaea",
-   "headline": "UN convenes experts in Nairobi to address the worldwide housing shortage",
-   "summary": "Representatives from governments and housing specialists are meeting at the United Nations in Nairobi on 26‑27 November to discuss solutions to the deepening global housing crisis. The summit aims to coordinate policies that could improve access to safe, affordable homes for billions of people.",
-   "country": "Global",
-   "regions": [
-    "Kenya",
-    "All UN member states"
-   ],
-   "inside": "Kenyan residents may see increased attention to local housing policies and potential investment as the host nation of the summit.",
-   "beyond": "Decisions made at the meeting could shape housing strategies, financing and regulations in countries worldwide, influencing billions of households.",
-   "category": "Economy & trade",
-   "importance": 84,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/30-10-2026-UN-Haabitat-Burkina-Faso-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168873",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168873"
-    }
-   ],
-   "published": "2026-11-25T12:00:00+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
-  },
-  {
-   "id": "5a0050dcd41d",
-   "headline": "Millions in Somalia Continue to Face Severe Hunger Despite Lower Famine Threat in Baidoa",
-   "summary": "Global food security experts reported that the imminent threat of famine has declined in Baidoa. However, millions across Somalia continue to suffer from extreme food shortages and malnutrition.",
-   "country": "Somalia",
-   "regions": [],
-   "inside": "Millions of residents continue to experience severe malnutrition and dangerous food shortages.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 58,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168874",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168874"
-    }
-   ],
-   "published": "2026-11-25T12:00:00+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
-  },
-  {
-   "id": "273c3dfbddba",
-   "headline": "UN aid chief urges humanitarian access for war‑hit Yemeni communities",
-   "summary": "UN senior aid official Tom Fletcher visited Yemen and warned that the ongoing war is blocking families, especially in Taiz City, from obtaining essential food and medicine. He called on all parties to allow unhindered humanitarian access to prevent a deepening crisis.",
-   "country": "Yemen",
-   "regions": [
-    "Saudi Arabia",
-    "Oman",
-    "United Arab Emirates",
-    "International donor community"
-   ],
-   "inside": "Yemeni families are unable to reach food and medical supplies, putting millions at risk of starvation and disease.",
-   "beyond": "The humanitarian blockage strains regional stability and requires aid contributions and political pressure from neighboring states and the international community.",
-   "category": "Politics & law",
-   "importance": 78,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/09-10-2026-UNICEF-Yemen.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168872"
-    }
-   ],
-   "published": "2026-11-25T12:00:00+00:00",
-   "updated": "2026-11-26T00:21:33.401804+00:00"
   }
  ]
 }
