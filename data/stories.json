@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-04T09:41:30.093956+00:00",
+ "updated": "2026-12-04T19:04:14.956585+00:00",
  "stories": [
+  {
+   "id": "9ccd2febe3ad",
+   "headline": "US Senate hears Nvidia CEO on chip supply leaks to China, President Trump backs him",
+   "summary": "Nvidia CEO Jensen Huang testified before the US Senate that some restricted chips may have reached China through supply‑chain leakages. President Donald Trump publicly defended Huang, calling chips a powerful weapon and urging protection for the CEO. The hearing highlights concerns over export controls and technology transfer to China.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "global technology markets"
+   ],
+   "inside": "US policymakers and the semiconductor industry face scrutiny over export controls, which could affect domestic chip production, jobs, and national security.",
+   "beyond": "If restricted chips reach China, it could alter the US‑China technology balance, impact global supply chains, and raise security concerns for allied nations.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "DW",
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Trump defends Jensen Huang after Senate grilling",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-03T14:57:00+00:00",
+   "updated": "2026-12-04T19:04:14.956585+00:00"
+  },
+  {
+   "id": "c16909f591f8",
+   "headline": "Violent riots in Indonesia's Papua region kill dozens and displace thousands",
+   "summary": "Riots linked to the anniversary of Papua's 1961 independence declaration erupted across several cities in Indonesia's Papua region, leaving at least 60 people dead and thousands displaced. Angry mobs set fire to homes, shops and vehicles, prompting a heavy security response and raising concerns about the region's stability.",
+   "country": "Indonesia",
+   "regions": [
+    "Papua (Indonesia)",
+    "Papua New Guinea"
+   ],
+   "inside": "Residents of Papua faced deadly attacks, with homes and businesses burned, dozens killed, and thousands forced to flee their neighborhoods.",
+   "beyond": "The unrest risks straining Indonesia's relationship with neighboring Papua New Guinea and draws international attention to human‑rights concerns in the region.",
+   "category": "Conflict",
+   "importance": 62,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=140&quality=85&auto=format&fit=max&s=bb7b4078892d28682b2a3b6d71a9abfe",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+    },
+    {
+     "name": "BBC News",
+     "title": "How deadly riots in Indonesia's Papua region unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-03T13:55:56+00:00",
+   "updated": "2026-12-04T19:04:14.956585+00:00"
+  },
+  {
+   "id": "35cb4c572313",
+   "headline": "Meningitis cases surge in Gaza as humanitarian crisis deepens",
+   "summary": "The World Health Organization reports more than 570 suspected meningitis cases in Gaza since mid‑October, a four‑fold increase. The outbreak compounds an already dire humanitarian situation as temperatures fall.",
+   "country": "Palestine",
+   "regions": [
+    "Israel",
+    "West Bank",
+    "Middle East"
+   ],
+   "inside": "Gaza residents face a rising risk of meningitis, with over 570 suspected cases overwhelming limited health facilities and threatening lives amid cold weather.",
+   "beyond": "The health threat could spread to neighboring Israel and the West Bank, prompting regional humanitarian and public‑health responses.",
+   "category": "Health",
+   "importance": 62,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Gaza: Suspected meningitis cases quadruple",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+    }
+   ],
+   "published": "2026-12-04T12:00:00+00:00",
+   "updated": "2026-12-04T19:04:14.956585+00:00"
+  },
+  {
+   "id": "45f90257b1b3",
+   "headline": "Cholera cases rise sharply in flood‑hit Somalia, WHO warns",
+   "summary": "The World Health Organization reports a more than 60% increase in suspected cholera and acute watery diarrhoea cases in Somalia over three weeks as El Niño‑related floods worsen the health situation. The surge threatens public health amid ongoing flooding and displacement, putting pressure on an already strained health system.",
+   "country": "Somalia",
+   "regions": [
+    "Kenya",
+    "Ethiopia",
+    "East Africa"
+   ],
+   "inside": "Somali residents are experiencing a rapid rise in cholera and diarrhoea cases, overwhelming limited health services and increasing the risk of death, especially among those displaced by floods.",
+   "beyond": "The outbreak raises concerns for neighboring East African nations, which could see cross‑border spread of disease and may need to allocate resources for humanitarian assistance.",
+   "category": "Health",
+   "importance": 64,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+    }
+   ],
+   "published": "2026-12-04T12:00:00+00:00",
+   "updated": "2026-12-04T19:04:14.956585+00:00"
+  },
+  {
+   "id": "7954e923cc2c",
+   "headline": "UN urges removal of aid barriers as Gaza floods worsen",
+   "summary": "The United Nations warned that heavy rains have flooded displacement camps in Gaza, intensifying an already severe humanitarian crisis. It called on authorities to lift obstacles that block the delivery of aid to the affected population.",
+   "country": "Palestine",
+   "regions": [
+    "Israel",
+    "Middle East",
+    "International humanitarian community"
+   ],
+   "inside": "Residents of Gaza's displacement camps are living in flooded tents, lacking basic shelter, clean water, and medical assistance, putting their health and safety at immediate risk.",
+   "beyond": "The crisis threatens regional stability, pressures neighboring Israel and other Middle Eastern states, and may affect international aid commitments and diplomatic relations.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+    }
+   ],
+   "published": "2026-12-04T12:00:00+00:00",
+   "updated": "2026-12-04T19:04:14.956585+00:00"
+  },
   {
    "id": "e358e369f8ad",
    "headline": "Venezuelan opposition leader Edmundo González returns from exile amid political transition",
@@ -2328,45 +2516,6 @@
    ],
    "published": "2026-11-27T12:00:00+00:00",
    "updated": "2026-11-27T22:43:04.438605+00:00"
-  },
-  {
-   "id": "0eafa25075e3",
-   "headline": "Two Italian technicians killed in drone strike in Kuwait",
-   "summary": "A drone attack in Kuwait killed two Italian workers who were installing an air‑defence system, sparking concerns about security in the Gulf and prompting questions about Iran's possible involvement. The incident could strain Kuwait‑Italy diplomatic ties and heighten regional tensions.",
-   "country": "Kuwait",
-   "regions": [
-    "Italy",
-    "Iran",
-    "Gulf region"
-   ],
-   "inside": "The attack underscores security risks for foreign workers in Kuwait and may prompt tighter safety measures for projects involving foreign technicians.",
-   "beyond": "Italy may reassess its diplomatic and consular protection policies, while the incident could inflame regional rivalries involving Iran and other Gulf states.",
-   "category": "Conflict",
-   "importance": 56,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://s.france24.com/media/display/4502e30e-ea52-11f1-ae75-77d069279b82/w:1024/p:16x9/EN-20261127-110542-110701-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/video/20261127-kuwait-two-italians-killed-in-drone-attack",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Kuwait: Two Italians killed in drone attack",
-     "url": "https://www.france24.com/en/video/20261127-kuwait-two-italians-killed-in-drone-attack"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-27T11:45:48+00:00",
-   "updated": "2026-11-27T13:58:16.564328+00:00"
   }
  ]
 }
