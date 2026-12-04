@@ -1,6 +1,165 @@
 {
- "updated": "2026-12-03T18:10:34.165429+00:00",
+ "updated": "2026-12-04T09:41:30.093956+00:00",
  "stories": [
+  {
+   "id": "e358e369f8ad",
+   "headline": "Venezuelan opposition leader Edmundo González returns from exile amid political transition",
+   "summary": "Former presidential candidate Edmundo González Urrutia arrived back in Venezuela after two years abroad, welcomed by supporters who view him as the legitimate winner of the disputed 2024 election. His return comes as the country navigates a fragile political transition following recent U.S. pressure on the Maduro regime.",
+   "country": "Venezuela",
+   "regions": [
+    "United States",
+    "Colombia",
+    "Brazil",
+    "Latin America"
+   ],
+   "inside": "Venezuelans see González’s return as a potential catalyst for democratic change, but it also raises the risk of protests or crackdowns that could directly impact daily life and civil liberties.",
+   "beyond": "The event may influence U.S. policy toward Venezuela and affect regional stability, prompting reactions from neighboring countries concerned about refugee flows and security.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+    },
+    {
+     "name": "BBC News",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    }
+   ],
+   "published": "2026-12-04T03:07:38+00:00",
+   "updated": "2026-12-04T09:41:30.093956+00:00"
+  },
+  {
+   "id": "677163f7c6a7",
+   "headline": "Fatal incident at Russian nuclear research centre reported",
+   "summary": "An emergency incident at Russia's nuclear research centre in the Nizhny Novgorod region resulted in five deaths. Officials say radiation levels remain normal and there is no danger to the public or environment.",
+   "country": "Russia",
+   "regions": [],
+   "inside": "The incident directly affected the centre's staff and their families, prompting emergency response and raising safety concerns among local residents.",
+   "beyond": "Neighbouring countries are monitoring the situation for any potential radiation release, although authorities have assured there is no cross‑border risk.",
+   "category": "Energy",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 4,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Russian nuclear research centre reports incident with ‘serious consequences’",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-04T08:46:49+00:00",
+   "updated": "2026-12-04T09:41:30.093956+00:00"
+  },
+  {
+   "id": "5255295227b6",
+   "headline": "Canada passes bill to accelerate infrastructure projects while abandoning its 2030 emissions target",
+   "summary": "The Canadian House of Commons approved legislation that speeds up the approval of infrastructure projects, shifting focus from regulatory oversight to investment. At the same time, Prime Minister Mark Carney announced that Canada will miss its 2030 emissions reduction goal, outlining a new climate strategy that prioritises incentives over strict regulations.",
+   "country": "Canada",
+   "regions": [
+    "Global"
+   ],
+   "inside": "Canadians will see faster rollout of major infrastructure projects, but the reduced environmental scrutiny and missed emissions target could affect public health, jobs, and regional development.",
+   "beyond": "Canada's higher emissions contribute to global climate change, and changes in its infrastructure policy may influence trade and investment patterns with neighboring countries.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+     "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
+    }
+   ],
+   "published": "2026-12-04T02:03:44+00:00",
+   "updated": "2026-12-04T09:41:30.093956+00:00"
+  },
+  {
+   "id": "2d2c993a716d",
+   "headline": "Child Drowns in Gaza Floods as UN Flags Killing of Palestinian Grandfather in West Bank",
+   "summary": "A five‑year‑old boy died after drowning in flood‑ridden Gaza amid worsening winter storms, while the UN condemned the shooting death of a Palestinian grandfather by Israeli soldiers in the West Bank. The incidents underscore the deepening humanitarian and security crisis facing Palestinians.",
+   "country": "Palestine",
+   "regions": [
+    "Israel"
+   ],
+   "inside": "Gaza residents are confronting deadly floods that threaten lives and exacerbate already dire living conditions, while Palestinians in the West Bank live under the threat of lethal force from Israeli soldiers.",
+   "beyond": "The events have drawn international condemnation and could influence diplomatic pressure, aid decisions, and regional stability across the Middle East.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168928"
+    }
+   ],
+   "published": "2026-12-03T12:00:00+00:00",
+   "updated": "2026-12-04T09:41:30.093956+00:00"
+  },
   {
    "id": "203dd0604ad2",
    "headline": "Nvidia CEO Jensen Huang testifies before US Senate on China chip exports and alleged spy relationship",
@@ -2208,199 +2367,6 @@
    ],
    "published": "2026-11-27T11:45:48+00:00",
    "updated": "2026-11-27T13:58:16.564328+00:00"
-  },
-  {
-   "id": "7f5e18c1ef93",
-   "headline": "Russia builds its own satellite internet as Ukraine grapples with power shortages and the conflict spreads to maritime routes",
-   "summary": "Ukraine's war with Russia has led to severe electricity and water shortages in its capital, while Russia is developing a domestic satellite‑internet system, Rassvet, to replace the U.S. Starlink service that has aided Kyiv. Kyiv is also targeting Russian vessels in the Baltic and Mediterranean, raising concerns for global maritime trade.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Baltic states",
-    "Mediterranean region",
-    "global maritime trade"
-   ],
-   "inside": "Ukrainian civilians in Kyiv face daily blackouts and limited water, relying on dwindling power supplies and disrupted communications, which hampers daily life and emergency services.",
-   "beyond": "Russia's launch of Rassvet could restore its military communications, while Kyiv's attacks on Russian ships threaten shipping lanes, potentially raising insurance costs and disrupting trade for European and Mediterranean economies.",
-   "category": "Conflict",
-   "importance": 86,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "DW",
-     "title": "Can Rassvet, 'Russia's Starlink' change the course of the war in Ukraine?",
-     "url": "https://www.dw.com/en/can-rassvet-russia-s-starlink-change-the-course-of-the-war-in-ukraine/a-80052579?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "DW",
-     "title": "Russia-Ukraine war extends to the Baltic and the Mediterranean",
-     "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-the-baltic-and-the-mediterranean/a-80054604?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Inside Ukraine’s power crisis amid its war with Russia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/inside-ukraines-power-crisis-amid-its-war-with-russia?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-26T05:45:00+00:00",
-   "updated": "2026-11-27T04:15:59.618209+00:00"
-  },
-  {
-   "id": "b158ddd83fcd",
-   "headline": "Pablo Hernández de Cos appointed as next European Central Bank president",
-   "summary": "Former Bank of Spain governor Pablo Hernández de Cos has been chosen to succeed Christine Lagarde as president of the European Central Bank, backed by the EU's largest economies. His appointment comes as the ECB confronts high inflation, rising borrowing costs and sovereign debt challenges across the eurozone.",
-   "country": "Spain",
-   "regions": [
-    "Eurozone",
-    "European Union",
-    "Global financial markets"
-   ],
-   "inside": "Spanish citizens will see a fellow Spaniard at the helm of the ECB, potentially giving Spain greater influence over euro‑area monetary policy that directly impacts loan rates, savings and inflation at home.",
-   "beyond": "The new ECB president’s policy decisions will affect all eurozone members, shape global interest‑rate trends, and influence trade and investment flows worldwide.",
-   "category": "Economy & trade",
-   "importance": 83,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/47d2f9781397baf313cb89ec9480624dbe557b02/1058_252_3184_2548/master/3184.jpg?width=140&quality=85&auto=format&fit=max&s=68ff7c0782ca353291a411df5d20671e",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-     "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president"
-    },
-    {
-     "name": "France 24",
-     "title": "Spain's De Cos chosen as next ECB president",
-     "url": "https://www.france24.com/en/spain-s-de-cos-chosen-as-next-ecb-president"
-    }
-   ],
-   "published": "2026-11-26T17:50:54+00:00",
-   "updated": "2026-11-27T04:15:59.618209+00:00"
-  },
-  {
-   "id": "609da5d9e772",
-   "headline": "Two Italian workers killed in drone strike in Kuwait, Iran denies involvement",
-   "summary": "Two Italian technicians employed by a German firm were killed and four others injured when a drone strike hit Kuwait. Iran denied any role, sparking concerns about regional security and diplomatic fallout.",
-   "country": "Kuwait",
-   "regions": [
-    "Iran",
-    "Italy",
-    "Germany",
-    "Gulf region"
-   ],
-   "inside": "The attack raises immediate safety concerns for residents and foreign workers in Kuwait and may lead to heightened security measures.",
-   "beyond": "The incident strains Kuwait‑Iran relations and prompts diplomatic worries in Italy and Germany over the safety of their citizens, potentially affecting broader Gulf stability.",
-   "category": "Conflict",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cbd/live/babaff60-e9ac-11f1-a094-5fdc692f3e33.png",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Two dead after Iranian drone attack on Kuwait",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/two-dead-after-iranian-drone-attack-on-kuwait?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-     "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-     "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-11-26T15:55:15+00:00",
-   "updated": "2026-11-26T21:32:55.036721+00:00"
-  },
-  {
-   "id": "b3393ebcc0c2",
-   "headline": "Maritime trade slows as geopolitical tensions and climate impacts hit global economy",
-   "summary": "UN economists report that seaborne trade, a backbone of the world economy, is stagnating due to geopolitical uncertainty and climate‑related disruptions. The slowdown is hitting least‑developed economies and small island nations hardest, threatening supply chains and economic growth worldwide.",
-   "country": "Global",
-   "regions": [
-    "Least‑developed economies",
-    "Small island developing states",
-    "Major trading nations"
-   ],
-   "inside": "People in least‑developed and small island nations face higher food and fuel prices, reduced export revenues, and greater vulnerability to supply disruptions.",
-   "beyond": "The slowdown reverberates through global supply chains, raising costs and uncertainty for manufacturers, consumers, and governments in major economies worldwide.",
-   "category": "Economy & trade",
-   "importance": 85,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-OceanDay-2.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168884",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Maritime trade stagnates amid geopolitical uncertainty",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168884"
-    }
-   ],
-   "published": "2026-11-26T12:00:00+00:00",
-   "updated": "2026-11-26T21:32:55.036721+00:00"
-  },
-  {
-   "id": "271723a138c7",
-   "headline": "UN peacekeepers increase civilian protection in DRC's Ituri amid renewed fighting",
-   "summary": "United Nations peacekeepers in the Democratic Republic of the Congo have stepped up efforts to protect civilians in the Ebola‑stricken Ituri province after renewed armed clashes erupted in Djugu territory. The heightened presence aims to shield residents from violence and limit the spread of disease.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [],
-   "inside": "Residents of Ituri, especially in Djugu, face direct threats from armed fighting and the ongoing Ebola outbreak, and the UN troops are providing security and assistance to reduce casualties and disease transmission.",
-   "beyond": "Displacement and potential Ebola spread could reach neighboring countries, but the immediate impact remains largely within the DRC.",
-   "category": "Conflict",
-   "importance": 57,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 2,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/26-11-2026_MONUSCO_DRC_Ituri_Bangladesh.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168883"
-    }
-   ],
-   "published": "2026-11-26T12:00:00+00:00",
-   "updated": "2026-11-26T21:32:55.036721+00:00"
   }
  ]
 }
