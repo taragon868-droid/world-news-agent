@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-05T02:27:08.731810+00:00",
+ "updated": "2026-12-05T13:21:15.532543+00:00",
  "stories": [
+  {
+   "id": "a18832ed4603",
+   "headline": "US fighter jet crashes near Strait of Hormuz, pilot rescued",
+   "summary": "A US F‑16 fighter jet went down near the Strait of Hormuz, with the cause still unknown. The pilot was rescued by a US drone boat after ejecting near Oman's coast. The incident occurs amid ongoing US‑Iran tensions and raises concerns for regional security and global oil shipping.",
+   "country": "United States",
+   "regions": [
+    "Oman",
+    "Iran",
+    "Gulf Cooperation Council states",
+    "global oil markets"
+   ],
+   "inside": "The US pilot was rescued in good condition, and the loss of the aircraft temporarily impacts US air operations in the region.",
+   "beyond": "The crash heightens US‑Iran tensions and could disrupt shipping through the strategic Strait of Hormuz, affecting global oil supplies and economies worldwide.",
+   "category": "Conflict",
+   "importance": 62,
+   "confidence": 8,
+   "scores": {
+    "scale": 4,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=140&quality=85&auto=format&fit=max&s=764c53fbd0f01f9caab377d109c65b22",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+   "sources": [
+    {
+     "name": "DW",
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "The Guardian",
+     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+    },
+    {
+     "name": "France 24",
+     "title": "Live: US fighter jet downed over the Strait of Hormuz",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
+     "url": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
+    {
+     "name": "BBC News",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-05T00:33:00+00:00",
+   "updated": "2026-12-05T13:21:15.532543+00:00"
+  },
+  {
+   "id": "ab87a4c0ec1f",
+   "headline": "UN food agency seeks $3 billion to help 80 million people grow their own food",
+   "summary": "The United Nations World Food Programme is requesting nearly $3 billion to enable 80 million people, primarily in Yemen, to produce their own food and improve household incomes. The aid aims to boost agricultural productivity and food security for families like a farmer in Taiz province.",
+   "country": "Yemen",
+   "regions": [],
+   "inside": "Yemeni families will receive seeds, tools and training that let them harvest more crops, earn higher incomes and plant each season, directly improving their food security and livelihoods.",
+   "beyond": "The funding reduces regional humanitarian pressure, helping stabilize food markets and lessen the risk of refugee flows to neighboring countries and the broader international community.",
+   "category": "Economy & trade",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 4,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+    }
+   ],
+   "published": "2026-12-04T12:00:00+00:00",
+   "updated": "2026-12-05T13:21:15.532543+00:00"
+  },
   {
    "id": "9ccd2febe3ad",
    "headline": "US Senate hears Nvidia CEO on chip supply leaks to China, President Trump backs him",
