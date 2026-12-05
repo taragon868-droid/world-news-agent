@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:21:15.532543+00:00",
+ "updated": "2026-12-05T21:54:15.139710+00:00",
  "stories": [
   {
    "id": "a18832ed4603",
@@ -2472,60 +2472,6 @@
    ],
    "published": "2026-11-27T12:00:00+00:00",
    "updated": "2026-11-28T23:41:43.297071+00:00"
-  },
-  {
-   "id": "8310d666859d",
-   "headline": "Israeli strike kills two Médecins Sans Frontières staff in Gaza clinic",
-   "summary": "An Israeli military strike hit a Gaza City clinic run by Doctors Without Borders, killing two of its staff members. Israel said the victims were Hamas terrorists, while the WHO and MSF condemned the attack as a violation of medical neutrality.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Middle East",
-    "United Nations"
-   ],
-   "inside": "The loss of two medical workers reduces already strained health services for Gaza residents and raises fear among humanitarian staff operating in the enclave.",
-   "beyond": "The incident has drawn international condemnation, potentially affecting diplomatic relations and aid flows to the region.",
-   "category": "Conflict",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-     "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-    },
-    {
-     "name": "France 24",
-     "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-     "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
-    },
-    {
-     "name": "France 24",
-     "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas"
-    }
-   ],
-   "published": "2026-11-28T10:34:58+00:00",
-   "updated": "2026-11-28T16:53:41.957289+00:00"
   }
  ]
 }
