@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:04:14.956585+00:00",
+ "updated": "2026-12-05T02:27:08.731810+00:00",
  "stories": [
   {
    "id": "9ccd2febe3ad",
@@ -2441,81 +2441,6 @@
    ],
    "published": "2026-11-28T10:34:58+00:00",
    "updated": "2026-11-28T16:53:41.957289+00:00"
-  },
-  {
-   "id": "220e5f424eb0",
-   "headline": "Canada's Supreme Court Largely Upholds Quebec's Public Sector Religious Symbols Ban",
-   "summary": "Canada's top court has largely upheld Quebec's secularism law, which prohibits public sector workers from wearing conspicuous religious symbols while on duty. The legislation, known as Bill 21, restricts items such as hijabs, turbans, and crucifixes for employees including teachers and police officers. The ruling resolves a major legal dispute regarding government authority and religious minority protections.",
-   "country": "Canada",
-   "regions": [],
-   "inside": "Public servants in Quebec, including teachers and police officers, remain barred from wearing religious symbols at work, impacting their employment conditions and religious expression.",
-   "beyond": "",
-   "category": "Politics & law",
-   "importance": 50,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 6,
-    "cross_border": 1,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/ad8c8bb232c8d2eaa7194673e8f1d7308e2a80cb/355_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=21a54fa9df7a17d193ee41b511f90aae",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Canada’s top court largely upholds Quebec’s religious symbols ban",
-     "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
-    },
-    {
-     "name": "BBC News",
-     "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "DW",
-     "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
-     "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "published": "2026-11-27T15:15:36+00:00",
-   "updated": "2026-11-27T22:43:04.438605+00:00"
-  },
-  {
-   "id": "2117cc9140c3",
-   "headline": "UNHCR Warns Funding Cuts Endanger Protection Services for Refugee Women",
-   "summary": "The UN refugee agency has warned that severe budget shortfalls are compromising vital protection services for refugee and stateless women and girls. These funding reductions significantly increase risks for individuals vulnerable to gender-based violence across humanitarian operations.",
-   "country": "Global",
-   "regions": [],
-   "inside": "Vulnerable refugee and stateless women face reduced safety measures and limited access to critical support services following gender-based violence.",
-   "beyond": "Funding reductions constrain international humanitarian operations across multiple host countries, diminishing aid networks for displaced cross-border populations.",
-   "category": "Migration",
-   "importance": 68,
-   "confidence": 6,
-   "scores": {
-    "scale": 7,
-    "severity": 7,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
-    }
-   ],
-   "published": "2026-11-27T12:00:00+00:00",
-   "updated": "2026-11-27T22:43:04.438605+00:00"
   }
  ]
 }
