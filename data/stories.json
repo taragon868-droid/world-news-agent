@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-05T21:54:15.139710+00:00",
+ "updated": "2026-12-06T03:15:40.351640+00:00",
  "stories": [
+  {
+   "id": "871bf8743902",
+   "headline": "UK spy chief warns of AI's catastrophic risks and Russian disinformation",
+   "summary": "MI6 chief Blaise Metreweli warned in Doha that artificial intelligence could enable catastrophic weapons and amplify Russian cognitive warfare, calling for collective action to retain human agency. He highlighted an imminent period of cyber disruption and urged governments to address the growing AI threat.",
+   "country": "United Kingdom",
+   "regions": [
+    "Russia",
+    "Europe",
+    "Global"
+   ],
+   "inside": "Britons could face increased cyber attacks and AI‑driven threats, prompting heightened security measures and public awareness in the UK.",
+   "beyond": "Other nations may experience similar AI weaponization risks and intensified Russian disinformation campaigns, affecting international security and stability.",
+   "category": "Technology",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/d143d59a-f0a5-11f1-a72a-7347ce762d59/w:1024/p:16x9/25e0152e6784427c8317ca8237695f24d8284512.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
+     "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+    },
+    {
+     "name": "The Guardian",
+     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    }
+   ],
+   "published": "2026-12-05T12:17:20+00:00",
+   "updated": "2026-12-06T03:15:40.351640+00:00"
+  },
+  {
+   "id": "ac613aa04d7d",
+   "headline": "Tensions heighten in Strait of Hormuz following US jet crash and tanker fires",
+   "summary": "Iran's Revolutionary Guard reported that five oil tankers caught fire in the Strait of Hormuz, alleging the vessels were transporting crude oil illicitly. In the same maritime corridor, a US F-16 fighter jet crashed near the coast of Oman, where the pilot was rescued while an investigation into the cause remains underway.",
+   "country": "Iran",
+   "regions": [
+    "United States",
+    "Oman",
+    "Lebanon"
+   ],
+   "inside": "Maritime security forces and regional operations are on high alert following fires on multiple commercial vessels along southern coastal transit routes.",
+   "beyond": "Incidents in the Strait of Hormuz directly threaten international shipping lanes and global oil transit, while drawing in military forces from the United States and regional neighbors.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/9fd823a4-f0b8-11f1-a9f4-39135063a4e7/w:1024/p:16x9/EN-20261205-150415-150557-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+     "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz"
+    },
+    {
+     "name": "France 24",
+     "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-05T14:37:16+00:00",
+   "updated": "2026-12-06T03:15:40.351640+00:00"
+  },
   {
    "id": "a18832ed4603",
    "headline": "US fighter jet crashes near Strait of Hormuz, pilot rescued",
@@ -2362,116 +2450,6 @@
    ],
    "published": "2026-11-28T20:04:16+00:00",
    "updated": "2026-11-29T07:29:20.862430+00:00"
-  },
-  {
-   "id": "1cd49b99b243",
-   "headline": "Spain holds snap election that could bring far‑right Vox to power for first time since Franco",
-   "summary": "Spain is holding a snap general election, with the ruling Socialist party facing a possible coalition that includes the far‑right Vox party. A victory for Vox would mark the first time the far right could govern since the country’s transition to democracy, potentially reshaping domestic policies and Spain’s role in the EU.",
-   "country": "Spain",
-   "regions": [
-    "European Union",
-    "Europe"
-   ],
-   "inside": "Spanish citizens will decide whether a far‑right party joins the government, which could alter policies on the economy, immigration, social rights and public services, directly affecting everyday life.",
-   "beyond": "A far‑right government in Spain could influence EU policy coordination, affect relations with neighboring European countries, and embolden similar movements across the continent.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Spain to vote in election that could put far right in power for first time since Franco",
-     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Will Spain vote in the right wing for the first time in 50 years?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-28T11:00:39+00:00",
-   "updated": "2026-11-28T23:41:43.297071+00:00"
-  },
-  {
-   "id": "3842ecb85184",
-   "headline": "Explosion at Afghan school kills 10 and injures 110 children",
-   "summary": "A blast that originated at a nearby mining explosives depot detonated at a primary and middle school in Kunar province, Afghanistan, killing 10 people and wounding 110, most of them children. Officials blame negligence at the depot for the tragedy.",
-   "country": "Afghanistan",
-   "regions": [
-    "Pakistan",
-    "Central Asia"
-   ],
-   "inside": "Families in Kunar lost children and many more were injured, prompting school closures and a wave of grief and fear throughout the local community.",
-   "beyond": "The incident raises security concerns for neighboring Pakistan and may affect regional humanitarian aid and education assistance programs.",
-   "category": "Politics & law",
-   "importance": 60,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 3,
-    "durability": 5
-   },
-   "image": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5ee73f794a40b201b3e3190b20319b3a",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
-    },
-    {
-     "name": "The Guardian",
-     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
-    }
-   ],
-   "published": "2026-11-28T11:32:37+00:00",
-   "updated": "2026-11-28T23:41:43.297071+00:00"
-  },
-  {
-   "id": "b33ea9f735a0",
-   "headline": "US, Mexico and Bolivia lose measles elimination status as global deaths hit historic low",
-   "summary": "The World Health Organization reports that worldwide measles deaths have fallen to a historic low, but the United States, Mexico and Bolivia have each lost their measles elimination status this month. The setback signals a resurgence of the disease in these nations and raises concerns about potential outbreaks and cross‑border transmission.",
-   "country": "United States",
-   "regions": [
-    "Mexico",
-    "Bolivia",
-    "Global"
-   ],
-   "inside": "People in the United States now face a higher risk of measles outbreaks, prompting renewed vaccination campaigns and possible public‑health restrictions.",
-   "beyond": "The loss of elimination status increases the chance of measles spreading to neighboring countries, especially Mexico and other nations in the Americas, affecting travel and regional health security.",
-   "category": "Health",
-   "importance": 65,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2025-WHO-measles-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
-    }
-   ],
-   "published": "2026-11-27T12:00:00+00:00",
-   "updated": "2026-11-28T23:41:43.297071+00:00"
   }
  ]
 }
