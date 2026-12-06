@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-06T13:30:21.362426+00:00",
+ "updated": "2026-12-06T21:53:22.884700+00:00",
  "stories": [
+  {
+   "id": "f81485d09036",
+   "headline": "Israeli opposition leader Eisenkot forms emergency government to replace Netanyahu",
+   "summary": "Gadi Eisenkot announced he has secured enough Knesset support to create an emergency coalition and will move to a confidence vote aimed at ousting long‑time prime minister Benjamin Netanyahu. The development signals a possible shift in Israel's domestic policies and its regional diplomatic stance.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "Israeli citizens could experience changes in governance, security policies, and economic direction as a new coalition replaces Netanyahu's administration.",
+   "beyond": "Neighbouring states and international partners may see adjustments in Israel's foreign policy, security coordination, and peace‑process dynamics.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/eb34956c-f180-11f1-b1af-7347ce762d59/w:1024/p:16x9/2026-11-30T101535Z-1578504085-RC2ZBOAITMYJ-RTRMADP-3-ISRAEL-POLITICS-EXPLAINER.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+     "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+     "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot announces new government in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-06T14:29:20+00:00",
+   "updated": "2026-12-06T21:53:22.884700+00:00"
+  },
+  {
+   "id": "0921ca5d1d13",
+   "headline": "Armed attacks in eastern DRC kill aid workers and hamper Ebola response",
+   "summary": "Two aid drivers were killed by armed groups in eastern Democratic Republic of the Congo, disrupting the World Health Organization's effort to contain the Bundibugyo Ebola outbreak. The heightened violence threatens both local containment and the safety of humanitarian staff.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [
+    "Uganda",
+    "Rwanda",
+    "Burundi",
+    "South Sudan"
+   ],
+   "inside": "People in the DRC face increased risk of Ebola infection and reduced access to medical assistance as security deteriorates.",
+   "beyond": "Neighboring countries risk cross‑border spread of Ebola and may experience interruptions to humanitarian operations due to the insecurity.",
+   "category": "Health",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Deadly fighting derails Ebola response in DR Congo",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+    }
+   ],
+   "published": "2026-12-06T12:00:00+00:00",
+   "updated": "2026-12-06T21:53:22.884700+00:00"
+  },
   {
    "id": "0d3f620f408e",
    "headline": "Israel kills Hamas military commander Nafez Sabih in Gaza strike",
@@ -2389,95 +2483,6 @@
    ],
    "published": "2026-11-29T12:00:00+00:00",
    "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "2ecc9aa2f571",
-   "headline": "Israeli leaders meet to negotiate a national unity government",
-   "summary": "Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government after the recent election left no clear majority. The talks focus on power‑sharing arrangements that could end the political deadlock and shape Israel's domestic and foreign policies.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "Middle East",
-    "United States"
-   ],
-   "inside": "Israelis face continued political uncertainty; a unity government could restore stable governance, affect economic policy and security decisions that impact daily life.",
-   "beyond": "Regional actors and the United States monitor the outcome, as Israel's leadership influences the Israeli‑Palestinian conflict and broader Middle‑East stability.",
-   "category": "Politics & law",
-   "importance": 74,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/cfabf1aa-ebef-11f1-976c-81bc2b1dcd65/w:1024/p:16x9/2026-11-23T132900Z-496643064-RC2PTOACXLRR-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
-    },
-    {
-     "name": "France 24",
-     "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-     "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
-    }
-   ],
-   "published": "2026-11-29T11:46:08+00:00",
-   "updated": "2026-11-29T16:56:56.576227+00:00"
-  },
-  {
-   "id": "c82c4e782f39",
-   "headline": "Spain holds snap election as Prime Minister Pedro Sanchez votes",
-   "summary": "Spanish Prime Minister Pedro Sanchez cast his ballot in a snap parliamentary election that could determine whether he remains in power. The vote is being watched closely both within Spain and across Europe as it may reshape the country's political direction.",
-   "country": "Spain",
-   "regions": [
-    "European Union",
-    "Portugal",
-    "France",
-    "Italy"
-   ],
-   "inside": "Spanish voters are heading to the polls, and the election outcome will directly shape domestic policies, the economy, and civil rights under the next government.",
-   "beyond": "The result could shift the balance of power within the EU, affecting coalition building, policy priorities, and Spain's influence on European decisions, which in turn may impact neighboring countries.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/e400c560-ebe8-11f1-8183-77d069279b82/w:1024/p:16x9/EN-20261129-100758-101212-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Spain votes in snap election: PM Sanchez fights to stay in power",
-     "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power"
-    }
-   ],
-   "published": "2026-11-29T12:15:03+00:00",
-   "updated": "2026-11-29T16:56:56.576227+00:00"
   }
  ]
 }
