@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-06T21:53:22.884700+00:00",
+ "updated": "2026-12-07T03:30:50.769424+00:00",
  "stories": [
+  {
+   "id": "db17dd6ce55c",
+   "headline": "Incumbent Adama Barrow wins third term in Gambia's presidential election",
+   "summary": "Adama Barrow was re‑elected as president of The Gambia with about 39% of the vote, defeating main challenger Ousainou Darboe. The vote took place amid rising public concern over inflation and unreliable electricity supply.",
+   "country": "Gambia",
+   "regions": [
+    "Senegal",
+    "West Africa"
+   ],
+   "inside": "Gambians will see a continuation of Barrow's policies for the next five years, influencing economic management, electricity reforms and overall governance.",
+   "beyond": "The result may affect regional diplomatic and trade relations, particularly with neighboring Senegal and other West African states, but the impact is limited.",
+   "category": "Politics & law",
+   "importance": 57,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 7
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "DW",
+     "title": "Barrow seeking third term in Gambia's presidential election",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-06T05:56:00+00:00",
+   "updated": "2026-12-07T03:30:50.769424+00:00"
+  },
+  {
+   "id": "7a4c9aef226a",
+   "headline": "Gambia's President Adama Barrow wins third term in close election",
+   "summary": "Incumbent President Adama Barrow was re‑elected for a third term after a tightly contested vote. His victory comes amid concerns over rising prices, unemployment and irregular migration in the West African nation.",
+   "country": "Gambia",
+   "regions": [
+    "Senegal",
+    "West Africa"
+   ],
+   "inside": "Gambians will experience continuity in government policy, which will shape economic reforms, employment initiatives and migration management.",
+   "beyond": "Neighbouring countries, especially Senegal, may see shifts in cross‑border migration patterns and regional political dynamics.",
+   "category": "Politics & law",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1024/p:16x9/AP26339484694677.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Incumbent Gambian President Barrow secures third term after marble count",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    },
+    {
+     "name": "BBC News",
+     "title": "Gambian president wins third term in tight election",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-06T16:07:15+00:00",
+   "updated": "2026-12-07T03:30:50.769424+00:00"
+  },
+  {
+   "id": "0d6cb3eadc1b",
+   "headline": "Gadi Eisenkot Secures Support to Form Israeli Government, Outlets Report",
+   "summary": "According to reporting from NPR and BBC News, Israeli opposition leader Gadi Eisenkot has notified President Isaac Herzog that he has secured enough support to assemble a coalition government. NPR reports that the agreement sets up a Knesset vote that could see him become the country's next prime minister, though BBC News notes that obstacles to finalizing the government remain.",
+   "country": "Israel",
+   "regions": [],
+   "inside": "According to the reports, Israeli citizens could see a change in national leadership and a new governing coalition if the Knesset confirms Eisenkot in a vote.",
+   "beyond": "The provided reports do not specify the external impacts on other countries.",
+   "category": "Politics & law",
+   "importance": 62,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+     "name": "BBC News",
+     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-06T20:46:57+00:00",
+   "updated": "2026-12-07T03:30:50.769424+00:00"
+  },
+  {
+   "id": "f93be9ce3f4f",
+   "headline": "US military strike kills two on alleged drug-smuggling boat in Caribbean",
+   "summary": "US forces shot down a boat in the Caribbean they said was smuggling drugs, killing two people. The strike is part of a campaign launched in September 2025 that has killed more than 250 people.",
+   "country": "United States",
+   "regions": [
+    "Caribbean",
+    "Latin America"
+   ],
+   "inside": "The two individuals on the boat were killed, and the operation underscores heightened US enforcement against drug trafficking that can affect communities in the Caribbean and the United States.",
+   "beyond": "The strike influences drug‑trafficking routes and may strain relations between the United States and Caribbean/Latin American nations affected by the campaign.",
+   "category": "Politics & law",
+   "importance": 59,
+   "confidence": 9,
+   "scores": {
+    "scale": 5,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=140&quality=85&auto=format&fit=max&s=7b854afa2bb649ef6e181a19df87e7c0",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US military launches another boat strike in Caribbean Sea, killing two",
+     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-06T23:24:58+00:00",
+   "updated": "2026-12-07T03:30:50.769424+00:00"
+  },
   {
    "id": "f81485d09036",
    "headline": "Israeli opposition leader Eisenkot forms emergency government to replace Netanyahu",
@@ -2192,297 +2341,6 @@
    ],
    "published": "2026-11-29T12:00:00+00:00",
    "updated": "2026-11-30T11:36:09.324136+00:00"
-  },
-  {
-   "id": "dec205c28471",
-   "headline": "Spain's right‑wing parties win parliamentary majority, ending Sánchez's rule",
-   "summary": "Spain's general election resulted in a coalition of the centre‑right People's Party and the far‑right Vox securing a parliamentary majority, ending eight years of socialist government under Pedro Sánchez. The outcome paves the way for the first participation of a far‑right party in a Spanish national government since the Franco era, with implications for domestic policy and Spain's role in the EU.",
-   "country": "Spain",
-   "regions": [
-    "European Union",
-    "France",
-    "Portugal"
-   ],
-   "inside": "The new right‑wing coalition will shape policies on the economy, social issues, and regional autonomy, directly influencing the daily lives of Spain's 47 million citizens.",
-   "beyond": "Spain's shift toward the right could affect EU decision‑making on migration, climate policy, and fiscal rules, and may influence political dynamics in neighboring countries such as France and Portugal.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/3de4f708-ec3f-11f1-8506-1991d4929b54/w:1024/p:16x9/2026-11-29T213156Z-834738592-RC2XXOAUWU6V-RTRMADP-3-SPAIN-ELECTION.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Spain election live: Sanchez concedes as right-wing parties win majority of seats",
-     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Right, far-right parties set to win Spain’s elections",
-     "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Spain’s rightwing parties win majority, ending Sánchez era",
-     "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
-    }
-   ],
-   "published": "2026-11-29T16:40:41+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "d9303cb88aa8",
-   "headline": "Spain holds pivotal election with potential far‑right gains",
-   "summary": "Spain is conducting a crucial election that could see the far‑right make gains and possibly unseat Prime Minister Pedro Sánchez. The outcome will shape the country's political direction and may influence broader European politics.",
-   "country": "Spain",
-   "regions": [
-    "European Union",
-    "France",
-    "Portugal"
-   ],
-   "inside": "Spanish voters are deciding whether the left‑wing government stays in power, which will affect domestic policies on the economy, social rights, and public services.",
-   "beyond": "A shift toward the right could alter Spain's stance within the EU, affecting collective decisions on migration, climate policy, and regional security, and may influence neighboring countries' political calculations.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/193cfe30-ec32-11f1-8df8-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T194942Z-1847615930-RC2VXOAYAGNT-RTRMADP-3-SPAIN-ELECTION.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Spaniards vote in contentious election that could see far-right gains",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
-    },
-    {
-     "name": "France 24",
-     "title": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
-     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-    },
-    {
-     "name": "France 24",
-     "title": "Spain vote count under way in election that could see right unseat Sanchez",
-     "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez"
-    }
-   ],
-   "published": "2026-11-29T09:38:16+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "1632ae82580d",
-   "headline": "Pakistan announces troop deployment to Saudi Arabia to reinforce defenses against Houthi attacks",
-   "summary": "Pakistan's military said it will send troops to Saudi Arabia to help strengthen the kingdom's defenses against attacks by Yemen's Iran‑backed Houthi rebels. The deployment signals deeper security cooperation in the Gulf and could shift the regional balance of power.",
-   "country": "Saudi Arabia",
-   "regions": [
-    "Pakistan",
-    "Yemen",
-    "Iran",
-    "Gulf Cooperation Council states"
-   ],
-   "inside": "Saudi residents may see an increased security presence and potentially reduced risk from Houthi missile and drone attacks as Pakistani troops bolster defenses.",
-   "beyond": "The move could heighten tensions with Iran and the Houthi movement, affecting neighboring Gulf states and drawing in broader international actors concerned with regional stability.",
-   "category": "Conflict",
-   "importance": 70,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/85e46f50-ec19-11f1-ad48-f9cf020caef6/w:1024/p:16x9/EN-20261129-170914-171056-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-    },
-    {
-     "name": "France 24",
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-     "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
-    }
-   ],
-   "published": "2026-11-29T11:29:44+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "6dead00c43de",
-   "headline": "Switzerland approves loosening of arms export rules, permitting sales to 36 Western nations",
-   "summary": "Swiss voters backed a referendum that relaxes the country's long‑standing neutrality‑based restrictions on arms exports. The new rules allow weapons to be sold to 36 Western countries even if those states are involved in armed conflict, marking a shift in Switzerland's traditional stance.",
-   "country": "Switzerland",
-   "regions": [
-    "Western Europe",
-    "North America",
-    "NATO member states"
-   ],
-   "inside": "The change could boost Switzerland's defence‑industry revenues but sparks domestic debate over abandoning the historic policy of strict neutrality.",
-   "beyond": "Armed forces in the 36 eligible Western countries may receive Swiss weapons, potentially influencing ongoing wars and altering regional security dynamics.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 5,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Switzerland votes to ease strict arms export rules",
-     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Switzerland votes to ease strict restrictions on arms exports",
-     "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
-    }
-   ],
-   "published": "2026-11-29T14:09:46+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "605dbab21450",
-   "headline": "Greece's Crete sees massive migrant arrival as over 1,700 rescued or land",
-   "summary": "More than 1,000 migrants were rescued at sea and around 700 reached Crete in a 48‑hour period, overwhelming the island's reception facilities. The influx is described by Greece's migration minister as the most difficult arrival of the year, highlighting strains on local services and prompting broader EU migration concerns.",
-   "country": "Greece",
-   "regions": [
-    "European Union",
-    "Turkey",
-    "Mediterranean region"
-   ],
-   "inside": "Greek authorities and local communities on Crete are coping with overcrowded reception centers, stretched emergency services, and the need to provide shelter and basic care for the newly arrived migrants.",
-   "beyond": "The surge adds pressure on EU migration policy, may trigger increased cooperation or tension with neighboring countries such as Turkey, and could influence broader regional discussions on refugee flows across the Mediterranean.",
-   "category": "Migration",
-   "importance": 59,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 5
-   },
-   "image": "https://s.france24.com/media/display/6dd32e8a-ec08-11f1-bf5d-1991d4929b54/w:1024/p:16x9/2026-11-29T114154Z-892825875-RC2MXOAQEIHK-RTRMADP-3-MIGRATION-GREECE.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
-     "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Over 1,000 migrants rescued off Greek coast",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-29T15:51:34+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "3f9754f52c8d",
-   "headline": "Israel greenlights pilot International Stabilization Force in Gaza to disarm Hamas",
-   "summary": "Israel's caretaker government approved a pilot deployment of the US‑backed International Stabilization Force into the Gaza Strip, aiming to disarm Hamas. The move follows a U.S.-brokered cease‑fire framework and marks the first entry of foreign troops into the territory.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories (Gaza)",
-    "United States",
-    "Egypt",
-    "Jordan",
-    "Lebanon"
-   ],
-   "inside": "Gaza residents will experience the presence of foreign troops, which could lead to security operations, displacement, and changes to daily life, while Israelis anticipate a reduction in Hamas capabilities.",
-   "beyond": "The deployment involves U.S.-backed forces and may shift regional power dynamics, affecting neighboring countries and international diplomatic relations.",
-   "category": "Conflict",
-   "importance": 74,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-    }
-   ],
-   "published": "2026-11-29T21:15:54+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
-  },
-  {
-   "id": "878e919a6305",
-   "headline": "UN relief chief condemns Israeli strike that killed two MSF workers in Gaza clinic",
-   "summary": "UN Secretary‑General António Guterres expressed outrage after an Israeli airstrike hit a Médecins Sans Frontières clinic in Gaza City, killing two of its staff. The incident underscores the danger to humanitarian workers and the strain on health services amid the ongoing conflict.",
-   "country": "Palestinian territories",
-   "regions": [
-    "Israel",
-    "Middle East",
-    "International community"
-   ],
-   "inside": "Gaza residents face reduced access to medical care and heightened fear as the strike killed two aid workers, directly impacting families and the broader health system.",
-   "beyond": "The killing has drawn international condemnation, potentially affecting Israel's diplomatic relations and the delivery of humanitarian aid across the region.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
-    }
-   ],
-   "published": "2026-11-29T12:00:00+00:00",
-   "updated": "2026-11-30T00:17:25.978209+00:00"
   }
  ]
 }
