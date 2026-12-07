@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-07T03:30:50.769424+00:00",
+ "updated": "2026-12-07T15:23:07.429997+00:00",
  "stories": [
+  {
+   "id": "b6c893386a02",
+   "headline": "Pakistan blames India for deadly attack on copper mine, halting operations",
+   "summary": "Pakistan has accused India's intelligence agency of orchestrating an attack on the Reko Diq copper‑gold mine that killed eight hostages, including foreign nationals. In response, Canadian miner Barrick halted operations, heightening Pakistan‑India tensions and unsettling foreign investment in the sector.",
+   "country": "Pakistan",
+   "regions": [
+    "India",
+    "Australia",
+    "South Africa",
+    "Canada"
+   ],
+   "inside": "The attack and subsequent suspension of mining work threaten jobs, local revenue, and security for communities near the Reko Diq project in Pakistan.",
+   "beyond": "The incident strains diplomatic relations between Pakistan and India and raises safety concerns for foreign investors and the nationals of Australia, South Africa and Canada involved in the mine.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+    },
+    {
+     "name": "BBC News",
+     "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-06T08:53:14+00:00",
+   "updated": "2026-12-07T15:23:07.429997+00:00"
+  },
+  {
+   "id": "bb6928ba60b8",
+   "headline": "Israeli air strike in Gaza kills Hamas military chief and multiple civilians",
+   "summary": "Israeli forces carried out an air strike in Gaza that killed the Hamas military chief and at least two Palestinian civilians, despite a cease‑fire agreement. The attack comes as the U.S. administration pushes a plan for Hamas disarmament and Israeli withdrawal.",
+   "country": "Israel",
+   "regions": [
+    "Gaza Strip",
+    "Palestinian territories",
+    "United States",
+    "Middle East"
+   ],
+   "inside": "Residents of Gaza face loss of life, heightened insecurity, and disruption of the fragile cease‑fire, directly impacting daily safety and humanitarian conditions.",
+   "beyond": "The strike heightens regional tensions, influences U.S. diplomatic efforts, and could affect neighboring states such as Egypt, Jordan, and Lebanon that are closely linked to the Israeli‑Palestinian conflict.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israeli air strike in Gaza kills at least two Palestinians",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-06T14:55:35+00:00",
+   "updated": "2026-12-07T15:23:07.429997+00:00"
+  },
+  {
+   "id": "8d5cfa332ad3",
+   "headline": "North Korea launches crowdfunding campaign to build warships",
+   "summary": "North Korean state television aired footage of citizens using a smartphone app to donate money for new warships as Kim Jong-un pushes to expand the navy. The campaign shows the regime turning to public financing for military projects and has raised concerns about regional security.",
+   "country": "North Korea",
+   "regions": [
+    "South Korea",
+    "Japan",
+    "United States",
+    "China"
+   ],
+   "inside": "North Korean citizens are being asked to contribute financially via an app, directly supporting the construction of naval vessels and increasing the domestic financial burden.",
+   "beyond": "The addition of new warships could alter the maritime balance in East Asia, prompting security concerns in South Korea, Japan and the United States and potentially affecting diplomatic relations.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/a9225613edd5a6a14f220e4154373b5a1f89fd17/822_4_4154_3325/master/4154.jpg?width=140&quality=85&auto=format&fit=max&s=5e5234e486afbc718b22d85d909ecdee",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "North Korea calls on its citizens to crowdfund warship construction",
+     "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "North Korea turns to crowdfunding to finance warship construction",
+     "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-07T05:58:28+00:00",
+   "updated": "2026-12-07T15:23:07.429997+00:00"
+  },
+  {
+   "id": "c6643b4331c0",
+   "headline": "UN chief warns that international humanitarian law is under worldwide attack",
+   "summary": "UN Secretary‑General António Guterres said that a surge in civilian killings, the destruction of hospitals and schools, the use of hunger as a weapon and the blocking of humanitarian aid indicate a serious assault on international humanitarian law across the globe. He highlighted that these violations threaten the safety and rights of millions of people in conflict zones.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People living in conflict‑affected areas are facing higher risks of death, loss of essential services such as health and education, and starvation as aid is blocked.",
+   "beyond": "The erosion of humanitarian law undermines international norms, pressures other states to respond, and can increase refugee flows and diplomatic tensions worldwide.",
+   "category": "Politics & law",
+   "importance": 84,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 9,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Guterres: International humanitarian law under serious attack worldwide",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168944"
+    }
+   ],
+   "published": "2026-12-07T12:00:00+00:00",
+   "updated": "2026-12-07T15:23:07.429997+00:00"
+  },
+  {
+   "id": "79bcf77e08da",
+   "headline": "UN launches $37 billion appeal to aid 148 million people in 2027",
+   "summary": "The United Nations and partner agencies have issued a $37 billion humanitarian appeal for 2027, aiming to assist 148 million people across 41 countries affected by conflict, disaster and disease. The funding will support food, health, shelter and other essential services to mitigate the crises.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People in the 41 targeted countries will receive food, medical care, shelter and other vital assistance to address immediate humanitarian needs.",
+   "beyond": "The appeal mobilises donor contributions worldwide and helps prevent regional instability that can spill over into neighboring states.",
+   "category": "Other",
+   "importance": 82,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Humanitarians seek $37 billion for aid operations in 2027",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168943"
+    }
+   ],
+   "published": "2026-12-07T12:00:00+00:00",
+   "updated": "2026-12-07T15:23:07.429997+00:00"
+  },
   {
    "id": "db17dd6ce55c",
    "headline": "Incumbent Adama Barrow wins third term in Gambia's presidential election",
@@ -2146,201 +2326,6 @@
    ],
    "published": "2026-11-30T12:00:00+00:00",
    "updated": "2026-12-01T02:05:23.088698+00:00"
-  },
-  {
-   "id": "cbab9c1becb1",
-   "headline": "North Korean leader Kim Jong-un to make state visit to China at Xi's invitation",
-   "summary": "Kim Jong-un will travel to China for his first official state visit, invited by President Xi Jinping, to deepen bilateral cooperation. The meeting is expected to have implications for regional security and could influence US‑North Korea diplomatic dynamics.",
-   "country": "North Korea",
-   "regions": [
-    "China",
-    "United States",
-    "South Korea",
-    "Japan",
-    "East Asia"
-   ],
-   "inside": "North Koreans could see increased economic or political support from China, potentially easing some sanctions or providing aid, which would affect daily life and the regime's stability.",
-   "beyond": "The visit may shift the balance of US‑North Korea talks, raise security concerns in South Korea and Japan, and signal China's role in regional geopolitics.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/c14eae5a-cfc9-11f1-9f80-4b25c96ec90e/w:1024/p:16x9/2026-10-24T062102Z-944458173-RC299OAVSF6R-RTRMADP-3-CHINA-NORTHKOREA.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "North Korea’s Kim to meet with Xi on first official state visit to China",
-     "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
-    },
-    {
-     "name": "NPR",
-     "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
-    },
-    {
-     "name": "BBC News",
-     "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-     "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
-    },
-    {
-     "name": "BBC News",
-     "title": "Kim Jong Un to visit China, says state media",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "DW",
-     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "published": "2026-11-30T02:28:04+00:00",
-   "updated": "2026-11-30T11:36:09.324136+00:00"
-  },
-  {
-   "id": "b02b0abd11a9",
-   "headline": "Spain's conservatives win election and must rely on far‑right parties to form a government",
-   "summary": "The centre‑right People's Party secured a parliamentary majority in Spain but fell short of an absolute majority, requiring the support of the far‑right Vox party to govern. The outcome marks the first time since the Franco era that a far‑right party could influence national policy, raising concerns about shifts in immigration, social and economic policies. Coalition talks are expected to begin soon, with implications for Spain's domestic agenda and its stance within the EU.",
-   "country": "Spain",
-   "regions": [
-    "European Union",
-    "Portugal",
-    "France"
-   ],
-   "inside": "Spanish citizens may see changes to immigration rules, social legislation and public services as the new government balances the People's Party agenda with Vox's far‑right demands.",
-   "beyond": "The coalition could push the EU toward tighter immigration controls and inspire similar right‑wing alliances in other European nations, affecting cross‑border migration and political dynamics.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/efde91b0-ec9b-11f1-b1a0-f9cf020caef6/w:1024/p:16x9/EN-20261130-080416-081058-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Spain's conservative party wins, but will need far-right to govern",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Spain’s far right is triumphant, but the left is not defeated",
-     "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
-     "url": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco"
-    },
-    {
-     "name": "France 24",
-     "title": "Spain: Right and far right parties win legislative elections",
-     "url": "https://www.france24.com/en/video/20261130-spain-right-and-far-right-parties-win-legislative-elections"
-    },
-    {
-     "name": "France 24",
-     "title": "Coalition talks to begin as Spain's right-wing parties win elections",
-     "url": "https://www.france24.com/en/video/20261130-coalition-talks-to-begin-as-spain-s-right-wing-parties-win-elections"
-    },
-    {
-     "name": "France 24",
-     "title": "Spain’s Alberto Nunez Feijoo: The ‘moderate’ technocrat willing to do deals with far right",
-     "url": "https://www.france24.com/en/video/20261130-spain-s-alberto-nunez-feijoo-the-moderate-technocrat-willing-to-do-deals-with-far-right"
-    }
-   ],
-   "published": "2026-11-29T22:23:49+00:00",
-   "updated": "2026-11-30T11:36:09.324136+00:00"
-  },
-  {
-   "id": "e52c8d89507c",
-   "headline": "Former Philippine President Duterte Begins ICC Trial on Drug War Crimes",
-   "summary": "The International Criminal Court opened a trial in The Hague against former Philippine president Rodrigo Duterte, accusing him of crimes against humanity for his anti‑drug campaign that allegedly caused around 30,000 deaths. Duterte has pleaded not guilty and faces the possibility of life imprisonment if convicted.",
-   "country": "Philippines",
-   "regions": [
-    "Netherlands"
-   ],
-   "inside": "The trial addresses the alleged killings of tens of thousands of Filipinos, raising hopes for accountability and potentially influencing future domestic drug policies and justice for victims' families.",
-   "beyond": "The case sets a precedent for holding former heads of state accountable in an international court, signalling to other nations that alleged crimes against humanity may be subject to ICC jurisdiction.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/1e9ab09e-ec9f-11f1-8988-7f8fe5b7a3f8/w:1024/p:16x9/AP26334333685485.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-     "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Ex-Philippine leader Duterte goes on trial for crimes against humanity",
-     "url": "https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity"
-    }
-   ],
-   "published": "2026-11-30T03:09:22+00:00",
-   "updated": "2026-11-30T11:36:09.324136+00:00"
-  },
-  {
-   "id": "eadbefcc7e08",
-   "headline": "Young innovator tackles global water crisis from Baltimore to Tajikistan",
-   "summary": "The piece profiles Noemi Florea, who after witnessing communities in Baltimore without clean water, is developing solutions to address water scarcity worldwide. Her work spans from the United States to Tajikistan, underscoring the pervasive nature of the water crisis even in affluent nations.",
-   "country": "United States",
-   "regions": [
-    "Tajikistan",
-    "Global"
-   ],
-   "inside": "Residents in Baltimore and similar U.S. neighborhoods experience limited access to safe drinking water, affecting health and daily life.",
-   "beyond": "Florea's initiatives aim to bring affordable water technologies to Tajikistan and other countries, potentially improving water security across borders.",
-   "category": "Health",
-   "importance": 85,
-   "confidence": 6,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
-    }
-   ],
-   "published": "2026-11-29T12:00:00+00:00",
-   "updated": "2026-11-30T11:36:09.324136+00:00"
   }
  ]
 }
