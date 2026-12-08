@@ -1,6 +1,320 @@
 {
- "updated": "2026-12-08T05:01:57.687292+00:00",
+ "updated": "2026-12-08T18:28:01.341682+00:00",
  "stories": [
+  {
+   "id": "8edb41b4ccdc",
+   "headline": "AfD leader elected premier of Saxony-Anhalt, first far‑right state government in Germany since WWII",
+   "summary": "Ulrich Siegmund of the Alternative for Germany (AfD) was chosen as governor of Saxony-Anhalt, marking the first time a far‑right party will run a German state since the Nazi era. The election has sparked protests and concerns over potential policy shifts on refugees, integration and minority rights. German leaders have called it a \"profound turning point\" for liberal democracy.",
+   "country": "Germany",
+   "regions": [
+    "European Union",
+    "Poland",
+    "Czech Republic"
+   ],
+   "inside": "Residents of Saxony‑Anhalt could see changes to education, refugee accommodation and integration funding as the new government pursues its far‑right agenda.",
+   "beyond": "The development may influence EU migration policy debates, embolden similar parties across Europe, and affect Germany's diplomatic stance with neighboring states.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/aabe5880-f309-11f1-8bcd-7347ce762d59/w:1024/p:16x9/EN-20261208-130213-130456-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "A far-right party will lead a German state for the first time since the Nazi era",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    },
+    {
+     "name": "France 24",
+     "title": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+     "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era"
+    },
+    {
+     "name": "France 24",
+     "title": "Germany: Far right to lead a state for the first time since the Nazis",
+     "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Far-right politician elected as German state premier for first time since 1945",
+     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+    },
+    {
+     "name": "The Guardian",
+     "title": "German migrant organisations call for protection as far-right premier elected",
+     "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+    }
+   ],
+   "published": "2026-12-08T12:29:28+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "7776b9a27a7f",
+   "headline": "Syria navigates challenging transition two years after fall of Assad regime",
+   "summary": "Two years after the collapse of Bashar al-Assad's rule, Syria remains under the leadership of interim president Ahmad al-Sharaa following the 2024 rebel advance on Damascus. While the security situation has stabilized, many residents report that daily living conditions have grown increasingly difficult. The political transition marks the end of over fifty years of Assad family rule, with the former president having fled to Russia.",
+   "country": "Syria",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Residents experience improved security and stability, but many find day-to-day life more difficult than under the previous regime.",
+   "beyond": "Former president Bashar al-Assad was granted refuge in Russia following the collapse of his government.",
+   "category": "Politics & law",
+   "importance": 57,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Two years after Assad, optimism gives way to realism in Syria",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Two years after Assad's fall: Inside Syria's political transition",
+     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
+    }
+   ],
+   "published": "2026-12-08T05:53:15+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "9d59e7162490",
+   "headline": "Displaced Lebanese families still lack full recovery two years after Hezbollah‑Israel conflict",
+   "summary": "Two years after the Hezbollah‑Israel fighting, many families in southern Lebanon remain displaced and their homes destroyed. Schoolchildren in villages such as Zawtar al‑Gharbiyeh are trying to catch up on missed lessons, highlighting the ongoing humanitarian and reconstruction challenges.",
+   "country": "Lebanon",
+   "regions": [
+    "Israel"
+   ],
+   "inside": "Lebanese residents, especially displaced families, face destroyed homes, loss of livelihoods, and disrupted education as they attempt to return to their villages.",
+   "beyond": "The conflict continues to strain Lebanon‑Israel relations, contributes to regional instability, and affects cross‑border security and humanitarian considerations.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
+    }
+   ],
+   "published": "2026-12-07T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "f95daaa7986e",
+   "headline": "UNHCR Reports Return of Nearly Four Million Displaced Syrians Following Political Transition",
+   "summary": "According to the UN refugee agency, roughly four million Syrian refugees and internally displaced persons have gone back to their homes over the past two years following a political transition. The agency has urged the international community to maintain its support as available humanitarian funding remains insufficient.",
+   "country": "Syria",
+   "regions": [],
+   "inside": "Millions of formerly displaced citizens are re-establishing their lives in their home communities amid ongoing shortages in humanitarian aid.",
+   "beyond": "Countries previously hosting Syrian refugees are impacted by their departure, while the international community faces calls to address shortfalls in humanitarian assistance.",
+   "category": "Migration",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Nearly 4 million Syrians return home two years after political transition",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "2d835844f8a3",
+   "headline": "Violence Disrupts Healthcare Response During Severe Ebola Outbreak in DR Congo",
+   "summary": "Health workers in the Democratic Republic of the Congo are attempting to care for Ebola patients and manage burials while facing active gunfire. Ongoing violence is severely endangering response operations to contain the nation's worst recorded outbreak of the disease.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [],
+   "inside": "Patients and medical workers face direct danger from gunfire while dealing with a deadly Ebola outbreak, complicating medical treatment and safe burials.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 55,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-07.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "817307a23727",
+   "headline": "UN Security Council discusses drug trafficking challenges across Africa",
+   "summary": "The UN Security Council held a briefing on the growing drug trafficking problem in Africa, noting that markets and routes are diversifying. Delegates debated the impact on communities and peace, and considered strategies to combat the scourge.",
+   "country": "African countries",
+   "regions": [],
+   "inside": "Communities across African nations face increased violence, addiction, and economic disruption as drug trafficking expands, directly threatening public safety and livelihoods.",
+   "beyond": "The illicit drug networks extend beyond Africa, influencing drug markets in Europe, the Middle East, and other regions, and posing transnational security and health challenges.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-06-2025-UNODC-Kenya.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168958"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "ba41cdbc59e4",
+   "headline": "UNICEF Warns Intensified Strikes and Power Outages Threaten Millions of Ukrainian Children",
+   "summary": "UNICEF has reported that children in Ukraine are facing their most dangerous winter since the 2022 invasion amid surging drone attacks and strikes on the nation's energy grid. The continuous bombardments have led to extended power cuts that are directly impacting millions across the country.",
+   "country": "Ukraine",
+   "regions": [],
+   "inside": "Children and families are being forced underground for safety while enduring freezing winter conditions and prolonged power outages caused by attacks on energy facilities.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 58,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "e1a2510facf1",
+   "headline": "UN launches initiative to expand university and vocational training for young refugees",
+   "summary": "The United Nations has introduced the \"Aiming Higher\" initiative to remove obstacles that prevent refugee youth from accessing university and vocational education. The program seeks to provide scholarships, credential recognition, and support services across host nations, aiming to improve long‑term integration and economic prospects for displaced young people.",
+   "country": "Global",
+   "regions": [
+    "Various host countries for refugees"
+   ],
+   "inside": "Young refugees in host countries will gain pathways to higher education and vocational training, improving their personal development and employment prospects.",
+   "beyond": "Host nations and donor countries may benefit from better‑educated refugee populations, reduced social tensions, and stronger contributions to local economies.",
+   "category": "Politics & law",
+   "importance": 56,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 5,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNHCR_Aiming_Higher_Odile.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Aiming Higher initiative increases education opportunities for young refugees",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168954"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
+  {
+   "id": "c047423eae0f",
+   "headline": "UN Water Conference launches in Abu Dhabi urging global action on water access",
+   "summary": "The United Nations Water Conference, co‑hosted by the United Arab Emirates and Senegal, opened in Abu Dhabi with Secretary‑General António Guterres emphasizing water as a basic human right and a driver for development, justice and peace. The gathering aims to mobilise international cooperation to ensure universal access to safe water and to address water‑related challenges worldwide.",
+   "country": "Global",
+   "regions": [
+    "United Arab Emirates",
+    "Senegal",
+    "UN member states"
+   ],
+   "inside": "Residents of the United Arab Emirates and Senegal see their nations hosting a high‑profile UN event that could spur national water‑management projects and raise public awareness about water security.",
+   "beyond": "The conference seeks to shape international policies, financing and cooperation on water resources, influencing water‑related development, health and environmental outcomes across many countries and transboundary river basins.",
+   "category": "Politics & law",
+   "importance": 82,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UN-Abu-Dhabi-UAE-water-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168952"
+    }
+   ],
+   "published": "2026-12-08T12:00:00+00:00",
+   "updated": "2026-12-08T18:28:01.341682+00:00"
+  },
   {
    "id": "0dfdaa7afebf",
    "headline": "UK government announces ban on social‑media use for under‑16s starting May 2027",
