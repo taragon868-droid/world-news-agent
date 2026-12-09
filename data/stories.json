@@ -1,6 +1,197 @@
 {
- "updated": "2026-12-09T04:47:59.967222+00:00",
+ "updated": "2026-12-09T20:59:50.574099+00:00",
  "stories": [
+  {
+   "id": "a268874d8308",
+   "headline": "Far-right AfD forms state government in Saxony-Anhalt amid nationwide protests, reports state",
+   "summary": "According to reports from France 24 and The Guardian, Ulrich Siegmund of the Alternative for Germany (AfD) has taken office as premier of Saxony-Anhalt, marking the first far-right leadership of a German state since World War Two. Following the appointment of an eight-member, all-male cabinet, thousands gathered to protest in Saxony-Anhalt and other major German cities. The Guardian also reported that Chancellor Friedrich Merz rejected allegations that members of his party assisted the AfD in securing power.",
+   "country": "Germany",
+   "regions": [],
+   "inside": "Residents of Saxony-Anhalt face governance under a newly appointed AfD cabinet, while citizens across multiple German cities have mobilized in street protests to express concern.",
+   "beyond": "The election of a far-right state premier has heightened international political scrutiny over shifting party dynamics and the decline of centrist politics in Germany.",
+   "category": "Politics & law",
+   "importance": 61,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 4,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/6b432266-f3cd-11f1-a18e-f7e012e49acf/w:1024/p:16x9/EN-20261209-121048-121230-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt"
+    },
+    {
+     "name": "France 24",
+     "title": "AfD takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+     "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Why has the far-right won power in Germany?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-09T13:00:33+00:00",
+   "updated": "2026-12-09T20:59:50.574099+00:00"
+  },
+  {
+   "id": "de33c89a053e",
+   "headline": "Israel's Eisenkot poised to replace Netanyahu after coalition deal with ultra‑Orthodox party",
+   "summary": "Former military chief Gadi Eisenkot is set to oust Prime Minister Benjamin Netanyahu by securing a coalition with an ultra‑Orthodox party, giving him a majority for an upcoming confidence vote. The shift could bring significant changes to Israel's domestic policies and its regional posture.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Gaza",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "Israeli citizens could see changes in government priorities, security strategy, and the influence of religious parties on legislation and public services.",
+   "beyond": "Neighbouring states and the United States may experience altered diplomatic dynamics and security calculations as Israel's leadership and policy direction change.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/e558923a-f3e0-11f1-85f1-79671445f994/w:1024/p:16x9/capture-9c38e400.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
+    },
+    {
+     "name": "BBC News",
+     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-09T14:59:13+00:00",
+   "updated": "2026-12-09T20:59:50.574099+00:00"
+  },
+  {
+   "id": "a0d5b4d95c76",
+   "headline": "Civilian Casualties in Ukraine Reach Highest Level Since Early 2022",
+   "summary": "A new report indicates that civilian harm in Ukraine has reached its peak level since early 2022. In one highlighted incident on 2 November, Russian aerial glide bombs collapsed an underground school in Zaporizhzhia where civilians were receiving humanitarian assistance.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Civilians, particularly in frontline settlements like Komyshuvakha, face heightened dangers of death and injury even while sheltering or seeking humanitarian aid.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 64,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+    }
+   ],
+   "published": "2026-12-09T12:00:00+00:00",
+   "updated": "2026-12-09T20:59:50.574099+00:00"
+  },
+  {
+   "id": "d1e70aa4c8af",
+   "headline": "UN rights chief warns of escalating conflicts and shrinking freedoms in Sudan and Mexico",
+   "summary": "The UN’s top human‑rights official warned that conflicts and repression are worsening, citing Sudanese youths risking their lives to deliver aid and an Indigenous Mexican radio journalist who survived an assassination attempt. The remarks highlight growing threats to fundamental freedoms across multiple regions.",
+   "country": "Sudan",
+   "regions": [
+    "Mexico",
+    "Global"
+   ],
+   "inside": "In Sudan, young people are risking death to bring aid to conflict‑hit areas, reflecting severe insecurity and humanitarian need. In Mexico, an Indigenous radio journalist survived an assassination attempt, underscoring heightened danger for press freedom.",
+   "beyond": "The UN’s warning may shape international human‑rights agendas and prompt other nations to address similar repression and conflict‑related crises.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168967"
+    }
+   ],
+   "published": "2026-12-09T12:00:00+00:00",
+   "updated": "2026-12-09T20:59:50.574099+00:00"
+  },
+  {
+   "id": "37744dcccb06",
+   "headline": "Fighting in DR Congo hampers Ebola response, UN Security Council discusses",
+   "summary": "The UN Security Council met to address ongoing armed conflict in the Democratic Republic of Congo, which is disrupting the response to the country's worst Ebola outbreak that has caused nearly 13,000 infections and over 6,000 deaths. The violence threatens public‑health measures and raises concerns about regional spread.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [
+    "Uganda",
+    "Rwanda",
+    "Burundi",
+    "South Sudan",
+    "Central Africa"
+   ],
+   "inside": "Congolese citizens face higher risk as fighting blocks treatment centres, vaccination campaigns and contact‑tracing, worsening the epidemic and endangering lives.",
+   "beyond": "Neighbouring states risk cross‑border transmission of Ebola, prompting regional health alerts and international monitoring through the UN.",
+   "category": "Health",
+   "importance": 74,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168966"
+    }
+   ],
+   "published": "2026-12-09T12:00:00+00:00",
+   "updated": "2026-12-09T20:59:50.574099+00:00"
+  },
   {
    "id": "aeff8e1b76d6",
    "headline": "Houthi missiles strike Saudi Arabia’s Kingdom Tower, injuring 13",
@@ -2032,233 +2223,6 @@
    ],
    "published": "2026-12-03T12:00:00+00:00",
    "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "da166a236bb2",
-   "headline": "US warns Russia‑Ukraine war could spill over into NATO states",
-   "summary": "U.S. Secretary of State Marco Rubio warned at a NATO summit that the conflict in Ukraine risks spreading to other countries, citing recent Russian missile strikes on Polish territory and urging NATO allies to consider intercepting such attacks. The warning underscores concerns that a broader regional war could have serious security, humanitarian and economic consequences.",
-   "country": "Ukraine",
-   "regions": [
-    "Poland",
-    "NATO member states",
-    "Europe",
-    "Russia"
-   ],
-   "inside": "Ukrainian civilians continue to endure the direct impacts of the war, with the threat of an expanded conflict raising the risk of additional casualties and displacement.",
-   "beyond": "Neighboring NATO countries, especially Poland, face the danger of missile attacks on their soil, and a wider spillover could draw multiple European nations into direct combat, destabilising the region.",
-   "category": "Conflict",
-   "importance": 85,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/47df21bcab6cb97dc735f218618c39b19ce7583d/2144_0_6112_4890/master/6112.jpg?width=140&quality=85&auto=format&fit=max&s=866ae1beff45c59884f9efe0c414bc03",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-     "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-     "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-    },
-    {
-     "name": "France 24",
-     "title": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns",
-     "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
-    },
-    {
-     "name": "BBC News",
-     "title": "Rubio warns Ukraine war risks spreading into other countries",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-02T12:17:05+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
-  },
-  {
-   "id": "69e138083e1b",
-   "headline": "Russian drone attack kills five and injures dozens in Kyiv",
-   "summary": "Russian drones struck central Kyiv, igniting fires and thick smoke that killed at least five people and injured more than 50. The assault heightened fear among residents and underscored the ongoing violence of the Ukraine war.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Poland",
-    "NATO"
-   ],
-   "inside": "Kyiv residents endured deadly explosions, fires, and heavy smoke, resulting in multiple fatalities and dozens of injuries, while many more live in fear of further attacks.",
-   "beyond": "The strike escalates regional tension, prompting concern from neighboring states and NATO allies and influencing security and diplomatic responses across Europe.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-     "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
-     "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
-    }
-   ],
-   "published": "2026-12-02T01:54:24+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
-  },
-  {
-   "id": "bbedf8ff3dd2",
-   "headline": "Pentagon alleges China tested a space‑based weapon",
-   "summary": "The U.S. Pentagon says China has conducted a test of a weapon system deployed in orbit, declaring space a warfighting domain. The United States, which has also placed weapons in space, warns that the development threatens national security and could spark a new arms race.",
-   "country": "China",
-   "regions": [
-    "United States",
-    "Global"
-   ],
-   "inside": "Chinese citizens could face heightened militarisation of space and potential retaliation, though daily life is not directly altered.",
-   "beyond": "Other nations, especially the United States and its allies, may experience increased security tensions and pressure to develop or deploy their own space weapons.",
-   "category": "Politics & law",
-   "importance": 62,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Pentagon accuses China of testing a space-based weapon",
-     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
-    },
-    {
-     "name": "BBC News",
-     "title": "China tested a new space-based weapon, Pentagon says",
-     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-02T10:48:10+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
-  },
-  {
-   "id": "642a10ae7ad0",
-   "headline": "Lake Baikal’s climate signals highlight global water concerns ahead of UN Water Conference",
-   "summary": "Scientists say the world’s deepest lake, Lake Baikal in Siberia, is showing clear signs of climate change, reflecting shifts in temperature and ice cover. The findings are being highlighted at the UN Water Conference, underscoring the importance of freshwater security worldwide.",
-   "country": "Russia",
-   "regions": [
-    "Global"
-   ],
-   "inside": "Rising temperatures and changing ice patterns threaten the lake’s ecosystem, affecting local fisheries, tourism, and the water supply for nearby communities in Russia.",
-   "beyond": "The climate signals from Baikal serve as an early warning for freshwater stress worldwide, informing international water policy and climate negotiations at the UN.",
-   "category": "Climate & disasters",
-   "importance": 78,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 9
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168913",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168913"
-    }
-   ],
-   "published": "2026-12-01T12:00:00+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
-  },
-  {
-   "id": "bc47b9daa5ce",
-   "headline": "Over 100 migrants die in boat sinking off West Africa en route to the Canary Islands",
-   "summary": "More than 100 people are believed to have died when a migrant boat that departed Mauritania for the Canary Islands sank. The tragedy highlights the extreme dangers of the West African migration corridor and will likely influence migration policy discussions in the region.",
-   "country": "Mauritania",
-   "regions": [
-    "Spain (Canary Islands)",
-    "European Union"
-   ],
-   "inside": "Families and communities in Mauritania are directly affected by the loss of loved ones and by heightened fear surrounding migration attempts across the Atlantic route.",
-   "beyond": "The disaster impacts Spain's Canary Islands and the broader EU, prompting concerns over border security, humanitarian response, and migration management policies.",
-   "category": "Migration",
-   "importance": 74,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
-    }
-   ],
-   "published": "2026-12-02T12:00:00+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
-  },
-  {
-   "id": "ac0c09cda11e",
-   "headline": "UNICEF calls for stronger child protection as violence escalates in Myanmar",
-   "summary": "UNICEF reported that more than a dozen children have been killed in recent airstrikes in Myanmar and urged greater protection for boys and girls. The appeal comes as armed conflict and civilian casualties continue to rise across the country.",
-   "country": "Myanmar",
-   "regions": [
-    "Thailand",
-    "Bangladesh",
-    "India",
-    "Laos"
-   ],
-   "inside": "Children in Myanmar are facing lethal airstrikes, with dozens killed and many more at risk, prompting urgent calls for protection and humanitarian aid.",
-   "beyond": "Escalating violence may drive refugees into neighboring Thailand, Bangladesh, India and Laos, straining regional resources and stability.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168915"
-    }
-   ],
-   "published": "2026-12-02T12:00:00+00:00",
-   "updated": "2026-12-02T16:07:31.684769+00:00"
   }
  ]
 }
