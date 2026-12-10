@@ -1,6 +1,297 @@
 {
- "updated": "2026-12-09T20:59:50.574099+00:00",
+ "updated": "2026-12-10T10:25:23.513465+00:00",
  "stories": [
+  {
+   "id": "e1f5a4822eee",
+   "headline": "Israeli Knesset to vote on installing Gadi Eisenkot's minority government, potentially ending Netanyahu's tenure",
+   "summary": "Israel's parliament is scheduled to hold a confidence vote that could install former army chief Gadi Eisenkot as prime minister, replacing long‑time leader Benjamin Netanyahu. The opposition coalition, spanning right‑wing, centrist and left‑wing parties, aims to roll back recent judicial reforms and reshape domestic policy. The outcome will determine Israel's political direction and its regional posture.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "A new Eisenkot government could reverse controversial judicial reforms, alter security and economic policies, and affect everyday life for Israel's nine million citizens.",
+   "beyond": "A shift in Israel's leadership may influence the Israeli‑Palestinian conflict, regional alliances, and the strategic relationship with the United States and other Middle Eastern states.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Knesset to vote on installing new Israeli government on Thursday",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
+    },
+    {
+     "name": "France 24",
+     "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+     "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
+    },
+    {
+     "name": "BBC News",
+     "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot’s minority government set for confidence vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-09T17:28:04+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "bdf560f0bc9a",
+   "headline": "Colombian president says his helicopter was targeted in drone attack that killed a woman",
+   "summary": "President Abelardo de la Espriella said a drone attack aimed at his helicopter in Pasto missed its target, killing a woman and injuring another. He called the incident a terrorist attack, prompting concern from international officials.",
+   "country": "Colombia",
+   "regions": [
+    "United States"
+   ],
+   "inside": "The attack raised immediate security concerns for Colombians, showing that even the president is vulnerable to violent attacks and resulting in civilian casualties.",
+   "beyond": "The incident attracted remarks from the U.S. Secretary of State, indicating diplomatic attention and potential implications for regional security cooperation.",
+   "category": "Politics & law",
+   "importance": 62,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=140&quality=85&auto=format&fit=max&s=bc219b1c00f998b13533cae9590f252d",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Colombia president says his helicopter targeted in drone attack",
+     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+    },
+    {
+     "name": "DW",
+     "title": "Colombia president says he was targeted by drone strike",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Colombia’s president says drone missed him but killed a woman",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-09T23:29:12+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "a5eacf5163ec",
+   "headline": "AfD gains control of Saxony-Anhalt state government in Germany",
+   "summary": "The far‑right Alternative for Germany (AfD) has taken leadership of the eastern state of Saxony‑Anhalt, installing Ulrich Siegmund as premier and unveiling a 100‑day action plan that includes cuts to asylum‑seeker benefits and other populist measures. The development raises concerns about the party’s influence in German politics and its potential impact on immigration policy across Europe.",
+   "country": "Germany",
+   "regions": [
+    "European Union"
+   ],
+   "inside": "Residents of Saxony‑Anhalt will see policy shifts such as reduced benefits for asylum seekers and a new far‑right governing agenda that could affect public services and social cohesion.",
+   "beyond": "The change may shape Germany’s national immigration stance and signal a right‑wing shift that influences EU migration debates and neighboring countries’ approaches to asylum and integration.",
+   "category": "Politics & law",
+   "importance": 62,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "What can Germany's far-right AfD do with its new power in east?",
+     "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+     "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next"
+    }
+   ],
+   "published": "2026-12-09T15:45:58+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "79289710792e",
+   "headline": "US FBI Director Kash Patel makes first visit to Russia in over a decade",
+   "summary": "FBI Director Kash Patel traveled to Moscow for unannounced talks with Russian security officials, marking the first such visit since 2013. The trip, described by the Attorney General as discussions with law‑enforcement counterparts, could signal a shift in US‑Russia security dialogue.",
+   "country": "United States",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "US law‑enforcement and national‑security officials are directly engaged in high‑level talks with Russian counterparts, potentially shaping future investigative cooperation and policy.",
+   "beyond": "The visit may affect broader US‑Russia diplomatic relations and intelligence cooperation, influencing the security calculations of allied nations and other global actors.",
+   "category": "Politics & law",
+   "importance": 56,
+   "confidence": 9,
+   "scores": {
+    "scale": 4,
+    "severity": 6,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/f9f48a2822c815ddcdf5e21e0bdf6b54de1aa20e/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=ec64a0e7ee5597813f83600cc0ffa9af",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+    },
+    {
+     "name": "France 24",
+     "title": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+     "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013"
+    }
+   ],
+   "published": "2026-12-09T22:38:09+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "3ab48dfd2b26",
+   "headline": "Putin's year‑end news conference signals military buildup in Kaliningrad and journalist sentencing",
+   "summary": "Russian President Vladimir Putin held his annual televised news conference, announcing a reinforcement of military forces in the Kaliningrad exclave that borders NATO members. At the same event, a Russian court sentenced investigative journalist Oleg Roldugin to nearly six years in prison, underscoring ongoing repression of dissent amid the Ukraine war.",
+   "country": "Russia",
+   "regions": [
+    "Poland",
+    "Lithuania",
+    "NATO",
+    "Ukraine",
+    "United States"
+   ],
+   "inside": "Russians face increased military activity near Kaliningrad and a crackdown on independent media, affecting both security conditions and civil liberties.",
+   "beyond": "The bolstered Russian presence in Kaliningrad raises security concerns for neighboring Poland and Lithuania and may prompt NATO to adjust its regional posture.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/8c4cf122-f47b-11f1-8910-af8654021c81/w:1024/p:16x9/AFP-20261210-E2363LU-v2-MidRes-RussiaPoliticsPutinPresser.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Putin holds annual year-end news conference amid Ukraine conflict",
+     "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict"
+    },
+    {
+     "name": "France 24",
+     "title": "Live: Russia to bolster Kaliningrad defences, Putin tells year-end news conference",
+     "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Vladimir Putin holds annual televised news conference – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+    }
+   ],
+   "published": "2026-12-10T01:51:28+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "e97dcdc809d9",
+   "headline": "UN launches $2 billion appeal to aid over 11 million people in Myanmar",
+   "summary": "The United Nations and partner agencies have announced a $2 billion fundraising appeal to provide life‑saving assistance and protection to roughly 11.1 million people in Myanmar for 2027. The appeal targets those displaced and vulnerable amid the country's ongoing conflict and humanitarian crisis.",
+   "country": "Myanmar",
+   "regions": [],
+   "inside": "The appeal will fund food, shelter, medical care and protection services for millions of Myanmar citizens who have been displaced or otherwise affected by the conflict.",
+   "beyond": "Donor contributions from around the world will finance the response, and the aid could help reduce refugee flows to neighboring countries.",
+   "category": "Politics & law",
+   "importance": 64,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/19-05-2026-WFP-Myanmar.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168971"
+    }
+   ],
+   "published": "2026-12-09T12:00:00+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
+  {
+   "id": "a972d7d997e4",
+   "headline": "WHO urges six‑month humanitarian truce in DRC to curb Ebola outbreak",
+   "summary": "The WHO chief appealed to the UN Security Council for a six‑month humanitarian cease‑fire in the Democratic Republic of Congo so health workers can safely contain the Ebola epidemic. The call aims to protect civilians and stop further spread of the deadly disease.",
+   "country": "Democratic Republic of Congo",
+   "regions": [
+    "Uganda",
+    "Rwanda",
+    "Burundi",
+    "South Sudan"
+   ],
+   "inside": "A humanitarian truce would allow health teams to reach affected communities in the DRC, improving treatment access and reducing Ebola deaths among the population.",
+   "beyond": "Containing Ebola in the DRC lowers the risk of the virus crossing borders, helping neighboring countries avoid a regional health crisis.",
+   "category": "Health",
+   "importance": 75,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168970"
+    }
+   ],
+   "published": "2026-12-09T12:00:00+00:00",
+   "updated": "2026-12-10T10:25:23.513465+00:00"
+  },
   {
    "id": "a268874d8308",
    "headline": "Far-right AfD forms state government in Saxony-Anhalt amid nationwide protests, reports state",
