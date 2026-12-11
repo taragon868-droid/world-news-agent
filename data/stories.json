@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-11T05:53:04.861809+00:00",
+ "updated": "2026-12-11T23:32:13.856969+00:00",
  "stories": [
+  {
+   "id": "d8ef470322b8",
+   "headline": "Gadi Eisenkot Takes Office as Israeli Prime Minister Following Knesset Vote",
+   "summary": "According to reports from BBC News, The Guardian, and France 24, former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after the Knesset approved a new government. France 24 reported that Eisenkot pledged to expand the size of the military and increase reservist ranks during his first day in office. The Guardian and BBC News noted that this transition marks a major shift in Israeli governance following weeks of negotiations.",
+   "country": "Israel",
+   "regions": [],
+   "inside": "According to France 24, citizens could be impacted by planned expansions to the military and reservist forces. Reports from BBC News and The Guardian indicate the country will experience a broader shift in governance under the newly formed coalition.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 61,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 4,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+    },
+    {
+     "name": "France 24",
+     "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+    }
+   ],
+   "published": "2026-12-10T22:12:55+00:00",
+   "updated": "2026-12-11T23:32:13.856969+00:00"
+  },
+  {
+   "id": "05d4f51dd1de",
+   "headline": "Gadi Eisenkot Becomes Israel's Prime Minister at Head of Diverse Coalition",
+   "summary": "According to reports from BBC News and Al Jazeera, former military chief Gadi Eisenkot has taken office as Israel's new prime minister. The coverage indicates that Eisenkot is leading a politically diverse coalition government that succeeded in unseating Benjamin Netanyahu. Both outlets highlight questions over how the ideologically disparate coalition will govern and implement political change.",
+   "country": "Israel",
+   "regions": [],
+   "inside": "The transition brings a new leadership and a varied coalition into power, directly influencing domestic policy and national governance for the Israeli public.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 64,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Can Gadi Eisenkot deliver political change in Israel?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-11T00:12:22+00:00",
+   "updated": "2026-12-11T23:32:13.856969+00:00"
+  },
+  {
+   "id": "001415a64991",
+   "headline": "Opium Poppy Farming Expands in Myanmar as Poverty and Hunger Persist",
+   "summary": "Opium cultivation in Myanmar expanded by nine percent to cover 58,100 hectares, driven primarily by rural families seeking income to buy food. The most dramatic rise occurred in northern Shan State, where farming of the crop surged by 48 percent.",
+   "country": "Myanmar",
+   "regions": [],
+   "inside": "Impoverished and displaced farming households are increasingly relying on illicit opium cultivation to afford basic necessities like food.",
+   "beyond": "",
+   "category": "Economy & trade",
+   "importance": 51,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 6,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168973"
+    }
+   ],
+   "published": "2026-12-10T12:00:00+00:00",
+   "updated": "2026-12-11T23:32:13.856969+00:00"
+  },
+  {
+   "id": "6b10887188ba",
+   "headline": "Armed Clashes in Eastern DR Congo Disrupt Containment of Major Ebola Outbreak",
+   "summary": "Artillery shelling and armed clashes near a displacement camp in the eastern Democratic Republic of the Congo are hindering operations to control an Ebola outbreak. The number of confirmed infections has now exceeded 13,000 cases.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [],
+   "inside": "Residents and displaced populations face imminent danger from military shelling alongside an uncontrolled, life-threatening viral outbreak that responders cannot easily reach.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 55,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168991"
+    }
+   ],
+   "published": "2026-12-11T12:00:00+00:00",
+   "updated": "2026-12-11T23:32:13.856969+00:00"
+  },
+  {
+   "id": "f93a781746e1",
+   "headline": "WHO supplies emergency surgery kits to Ukrainian hospitals amid rising civilian casualties",
+   "summary": "The World Health Organization has dispatched more than 1,100 trauma kits to key medical facilities in Ukraine as Russian attacks on civilians intensify. The aid aims to bolster treatment capacity for mass‑casualty events and reflects the expanding humanitarian response to the conflict.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Ukrainian hospitals and medical staff receive the kits, enhancing their ability to treat civilians injured by the intensified attacks.",
+   "beyond": "The increased humanitarian assistance underscores the international community's involvement in the war, influencing diplomatic dynamics with Russia and neighboring states.",
+   "category": "Conflict",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168984"
+    }
+   ],
+   "published": "2026-12-11T12:00:00+00:00",
+   "updated": "2026-12-11T23:32:13.856969+00:00"
+  },
   {
    "id": "970bbf47f84e",
    "headline": "Israel approves Gadi Eisenkot as new prime minister, ending Netanyahu's tenure",
@@ -2056,353 +2223,6 @@
    ],
    "published": "2026-12-04T12:00:00+00:00",
    "updated": "2026-12-05T13:21:15.532543+00:00"
-  },
-  {
-   "id": "9ccd2febe3ad",
-   "headline": "US Senate hears Nvidia CEO on chip supply leaks to China, President Trump backs him",
-   "summary": "Nvidia CEO Jensen Huang testified before the US Senate that some restricted chips may have reached China through supply‑chain leakages. President Donald Trump publicly defended Huang, calling chips a powerful weapon and urging protection for the CEO. The hearing highlights concerns over export controls and technology transfer to China.",
-   "country": "United States",
-   "regions": [
-    "China",
-    "global technology markets"
-   ],
-   "inside": "US policymakers and the semiconductor industry face scrutiny over export controls, which could affect domestic chip production, jobs, and national security.",
-   "beyond": "If restricted chips reach China, it could alter the US‑China technology balance, impact global supply chains, and raise security concerns for allied nations.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "DW",
-     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Trump defends Jensen Huang after Senate grilling",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-03T14:57:00+00:00",
-   "updated": "2026-12-04T19:04:14.956585+00:00"
-  },
-  {
-   "id": "c16909f591f8",
-   "headline": "Violent riots in Indonesia's Papua region kill dozens and displace thousands",
-   "summary": "Riots linked to the anniversary of Papua's 1961 independence declaration erupted across several cities in Indonesia's Papua region, leaving at least 60 people dead and thousands displaced. Angry mobs set fire to homes, shops and vehicles, prompting a heavy security response and raising concerns about the region's stability.",
-   "country": "Indonesia",
-   "regions": [
-    "Papua (Indonesia)",
-    "Papua New Guinea"
-   ],
-   "inside": "Residents of Papua faced deadly attacks, with homes and businesses burned, dozens killed, and thousands forced to flee their neighborhoods.",
-   "beyond": "The unrest risks straining Indonesia's relationship with neighboring Papua New Guinea and draws international attention to human‑rights concerns in the region.",
-   "category": "Conflict",
-   "importance": 62,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 3,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=140&quality=85&auto=format&fit=max&s=bb7b4078892d28682b2a3b6d71a9abfe",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
-    },
-    {
-     "name": "BBC News",
-     "title": "How deadly riots in Indonesia's Papua region unfolded",
-     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-03T13:55:56+00:00",
-   "updated": "2026-12-04T19:04:14.956585+00:00"
-  },
-  {
-   "id": "35cb4c572313",
-   "headline": "Meningitis cases surge in Gaza as humanitarian crisis deepens",
-   "summary": "The World Health Organization reports more than 570 suspected meningitis cases in Gaza since mid‑October, a four‑fold increase. The outbreak compounds an already dire humanitarian situation as temperatures fall.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "West Bank",
-    "Middle East"
-   ],
-   "inside": "Gaza residents face a rising risk of meningitis, with over 570 suspected cases overwhelming limited health facilities and threatening lives amid cold weather.",
-   "beyond": "The health threat could spread to neighboring Israel and the West Bank, prompting regional humanitarian and public‑health responses.",
-   "category": "Health",
-   "importance": 62,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Gaza: Suspected meningitis cases quadruple",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
-    }
-   ],
-   "published": "2026-12-04T12:00:00+00:00",
-   "updated": "2026-12-04T19:04:14.956585+00:00"
-  },
-  {
-   "id": "45f90257b1b3",
-   "headline": "Cholera cases rise sharply in flood‑hit Somalia, WHO warns",
-   "summary": "The World Health Organization reports a more than 60% increase in suspected cholera and acute watery diarrhoea cases in Somalia over three weeks as El Niño‑related floods worsen the health situation. The surge threatens public health amid ongoing flooding and displacement, putting pressure on an already strained health system.",
-   "country": "Somalia",
-   "regions": [
-    "Kenya",
-    "Ethiopia",
-    "East Africa"
-   ],
-   "inside": "Somali residents are experiencing a rapid rise in cholera and diarrhoea cases, overwhelming limited health services and increasing the risk of death, especially among those displaced by floods.",
-   "beyond": "The outbreak raises concerns for neighboring East African nations, which could see cross‑border spread of disease and may need to allocate resources for humanitarian assistance.",
-   "category": "Health",
-   "importance": 64,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
-    }
-   ],
-   "published": "2026-12-04T12:00:00+00:00",
-   "updated": "2026-12-04T19:04:14.956585+00:00"
-  },
-  {
-   "id": "7954e923cc2c",
-   "headline": "UN urges removal of aid barriers as Gaza floods worsen",
-   "summary": "The United Nations warned that heavy rains have flooded displacement camps in Gaza, intensifying an already severe humanitarian crisis. It called on authorities to lift obstacles that block the delivery of aid to the affected population.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Middle East",
-    "International humanitarian community"
-   ],
-   "inside": "Residents of Gaza's displacement camps are living in flooded tents, lacking basic shelter, clean water, and medical assistance, putting their health and safety at immediate risk.",
-   "beyond": "The crisis threatens regional stability, pressures neighboring Israel and other Middle Eastern states, and may affect international aid commitments and diplomatic relations.",
-   "category": "Politics & law",
-   "importance": 74,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
-    }
-   ],
-   "published": "2026-12-04T12:00:00+00:00",
-   "updated": "2026-12-04T19:04:14.956585+00:00"
-  },
-  {
-   "id": "e358e369f8ad",
-   "headline": "Venezuelan opposition leader Edmundo González returns from exile amid political transition",
-   "summary": "Former presidential candidate Edmundo González Urrutia arrived back in Venezuela after two years abroad, welcomed by supporters who view him as the legitimate winner of the disputed 2024 election. His return comes as the country navigates a fragile political transition following recent U.S. pressure on the Maduro regime.",
-   "country": "Venezuela",
-   "regions": [
-    "United States",
-    "Colombia",
-    "Brazil",
-    "Latin America"
-   ],
-   "inside": "Venezuelans see González’s return as a potential catalyst for democratic change, but it also raises the risk of protests or crackdowns that could directly impact daily life and civil liberties.",
-   "beyond": "The event may influence U.S. policy toward Venezuela and affect regional stability, prompting reactions from neighboring countries concerned about refugee flows and security.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
-     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
-    },
-    {
-     "name": "BBC News",
-     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
-    }
-   ],
-   "published": "2026-12-04T03:07:38+00:00",
-   "updated": "2026-12-04T09:41:30.093956+00:00"
-  },
-  {
-   "id": "677163f7c6a7",
-   "headline": "Fatal incident at Russian nuclear research centre reported",
-   "summary": "An emergency incident at Russia's nuclear research centre in the Nizhny Novgorod region resulted in five deaths. Officials say radiation levels remain normal and there is no danger to the public or environment.",
-   "country": "Russia",
-   "regions": [],
-   "inside": "The incident directly affected the centre's staff and their families, prompting emergency response and raising safety concerns among local residents.",
-   "beyond": "Neighbouring countries are monitoring the situation for any potential radiation release, although authorities have assured there is no cross‑border risk.",
-   "category": "Energy",
-   "importance": 58,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Russian nuclear research centre reports incident with ‘serious consequences’",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
-     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-04T08:46:49+00:00",
-   "updated": "2026-12-04T09:41:30.093956+00:00"
-  },
-  {
-   "id": "5255295227b6",
-   "headline": "Canada passes bill to accelerate infrastructure projects while abandoning its 2030 emissions target",
-   "summary": "The Canadian House of Commons approved legislation that speeds up the approval of infrastructure projects, shifting focus from regulatory oversight to investment. At the same time, Prime Minister Mark Carney announced that Canada will miss its 2030 emissions reduction goal, outlining a new climate strategy that prioritises incentives over strict regulations.",
-   "country": "Canada",
-   "regions": [
-    "Global"
-   ],
-   "inside": "Canadians will see faster rollout of major infrastructure projects, but the reduced environmental scrutiny and missed emissions target could affect public health, jobs, and regional development.",
-   "beyond": "Canada's higher emissions contribute to global climate change, and changes in its infrastructure policy may influence trade and investment patterns with neighboring countries.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-     "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
-    }
-   ],
-   "published": "2026-12-04T02:03:44+00:00",
-   "updated": "2026-12-04T09:41:30.093956+00:00"
-  },
-  {
-   "id": "2d2c993a716d",
-   "headline": "Child Drowns in Gaza Floods as UN Flags Killing of Palestinian Grandfather in West Bank",
-   "summary": "A five‑year‑old boy died after drowning in flood‑ridden Gaza amid worsening winter storms, while the UN condemned the shooting death of a Palestinian grandfather by Israeli soldiers in the West Bank. The incidents underscore the deepening humanitarian and security crisis facing Palestinians.",
-   "country": "Palestine",
-   "regions": [
-    "Israel"
-   ],
-   "inside": "Gaza residents are confronting deadly floods that threaten lives and exacerbate already dire living conditions, while Palestinians in the West Bank live under the threat of lethal force from Israeli soldiers.",
-   "beyond": "The events have drawn international condemnation and could influence diplomatic pressure, aid decisions, and regional stability across the Middle East.",
-   "category": "Conflict",
-   "importance": 74,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168928"
-    }
-   ],
-   "published": "2026-12-03T12:00:00+00:00",
-   "updated": "2026-12-04T09:41:30.093956+00:00"
   }
  ]
 }
