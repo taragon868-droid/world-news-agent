@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-10T10:25:23.513465+00:00",
+ "updated": "2026-12-11T05:53:04.861809+00:00",
  "stories": [
+  {
+   "id": "970bbf47f84e",
+   "headline": "Israel approves Gadi Eisenkot as new prime minister, ending Netanyahu's tenure",
+   "summary": "Israel's Knesset voted to install former military chief Gadi Eisenkot as prime minister, replacing long‑standing leader Benjamin Netanyahu. Eisenkot pledged to heal internal divisions and restore Israel's international standing, prompting reactions from global leaders. The change marks a shift from four years of far‑right rule to a new government.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "United States",
+    "Middle East",
+    "European Union"
+   ],
+   "inside": "Israeli citizens will experience a change in leadership that could alter domestic policies, security approaches, and the political climate after years of Netanyahu's rule.",
+   "beyond": "The transition is expected to affect diplomatic relations across the Middle East, U.S. policy toward the region, and the broader international community's engagement with Israel and the Israeli‑Palestinian conflict.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/aebf26f0-f4d8-11f1-8e2b-f11af202405b/w:1024/p:16x9/0e2767eb900087a52eebef506efb373c3faaead6.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
+     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
+    },
+    {
+     "name": "France 24",
+     "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+     "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-10T20:16:13+00:00",
+   "updated": "2026-12-11T05:53:04.861809+00:00"
+  },
+  {
+   "id": "db54a02d752f",
+   "headline": "UN offers mechanism to move grain and fertilizer across Black Sea pending political will",
+   "summary": "The head of UNOPS said the United Nations can set up a system to transport grain, fertilizer and other essential commodities across the Black Sea, but it depends on the parties’ political commitment. The proposal aims to ease shortages caused by blockades and restore critical supply chains in the region.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Turkey",
+    "European Union",
+    "Middle East",
+    "North Africa"
+   ],
+   "inside": "Ukrainian farmers and consumers could see their grain exports resume and fertilizer supplies restored, reducing food insecurity and supporting the agricultural sector.",
+   "beyond": "Neighbouring countries and distant markets that rely on Black Sea grain and fertilizer shipments would benefit from stabilized supplies and lower prices.",
+   "category": "Economy & trade",
+   "importance": 76,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/05-05-2026-UNICEF-Power_Cut.jpeg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
+    }
+   ],
+   "published": "2026-12-10T12:00:00+00:00",
+   "updated": "2026-12-11T05:53:04.861809+00:00"
+  },
+  {
+   "id": "2af3f264848a",
+   "headline": "Heavy rains cause deadly floods and displacement in Gaza",
+   "summary": "Heavy rain in Gaza has triggered deadly floods, resulting in deaths, injuries and widespread displacement as damaged infrastructure collapses. The UN OCHA issued a warning after six structures, including three war‑damaged buildings, fell, underscoring the deepening humanitarian crisis.",
+   "country": "Palestine",
+   "regions": [
+    "Israel",
+    "Middle East"
+   ],
+   "inside": "Residents of Gaza are experiencing fatalities, injuries, loss of homes and forced displacement as floods destroy already fragile, war‑damaged structures.",
+   "beyond": "The disaster is prompting increased humanitarian aid requests from neighboring states and international donors, potentially affecting regional stability and resource allocation.",
+   "category": "Climate & disasters",
+   "importance": 66,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+    }
+   ],
+   "published": "2026-12-10T12:00:00+00:00",
+   "updated": "2026-12-11T05:53:04.861809+00:00"
+  },
+  {
+   "id": "6997c784aecd",
+   "headline": "Record 8.7 Million People in South Sudan Face Severe Food Shortages, UN Warns",
+   "summary": "A record 8.7 million people in South Sudan are projected to experience high levels of acute food insecurity during the upcoming lean season. UN agencies attributed the worsening crisis to poor harvests caused by conflict and dry spells, raising famine concerns in five counties.",
+   "country": "South Sudan",
+   "regions": [],
+   "inside": "Millions of residents face life-threatening hunger and potential famine as local harvests have been devastated by dry weather and fighting.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+    }
+   ],
+   "published": "2026-12-10T12:00:00+00:00",
+   "updated": "2026-12-11T05:53:04.861809+00:00"
+  },
+  {
+   "id": "6d0e1f86f956",
+   "headline": "UNICEF Seeks $7.63 Billion to Aid 73 Million Children Globally",
+   "summary": "UNICEF has announced a funding appeal of $7.63 billion for the upcoming year. The requested funds are intended to provide vital, lifesaving humanitarian support to 73 million children around the world.",
+   "country": "Global",
+   "regions": [],
+   "inside": "Vulnerable children worldwide stand to receive critical lifesaving aid and essential support if the funding targets are met.",
+   "beyond": "The appeal calls on international donors and governments across the globe to contribute billions in humanitarian funding.",
+   "category": "Other",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Myanmar.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168972"
+    }
+   ],
+   "published": "2026-12-10T12:00:00+00:00",
+   "updated": "2026-12-11T05:53:04.861809+00:00"
+  },
   {
    "id": "e1f5a4822eee",
    "headline": "Israeli Knesset to vote on installing Gadi Eisenkot's minority government, potentially ending Netanyahu's tenure",
@@ -2219,301 +2403,6 @@
    ],
    "published": "2026-12-03T12:00:00+00:00",
    "updated": "2026-12-04T09:41:30.093956+00:00"
-  },
-  {
-   "id": "203dd0604ad2",
-   "headline": "Nvidia CEO Jensen Huang testifies before US Senate on China chip exports and alleged spy relationship",
-   "summary": "Nvidia chief executive Jensen Huang appeared before the Senate Banking Committee to answer questions about his personal connection to a woman accused of being a Chinese spy and about the export of advanced AI chips to China. Lawmakers from both parties warned him against covering up any wrongdoing, highlighting concerns over national security and technology transfer.",
-   "country": "United States",
-   "regions": [
-    "China",
-    "global AI market"
-   ],
-   "inside": "US lawmakers are probing possible violations of export controls that could lead to restrictions on Nvidia's sales, affecting the company's workforce, investors, and the broader American tech sector.",
-   "beyond": "The hearing could shape US-China technology relations, potentially limiting China's access to cutting‑edge AI hardware and influencing global supply chains and competitive dynamics.",
-   "category": "Politics & law",
-   "importance": 76,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/85b86814-ef3a-11f1-89b0-abf6b28f8633/w:1024/p:16x9/EN-20261203-160220-171548-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "LIVE: Nvidia CEO Jensen Huang at Senate hearing on China chips, Alice Huang",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
-     "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress"
-    },
-    {
-     "name": "France 24",
-     "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
-     "url": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-     "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-03T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "0e6c4eafa413",
-   "headline": "Record-breaking El Niño drives unprecedented global temperature rise",
-   "summary": "The UN's weather agency reports that this year's El Niño is the strongest on record since 1950, pushing global temperatures to new highs. The extreme heat and associated weather disruptions are already affecting communities worldwide and are expected to worsen.",
-   "country": "Global",
-   "regions": [],
-   "inside": "People worldwide are experiencing higher temperatures, more intense heatwaves, floods, and droughts, threatening health, agriculture, and daily livelihoods.",
-   "beyond": "",
-   "category": "Climate & disasters",
-   "importance": 88,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 10,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Record-breaking El Niño pushes global temperatures to new heights",
-     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "UN News",
-     "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
-    }
-   ],
-   "published": "2026-12-03T09:49:12+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "7dac2d359bf9",
-   "headline": "Russian missiles hit Kyiv shopping centre, killing five and injuring dozens",
-   "summary": "Russian missiles struck a shopping centre in Kyiv’s Obolon district, killing five people and wounding 19, marking the third consecutive day of attacks on the Ukrainian capital. The strikes overwhelmed air defences and added to the chaos and civilian casualties in the city.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia"
-   ],
-   "inside": "Residents and shoppers in Kyiv were directly affected, with fatalities, injuries, and damage to the Oasis mall, while air‑defence systems struggled to intercept the attacks.",
-   "beyond": "The strike highlights the ongoing Russia‑Ukraine war, raising security concerns for neighboring states and prompting further international diplomatic and economic responses.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-    }
-   ],
-   "published": "2026-12-03T16:49:43+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "5875bd3e57ba",
-   "headline": "FAO report finds record food production yet hunger persists, with floods in Gaza and displacement in Mozambique",
-   "summary": "The UN Food and Agriculture Organization reports that global farm output and trade have reached historic highs, but hundreds of millions of people remain food‑insecure. At the same time, severe flooding has hit Gaza, and displacement crises are unfolding in Mozambique. The contrast highlights ongoing vulnerability despite overall agricultural gains.",
-   "country": "Global",
-   "regions": [
-    "Palestine (Gaza)",
-    "Mozambique"
-   ],
-   "inside": "In Gaza, heavy rains have caused flooding that damages homes and infrastructure, while in Mozambique, people are being forced to flee their homes due to displacement pressures. Across the world, millions continue to suffer from hunger despite increased food supplies.",
-   "beyond": "Widespread hunger can destabilize economies and trigger migration, affecting neighboring countries and global markets; the Gaza floods and Mozambique displacement also draw regional humanitarian assistance and may strain international aid resources.",
-   "category": "Economy & trade",
-   "importance": 76,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168920"
-    }
-   ],
-   "published": "2026-12-02T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "6344dbaa9914",
-   "headline": "UN chief warns of looming famine in Somalia, South Sudan and Sudan, urges swift global action",
-   "summary": "UN Secretary‑General António Guterres said warning signs of famine are flashing red in Somalia, South Sudan and Sudan and called for immediate international assistance before children begin dying in the thousands. He stressed that famine is not inevitable if rapid aid is mobilised.",
-   "country": "Somalia",
-   "regions": [
-    "South Sudan",
-    "Sudan",
-    "Horn of Africa"
-   ],
-   "inside": "People in Somalia, South Sudan and Sudan face the imminent threat of widespread starvation, especially among children, if food aid and relief are not quickly scaled up.",
-   "beyond": "The crisis could trigger large refugee movements into neighboring states and require substantial humanitarian funding and coordination from the international community.",
-   "category": "Health",
-   "importance": 78,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168919"
-    }
-   ],
-   "published": "2026-12-02T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "5df74efe346b",
-   "headline": "UN Security Council discusses Yemen’s worsening war, hunger and displacement crisis",
-   "summary": "The UN Security Council convened to address the collapse of Yemen’s 2022 truce, as renewed fighting drives record hunger and mass displacement. The humanitarian emergency is deepening amid economic freefall and shrinking aid budgets.",
-   "country": "Yemen",
-   "regions": [
-    "Saudi Arabia",
-    "Oman",
-    "Gulf region"
-   ],
-   "inside": "Yemenis are confronting intensified combat, soaring food insecurity and large‑scale displacement while aid funding shrinks and the economy collapses.",
-   "beyond": "Neighbouring Gulf states face refugee inflows and heightened security concerns, and the crisis strains international humanitarian and diplomatic efforts.",
-   "category": "Conflict",
-   "importance": 81,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168917"
-    }
-   ],
-   "published": "2026-12-02T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "56ee8c86820a",
-   "headline": "UN Security Council debates measures to protect seafarers amid attacks on global shipping lanes",
-   "summary": "The United Nations Security Council held a high‑level debate on protecting seafarers after attacks on commercial vessels in the Strait of Hormuz, the Red Sea and the Black Sea have killed and injured crew members and disrupted maritime traffic. The discussion highlighted the broader impact on the world’s food and energy supply chains and the need for coordinated action to secure key shipping routes.",
-   "country": "Global",
-   "regions": [
-    "Iran",
-    "United Arab Emirates",
-    "Yemen",
-    "Saudi Arabia",
-    "Egypt",
-    "Ukraine",
-    "Russia",
-    "Turkey"
-   ],
-   "inside": "Seafarers from many nations are facing death, injury and prolonged stranding as attacks on vessels make key routes unsafe, while shipping delays raise the cost of food and fuel for citizens worldwide.",
-   "beyond": "Countries that rely on imported food and energy experience price spikes and supply shortages, and the broader economy suffers from disrupted trade flows across multiple regions.",
-   "category": "Economy & trade",
-   "importance": 84,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168924"
-    }
-   ],
-   "published": "2026-12-03T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
-  },
-  {
-   "id": "306fcc795d6b",
-   "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-   "summary": "The top UN official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala, causing casualties among staff. The attack underscores the heightened risks to humanitarian operations amid Sudan's ongoing conflict.",
-   "country": "Sudan",
-   "regions": [],
-   "inside": "The strike directly endangers aid workers and civilians in Nyala, disrupting the delivery of essential humanitarian assistance within Sudan.",
-   "beyond": "The incident raises concerns for international aid agencies and could affect the flow of humanitarian aid from neighboring countries and UN operations.",
-   "category": "Conflict",
-   "importance": 52,
-   "confidence": 8,
-   "scores": {
-    "scale": 5,
-    "severity": 7,
-    "cross_border": 3,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/03-12-2026-sudan-OCHA-4.jpeg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
-    }
-   ],
-   "published": "2026-12-03T12:00:00+00:00",
-   "updated": "2026-12-03T18:10:34.165429+00:00"
   }
  ]
 }
