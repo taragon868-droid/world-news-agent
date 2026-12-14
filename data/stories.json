@@ -1,6 +1,192 @@
 {
- "updated": "2026-12-13T23:48:36.982601+00:00",
+ "updated": "2026-12-14T14:06:53.692269+00:00",
  "stories": [
+  {
+   "id": "b0b0a72147b6",
+   "headline": "Earthquake in China's Gansu province kills over 60, dozens trapped amid freezing weather",
+   "summary": "A 5.4‑magnitude quake struck north‑western China's Gansu province, killing at least 62 people and injuring more than 120. Rescue teams are searching for survivors in sub‑zero temperatures as thousands of homes are damaged.",
+   "country": "China",
+   "regions": [
+    "Gansu",
+    "Ningxia"
+   ],
+   "inside": "Residents of Gansu face deaths, injuries, loss of homes and the added danger of freezing temperatures that hamper rescue efforts.",
+   "beyond": "The event has little direct impact beyond China, though neighboring areas are monitoring the situation and may offer humanitarian assistance.",
+   "category": "Climate & disasters",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+     "name": "BBC News",
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest"
+    },
+    {
+     "name": "The Guardian",
+     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    }
+   ],
+   "published": "2026-12-14T06:46:24+00:00",
+   "updated": "2026-12-14T14:06:53.692269+00:00"
+  },
+  {
+   "id": "b3df49464b51",
+   "headline": "UK accuses Russia of major cyber‑attack on its energy sector",
+   "summary": "The British prime minister says a Russian state‑linked hacking group targeted the United Kingdom’s energy infrastructure, marking the first known cyber‑strike of this type against Britain. In response, London has imposed sanctions on a Russian intelligence unit, while Moscow calls the allegations baseless.",
+   "country": "United Kingdom",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "inside": "UK residents could experience power disruptions, higher energy costs, and heightened concerns over the security of critical services.",
+   "beyond": "The accusation escalates diplomatic tensions between the UK and Russia and may influence broader European energy security and cyber‑defence policies.",
+   "category": "Technology",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+    },
+    {
+     "name": "France 24",
+     "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+     "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "UK accuses Russia of cyberattack on energy sector this summer",
+     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-14T08:05:06+00:00",
+   "updated": "2026-12-14T14:06:53.692269+00:00"
+  },
+  {
+   "id": "dc82d2dd1089",
+   "headline": "Israel's new government approves independent inquiry into October 7 security failures",
+   "summary": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot has approved a state commission to investigate the intelligence and security lapses that allowed Hamas's Oct. 7 attack, which killed over 1,200 people and took more than 250 hostages. The move, opposed by the previous Netanyahu administration, signals a shift toward accountability and could influence domestic politics and regional dynamics.",
+   "country": "Israel",
+   "regions": [
+    "Gaza",
+    "Palestinian territories",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "The investigation will examine how Israeli security agencies missed warning signs, potentially reshaping public trust in the military and intelligence services and affecting political leadership.",
+   "beyond": "Findings could alter Israel's approach to Gaza and the broader Israeli‑Palestinian conflict, and may influence diplomatic relations with regional allies and international partners such as the United States.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/cfb3d4ec-f789-11f1-aa6e-efe0e62d6892/w:1024/p:16x9/2026-12-10T211542Z-1032202643-RC285PAORLZA-RTRMADP-3-ISRAEL-POLITICS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
+     "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Israel’s government approves state commission of inquiry into Oct. 7 attacks security failures",
+     "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
+    },
+    {
+     "name": "France 24",
+     "title": "Israel's new government approves long-awaited October 7 inquiry",
+     "url": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry"
+    },
+    {
+     "name": "France 24",
+     "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+     "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures"
+    },
+    {
+     "name": "NPR",
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    }
+   ],
+   "published": "2026-12-14T07:04:34+00:00",
+   "updated": "2026-12-14T14:06:53.692269+00:00"
+  },
+  {
+   "id": "22a6fce6075a",
+   "headline": "Israel's cabinet launches inquiry into failures preceding the Oct. 7 Hamas attack",
+   "summary": "Israel's newly formed cabinet has approved a state inquiry into the authorities' shortcomings that allowed the deadly Hamas‑led assault on October 7, 2023. The investigation will examine decision‑making in the years leading up to the attack.",
+   "country": "Israel",
+   "regions": [],
+   "inside": "The inquiry aims to uncover how Israeli officials missed warning signs, which could lead to policy changes that affect the safety and security of Israeli citizens.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 64,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-14T11:03:53+00:00",
+   "updated": "2026-12-14T14:06:53.692269+00:00"
+  },
   {
    "id": "125019e4d655",
    "headline": "Trump Urges Zelenskyy to Pursue Moscow Peace Talks as War Escalates",
@@ -1734,155 +1920,6 @@
    ],
    "published": "2026-12-07T12:00:00+00:00",
    "updated": "2026-12-07T15:23:07.429997+00:00"
-  },
-  {
-   "id": "db17dd6ce55c",
-   "headline": "Incumbent Adama Barrow wins third term in Gambia's presidential election",
-   "summary": "Adama Barrow was re‑elected as president of The Gambia with about 39% of the vote, defeating main challenger Ousainou Darboe. The vote took place amid rising public concern over inflation and unreliable electricity supply.",
-   "country": "Gambia",
-   "regions": [
-    "Senegal",
-    "West Africa"
-   ],
-   "inside": "Gambians will see a continuation of Barrow's policies for the next five years, influencing economic management, electricity reforms and overall governance.",
-   "beyond": "The result may affect regional diplomatic and trade relations, particularly with neighboring Senegal and other West African states, but the impact is limited.",
-   "category": "Politics & law",
-   "importance": 57,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "DW",
-     "title": "Barrow seeking third term in Gambia's presidential election",
-     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-06T05:56:00+00:00",
-   "updated": "2026-12-07T03:30:50.769424+00:00"
-  },
-  {
-   "id": "7a4c9aef226a",
-   "headline": "Gambia's President Adama Barrow wins third term in close election",
-   "summary": "Incumbent President Adama Barrow was re‑elected for a third term after a tightly contested vote. His victory comes amid concerns over rising prices, unemployment and irregular migration in the West African nation.",
-   "country": "Gambia",
-   "regions": [
-    "Senegal",
-    "West Africa"
-   ],
-   "inside": "Gambians will experience continuity in government policy, which will shape economic reforms, employment initiatives and migration management.",
-   "beyond": "Neighbouring countries, especially Senegal, may see shifts in cross‑border migration patterns and regional political dynamics.",
-   "category": "Politics & law",
-   "importance": 54,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 6,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1024/p:16x9/AP26339484694677.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Incumbent Gambian President Barrow secures third term after marble count",
-     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
-    },
-    {
-     "name": "BBC News",
-     "title": "Gambian president wins third term in tight election",
-     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-06T16:07:15+00:00",
-   "updated": "2026-12-07T03:30:50.769424+00:00"
-  },
-  {
-   "id": "0d6cb3eadc1b",
-   "headline": "Gadi Eisenkot Secures Support to Form Israeli Government, Outlets Report",
-   "summary": "According to reporting from NPR and BBC News, Israeli opposition leader Gadi Eisenkot has notified President Isaac Herzog that he has secured enough support to assemble a coalition government. NPR reports that the agreement sets up a Knesset vote that could see him become the country's next prime minister, though BBC News notes that obstacles to finalizing the government remain.",
-   "country": "Israel",
-   "regions": [],
-   "inside": "According to the reports, Israeli citizens could see a change in national leadership and a new governing coalition if the Knesset confirms Eisenkot in a vote.",
-   "beyond": "The provided reports do not specify the external impacts on other countries.",
-   "category": "Politics & law",
-   "importance": 62,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-    },
-    {
-     "name": "BBC News",
-     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-06T20:46:57+00:00",
-   "updated": "2026-12-07T03:30:50.769424+00:00"
-  },
-  {
-   "id": "f93be9ce3f4f",
-   "headline": "US military strike kills two on alleged drug-smuggling boat in Caribbean",
-   "summary": "US forces shot down a boat in the Caribbean they said was smuggling drugs, killing two people. The strike is part of a campaign launched in September 2025 that has killed more than 250 people.",
-   "country": "United States",
-   "regions": [
-    "Caribbean",
-    "Latin America"
-   ],
-   "inside": "The two individuals on the boat were killed, and the operation underscores heightened US enforcement against drug trafficking that can affect communities in the Caribbean and the United States.",
-   "beyond": "The strike influences drug‑trafficking routes and may strain relations between the United States and Caribbean/Latin American nations affected by the campaign.",
-   "category": "Politics & law",
-   "importance": 59,
-   "confidence": 9,
-   "scores": {
-    "scale": 5,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=140&quality=85&auto=format&fit=max&s=7b854afa2bb649ef6e181a19df87e7c0",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "US military launches another boat strike in Caribbean Sea, killing two",
-     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-06T23:24:58+00:00",
-   "updated": "2026-12-07T03:30:50.769424+00:00"
   }
  ]
 }
