@@ -1,6 +1,390 @@
 {
- "updated": "2026-12-14T14:06:53.692269+00:00",
+ "updated": "2026-12-15T11:27:36.857343+00:00",
  "stories": [
+  {
+   "id": "cd15a9d05530",
+   "headline": "US-hosted G20 summit in Florida draws key absences and focuses on AI, energy, and Trump‑Xi talks",
+   "summary": "The G20 summit at Trump National Doral in Miami convenes leaders of the world's largest economies, but notable figures such as Saudi Crown Prince Mohammed bin Salman and Russian President Vladimir Putin are absent, and South Africa's president was barred. The agenda centers on artificial‑intelligence regulation, energy policy, and a private dinner between President Donald Trump and Chinese President Xi Jinping, signaling potential shifts in global economic and security dynamics.",
+   "country": "United States",
+   "regions": [
+    "Saudi Arabia",
+    "Russia",
+    "South Africa",
+    "China",
+    "Other G20 member states"
+   ],
+   "inside": "U.S. businesses and consumers could feel immediate effects from any agreements on AI standards, energy production, or trade that emerge from the summit, influencing jobs, technology adoption, and market stability.",
+   "beyond": "Decisions on AI governance, energy policy, and diplomatic ties will shape regulatory frameworks and economic relations for the other G20 nations and the broader global economy.",
+   "category": "Politics & law",
+   "importance": 84,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+     "name": "BBC News",
+     "title": "Diplomacy and Trump branding collide at G20 summit",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "'Some of them I do not like': Trump on G20 leaders",
+     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
+    }
+   ],
+   "published": "2026-12-14T09:03:21+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "7d00de8eda99",
+   "headline": "Putin claims Russia did not invade Ukraine during G20 address",
+   "summary": "Speaking by video link at the G20 summit in Florida, President Vladimir Putin denied that Russia's war in Ukraine was an invasion, describing it as a self‑determination effort and blaming sanctions for Europe's deindustrialisation. The remarks were met with criticism from U.S. President Donald Trump and European leaders, highlighting ongoing diplomatic tensions.",
+   "country": "Russia",
+   "regions": [
+    "Ukraine",
+    "United States",
+    "European Union",
+    "Global"
+   ],
+   "inside": "Ukrainians continue to endure the war and its humanitarian toll, while Russian citizens receive the official narrative that the conflict is not an invasion, shaping public opinion and policy.",
+   "beyond": "The denial fuels diplomatic friction with the United States and European nations, influences sanctions regimes, and impacts global security calculations.",
+   "category": "Politics & law",
+   "importance": 86,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 8,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/6c299cd6-f7f7-11f1-8d86-83105f3b55ed/w:1024/p:16x9/EN-20261214-203257-203455-CS-01.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+     "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+     "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-14T20:07:37+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "5cf40bd5ae51",
+   "headline": "Putin says Russia is ready to work with Ukraine, the US and Europe in G20 address",
+   "summary": "In a rare video address to the G20, President Vladimir Putin declared that Russia is open to cooperating with Ukraine, the United States and European nations to achieve peace. The statement sparked sharp criticism from European leaders, underscoring the ongoing international pressure to end the war in Ukraine.",
+   "country": "Russia",
+   "regions": [
+    "Ukraine",
+    "United States",
+    "European Union",
+    "G20 member states"
+   ],
+   "inside": "Russian and Ukrainian citizens could see a potential shift toward diplomatic negotiations that may affect the intensity of the conflict and civilian safety in both countries.",
+   "beyond": "A Russian openness to peace could reshape relations with the US, Europe and other G20 nations, influencing sanctions, aid flows and broader geopolitical stability.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+    },
+    {
+     "name": "NPR",
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+    }
+   ],
+   "published": "2026-12-14T17:00:49+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "175496c8f60c",
+   "headline": "Morocco appoints first ambassador to Israel, deepening diplomatic ties",
+   "summary": "King Mohammed VI named Zineb Bentahila as Morocco's inaugural ambassador to Israel, a move that follows the 2020 normalization accord and comes as Israel forms a new government. The appointment is intended to expand political, economic and security cooperation between the two nations.",
+   "country": "Morocco",
+   "regions": [
+    "Israel",
+    "Middle East",
+    "North Africa"
+   ],
+   "inside": "Moroccans may experience increased trade, tourism and cultural exchanges as diplomatic channels open, though immediate daily life changes are modest.",
+   "beyond": "The posting signals stronger Morocco‑Israel relations, potentially reshaping regional alliances and encouraging other Arab states to deepen ties with Israel.",
+   "category": "Politics & law",
+   "importance": 55,
+   "confidence": 9,
+   "scores": {
+    "scale": 4,
+    "severity": 5,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/7a1da7d0-f7fa-11f1-9acd-bff35957a09a/w:1024/p:16x9/AFP-20260116-bial06642-v1-HighRes-Bial06642.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Morocco appoints first ambassador to Israel to deepen ties",
+     "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    }
+   ],
+   "published": "2026-12-14T20:13:27+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "4def2f912913",
+   "headline": "Syria discovers two additional suspected chemical weapons, informs UN Security Council",
+   "summary": "Syrian authorities reported finding two more large chemical bombs similar to those used in the 2017 sarin attack. The discovery was presented to the UN Security Council by the OPCW chief, underscoring ongoing concerns about chemical weapons in the conflict.",
+   "country": "Syria",
+   "regions": [
+    "United Nations",
+    "International community"
+   ],
+   "inside": "The finding heightens the risk of chemical attacks on civilians within Syria, reinforcing fears for public safety and health.",
+   "beyond": "The discovery prompted discussion at the UN Security Council, influencing global non‑proliferation policy and raising security concerns among other nations.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169002"
+    }
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "37947dbe7fae",
+   "headline": "UN reports rising civilian toll in Ukraine war and crises in DR Congo and Afghanistan",
+   "summary": "UN human rights chief Volker Türk said civilian casualties in Russia's full‑scale invasion of Ukraine have reached their highest level since 2022. Ongoing fighting in the Democratic Republic of Congo is disrupting health care, while a harsh winter is deepening hardship in Afghanistan.",
+   "country": "Ukraine",
+   "regions": [
+    "Democratic Republic of Congo",
+    "Afghanistan",
+    "Europe"
+   ],
+   "inside": "Ukrainian civilians are experiencing a surge in deaths, injuries and displacement as the war intensifies, worsening human‑rights violations across the country.",
+   "beyond": "The conflict threatens European security, fuels refugee flows and economic strain, while health disruptions in the DR Congo and winter hardship in Afghanistan can spill over borders through disease spread and migration.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+    }
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "3a31f952eace",
+   "headline": "UN Security Council discusses escalating Russian attacks on Ukraine",
+   "summary": "The UN Security Council held a briefing on the worsening situation in Ukraine, noting a surge in Russian drone strikes and civilian casualties. The meeting highlighted the growing damage and humanitarian toll as the conflict intensifies.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "European Union",
+    "NATO member states",
+    "Global"
+   ],
+   "inside": "Ukrainian civilians are experiencing increased drone attacks, rising casualties, and widespread destruction of homes and infrastructure.",
+   "beyond": "The escalation heightens security concerns for neighboring countries, NATO allies, and the broader international community, potentially influencing diplomatic and economic responses worldwide.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 8,
+    "durability": 9
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Ukraine under fire",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
+    }
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "656bd5efa0d9",
+   "headline": "Violence in Sudan's Blue Nile displaces over 250,000 people, UNICEF reports",
+   "summary": "UNICEF says that insecurity in Sudan's Blue Nile state has forced more than 257,000 people to flee their homes this year, about half of them children. The displacement reflects escalating violence in the region and adds pressure to humanitarian response efforts.",
+   "country": "Sudan",
+   "regions": [
+    "South Sudan",
+    "Ethiopia",
+    "Chad"
+   ],
+   "inside": "Hundreds of thousands of Sudanese, many of them children, have lost their homes and livelihoods, facing urgent needs for shelter, food, and protection.",
+   "beyond": "The mass displacement risks spilling over into neighboring countries as refugees seek safety, potentially straining resources and stability in South Sudan, Ethiopia, and Chad.",
+   "category": "Conflict",
+   "importance": 65,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168997"
+    }
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "249060132119",
+   "headline": "El Niño threatens over two million children in Burundi with flooding, displacement and disease",
+   "summary": "More than two million children in Burundi are facing heightened risks due to El Niño‑related heavy rains. The resulting floods are causing displacement and increasing the spread of disease among the young population.",
+   "country": "Burundi",
+   "regions": [],
+   "inside": "Children are experiencing flooding, being forced from their homes, and confronting heightened disease risk as a result of El Niño‑driven weather.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 59,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "El Niño threatens more than 2 million children in Burundi",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168996"
+    }
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
+  {
+   "id": "fea75f1925ef",
+   "headline": "UNICEF warns child homicide rates in Latin America and Caribbean are three times the global average",
+   "summary": "UNICEF reports that homicide rates among children and adolescents in Latin America and the Caribbean are more than three times higher than the world average. The surge in armed violence is causing a sharp rise in child deaths across the region.",
+   "country": "Global",
+   "regions": [
+    "Latin America",
+    "Caribbean"
+   ],
+   "inside": "Children and teenagers in the affected countries face a dramatically higher risk of being killed, leading to loss of life, trauma for families, and a climate of insecurity.",
+   "beyond": "The alarming figures are likely to prompt international humanitarian and policy responses, influencing aid allocations and child‑protection initiatives worldwide.",
+   "category": "Health",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 3,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Child homicide rates in Latin America and Caribbean triple global average",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169003"
+    }
+   ],
+   "published": "2026-12-15T12:00:00+00:00",
+   "updated": "2026-12-15T11:27:36.857343+00:00"
+  },
   {
    "id": "b0b0a72147b6",
    "headline": "Earthquake in China's Gansu province kills over 60, dozens trapped amid freezing weather",
@@ -1525,401 +1909,6 @@
    ],
    "published": "2026-12-08T12:00:00+00:00",
    "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "0dfdaa7afebf",
-   "headline": "UK government announces ban on social‑media use for under‑16s starting May 2027",
-   "summary": "The United Kingdom will prohibit children under 16 from accessing major social‑media platforms such as TikTok, Instagram, Facebook and YouTube beginning 26 May 2027. Non‑compliant services face fines of up to 10 % of global revenue, and the rule could extend to around 150 online services.",
-   "country": "United Kingdom",
-   "regions": [
-    "Global (social‑media platforms)"
-   ],
-   "inside": "All UK residents younger than 16 will be blocked from using the listed platforms, limiting their ability to view feeds, interact with content and receive algorithmic recommendations.",
-   "beyond": "International platforms will face large fines based on worldwide earnings, prompting possible changes to their services worldwide and encouraging other nations to consider similar age‑restriction policies.",
-   "category": "Politics & law",
-   "importance": 66,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/b94d4b0e-e549-11f1-9034-1bac47ab2f5d/w:1024/p:16x9/d13615008b57d94a226f74a7421468ebd77d149f.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
-     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
-    },
-    {
-     "name": "The Guardian",
-     "title": "UK under-16s social media ban could apply to 150 online services",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "UK to enforce under-16 social media ban from May 2027",
-     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-07T22:52:37+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "793222b59871",
-   "headline": "Heavy rains flood Gaza, worsening humanitarian crisis as Yemen hunger deepens and Sudan endures drone attacks",
-   "summary": "The UN reports that persistent heavy rains have caused flooding and displacement in Gaza, increasing humanitarian needs. At the same time, hunger levels are rising sharply in Yemen, and drone strikes are intensifying conflict in Sudan. These combined events heighten regional instability and demand urgent aid.",
-   "country": "Palestine",
-   "regions": [
-    "Yemen",
-    "Sudan",
-    "Israel"
-   ],
-   "inside": "In Gaza, the rains have inundated homes and shelters, forcing more residents to flee and stretching already limited humanitarian assistance.",
-   "beyond": "The worsening crisis in Gaza and Yemen strains international aid resources and may affect neighboring Israel and regional stability, while Sudan's drone attacks risk spillover into adjacent countries.",
-   "category": "Climate & disasters",
-   "importance": 68,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "d412e806f34c",
-   "headline": "UN Security Council receives briefing on Iran's nuclear programme",
-   "summary": "The United Nations Security Council held a briefing to receive the latest updates on monitoring and verifying Iran's nuclear activities. The session highlights ongoing international concern over Tehran's nuclear programme and its implications for regional security and diplomacy.",
-   "country": "Iran",
-   "regions": [
-    "Israel",
-    "Gulf Cooperation Council states",
-    "United States",
-    "European Union"
-   ],
-   "inside": "Iranians may face heightened international scrutiny, potential sanctions, and domestic policy shifts as the nuclear programme is examined by the UN.",
-   "beyond": "Other nations, especially regional rivals and global powers, confront security risks, diplomatic tensions, and possible economic repercussions linked to Iran's nuclear developments.",
-   "category": "Politics & law",
-   "importance": 84,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 9
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-03-2026-Unsplash-Iran-Tehran-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "760a891d1d48",
-   "headline": "UN General Assembly backs UNRWA, urges Israel to lift restrictions and calls for funding support",
-   "summary": "The UN General Assembly adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA). It demanded that Israel remove operational restrictions on the agency and urged member states to address its critical funding shortfall. The move aims to preserve essential services for millions of Palestinian refugees.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "United States",
-    "European Union",
-    "Middle East"
-   ],
-   "inside": "Palestinian refugees risk losing access to education, health care, and other vital assistance if UNRWA's funding and operations are curtailed.",
-   "beyond": "Donor nations may face pressure to increase contributions, and the dispute could heighten diplomatic tensions in the region, affecting broader Middle‑East stability.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "6c779179c9c1",
-   "headline": "UN Envoy Says ICJ Rohingya Genocide Ruling Tests Security Council Action",
-   "summary": "The UN Special Envoy to the Security Council warned that the International Court of Justice's historic ruling on the Rohingya genocide is a litmus test for the Council's ability to act together. The decision highlights ongoing humanitarian, legal, and political challenges in Myanmar and its ripple effects across the region.",
-   "country": "Myanmar",
-   "regions": [
-    "Bangladesh",
-    "India",
-    "Thailand",
-    "Southeast Asia"
-   ],
-   "inside": "The ruling directly impacts the Rohingya and other Myanmar citizens by shaping prospects for justice, accountability, and future security measures within the country.",
-   "beyond": "Neighboring states face continued refugee pressures and regional stability concerns, while the Security Council's response could influence international norms on genocide prevention worldwide.",
-   "category": "Politics & law",
-   "importance": 80,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-WFP-Myanmar-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Live: Myanmar crisis in the spotlight",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "03b521f788b6",
-   "headline": "UN urges warring parties in eastern DRC to protect civilians amid renewed fighting",
-   "summary": "UN Human Rights Council investigators called for immediate protection of civilians as fighting flares up again in North and South Kivu provinces of the Democratic Republic of Congo. The renewed violence threatens large numbers of civilians and risks further destabilising the region.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [
-    "Rwanda",
-    "Uganda",
-    "Burundi"
-   ],
-   "inside": "Civilians in North and South Kivu face heightened danger of death, injury, displacement and human‑rights abuses as fighting resumes.",
-   "beyond": "The conflict could generate refugee flows and cross‑border insecurity affecting neighboring Rwanda, Uganda and Burundi.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/28-01-2026_WFP_DRC.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168945"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T05:01:57.687292+00:00"
-  },
-  {
-   "id": "b6c893386a02",
-   "headline": "Pakistan blames India for deadly attack on copper mine, halting operations",
-   "summary": "Pakistan has accused India's intelligence agency of orchestrating an attack on the Reko Diq copper‑gold mine that killed eight hostages, including foreign nationals. In response, Canadian miner Barrick halted operations, heightening Pakistan‑India tensions and unsettling foreign investment in the sector.",
-   "country": "Pakistan",
-   "regions": [
-    "India",
-    "Australia",
-    "South Africa",
-    "Canada"
-   ],
-   "inside": "The attack and subsequent suspension of mining work threaten jobs, local revenue, and security for communities near the Reko Diq project in Pakistan.",
-   "beyond": "The incident strains diplomatic relations between Pakistan and India and raises safety concerns for foreign investors and the nationals of Australia, South Africa and Canada involved in the mine.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
-    },
-    {
-     "name": "BBC News",
-     "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-06T08:53:14+00:00",
-   "updated": "2026-12-07T15:23:07.429997+00:00"
-  },
-  {
-   "id": "bb6928ba60b8",
-   "headline": "Israeli air strike in Gaza kills Hamas military chief and multiple civilians",
-   "summary": "Israeli forces carried out an air strike in Gaza that killed the Hamas military chief and at least two Palestinian civilians, despite a cease‑fire agreement. The attack comes as the U.S. administration pushes a plan for Hamas disarmament and Israeli withdrawal.",
-   "country": "Israel",
-   "regions": [
-    "Gaza Strip",
-    "Palestinian territories",
-    "United States",
-    "Middle East"
-   ],
-   "inside": "Residents of Gaza face loss of life, heightened insecurity, and disruption of the fragile cease‑fire, directly impacting daily safety and humanitarian conditions.",
-   "beyond": "The strike heightens regional tensions, influences U.S. diplomatic efforts, and could affect neighboring states such as Egypt, Jordan, and Lebanon that are closely linked to the Israeli‑Palestinian conflict.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Israeli strike kills Hamas military chief in Gaza",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Israeli air strike in Gaza kills at least two Palestinians",
-     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-06T14:55:35+00:00",
-   "updated": "2026-12-07T15:23:07.429997+00:00"
-  },
-  {
-   "id": "8d5cfa332ad3",
-   "headline": "North Korea launches crowdfunding campaign to build warships",
-   "summary": "North Korean state television aired footage of citizens using a smartphone app to donate money for new warships as Kim Jong-un pushes to expand the navy. The campaign shows the regime turning to public financing for military projects and has raised concerns about regional security.",
-   "country": "North Korea",
-   "regions": [
-    "South Korea",
-    "Japan",
-    "United States",
-    "China"
-   ],
-   "inside": "North Korean citizens are being asked to contribute financially via an app, directly supporting the construction of naval vessels and increasing the domestic financial burden.",
-   "beyond": "The addition of new warships could alter the maritime balance in East Asia, prompting security concerns in South Korea, Japan and the United States and potentially affecting diplomatic relations.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/a9225613edd5a6a14f220e4154373b5a1f89fd17/822_4_4154_3325/master/4154.jpg?width=140&quality=85&auto=format&fit=max&s=5e5234e486afbc718b22d85d909ecdee",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "North Korea calls on its citizens to crowdfund warship construction",
-     "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "North Korea turns to crowdfunding to finance warship construction",
-     "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-07T05:58:28+00:00",
-   "updated": "2026-12-07T15:23:07.429997+00:00"
-  },
-  {
-   "id": "c6643b4331c0",
-   "headline": "UN chief warns that international humanitarian law is under worldwide attack",
-   "summary": "UN Secretary‑General António Guterres said that a surge in civilian killings, the destruction of hospitals and schools, the use of hunger as a weapon and the blocking of humanitarian aid indicate a serious assault on international humanitarian law across the globe. He highlighted that these violations threaten the safety and rights of millions of people in conflict zones.",
-   "country": "Global",
-   "regions": [],
-   "inside": "People living in conflict‑affected areas are facing higher risks of death, loss of essential services such as health and education, and starvation as aid is blocked.",
-   "beyond": "The erosion of humanitarian law undermines international norms, pressures other states to respond, and can increase refugee flows and diplomatic tensions worldwide.",
-   "category": "Politics & law",
-   "importance": 84,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Guterres: International humanitarian law under serious attack worldwide",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168944"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-07T15:23:07.429997+00:00"
-  },
-  {
-   "id": "79bcf77e08da",
-   "headline": "UN launches $37 billion appeal to aid 148 million people in 2027",
-   "summary": "The United Nations and partner agencies have issued a $37 billion humanitarian appeal for 2027, aiming to assist 148 million people across 41 countries affected by conflict, disaster and disease. The funding will support food, health, shelter and other essential services to mitigate the crises.",
-   "country": "Global",
-   "regions": [],
-   "inside": "People in the 41 targeted countries will receive food, medical care, shelter and other vital assistance to address immediate humanitarian needs.",
-   "beyond": "The appeal mobilises donor contributions worldwide and helps prevent regional instability that can spill over into neighboring states.",
-   "category": "Other",
-   "importance": 82,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Humanitarians seek $37 billion for aid operations in 2027",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168943"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-07T15:23:07.429997+00:00"
   }
  ]
 }
