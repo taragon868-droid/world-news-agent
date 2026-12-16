@@ -1,6 +1,214 @@
 {
- "updated": "2026-12-15T11:27:36.857343+00:00",
+ "updated": "2026-12-16T05:57:28.041488+00:00",
  "stories": [
+  {
+   "id": "dc1dfebbacc1",
+   "headline": "Russia and Ukraine complete first phase of largest prisoner swap of the war",
+   "summary": "Russia and Ukraine each released 500 prisoners of war in the first leg of a major exchange, the biggest since the conflict began. The swap, brokered by the United States after talks in Abu Dhabi, took place in Belarus and is part of a larger planned exchange of over 1,700 prisoners per side.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Belarus",
+    "United Arab Emirates",
+    "United States"
+   ],
+   "inside": "Ukrainian families are reunited with 500 of their captured soldiers, providing relief and a morale boost to the population.",
+   "beyond": "The exchange, facilitated by U.S. mediation and agreed in Abu Dhabi, impacts Russia‑Ukraine relations and signals diplomatic activity that could influence regional stability and future negotiations.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/bd2bcf0a-f89c-11f1-bc2c-c96e65c7c051/w:1024/p:16x9/2026-12-15T151359Z-904365081-RC2F8PAZCR34-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
+    },
+    {
+     "name": "BBC News",
+     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-15T14:38:06+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
+  {
+   "id": "e2cc3c883e72",
+   "headline": "Three Salvadoran soldiers killed in clashes with Haitian gangs",
+   "summary": "Three Salvadoran troops deployed to Haiti were killed while fighting local gangs as part of an anti‑gang operation. The incident underscores the dangers faced by foreign forces and the volatility of Haiti's security situation.",
+   "country": "Haiti",
+   "regions": [
+    "El Salvador",
+    "Caribbean region"
+   ],
+   "inside": "The deaths occur amid a broader crackdown that affects Haitian civilians, who face increased violence and uncertainty as foreign soldiers engage armed groups.",
+   "beyond": "The loss of Salvadoran soldiers may strain El Salvador‑Haiti ties and raise regional concerns about the use of foreign troops in Haiti's security efforts.",
+   "category": "Conflict",
+   "importance": 61,
+   "confidence": 8,
+   "scores": {
+    "scale": 5,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/855b916e-f8fb-11f1-a4fa-b345180e84f4/w:1024/p:16x9/AP26341647525777.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+     "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-16T03:18:17+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
+  {
+   "id": "fb7a80f0f79d",
+   "headline": "UN General Assembly President calls for balanced AI policies to manage risks and seize benefits",
+   "summary": "The UN General Assembly President warned that while artificial intelligence can accelerate development, widening access gaps and safety concerns could undermine its promise. He urged member states to adopt clear‑eyed policies that mitigate risks and ensure equitable opportunities.",
+   "country": "Global",
+   "regions": [
+    "All member states"
+   ],
+   "inside": "People worldwide could experience faster economic growth and improved services from AI, but also face risks such as job displacement, bias, and safety hazards if safeguards are not put in place.",
+   "beyond": "National AI strategies and international standards shaped by UN discussions will affect trade, security, and regulatory frameworks across countries, influencing global competition and cooperation.",
+   "category": "Technology",
+   "importance": 82,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 7,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UN-GA-artificial-intelligence.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169009"
+    }
+   ],
+   "published": "2026-12-15T12:00:00+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
+  {
+   "id": "78e4c841f965",
+   "headline": "UN says Cuba faces its toughest year in decades amid tightened US sanctions",
+   "summary": "A UN official warned that Cuba is experiencing its most difficult year in recent history as health, water and food needs have surged after the United States tightened sanctions in January. The sanctions are straining essential services and deepening shortages across the island.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Latin America"
+   ],
+   "inside": "Cuban residents are confronting severe shortages of food, clean water and medical supplies, leading to heightened hardship in daily life.",
+   "beyond": "The tightened U.S. sanctions also impact American companies and diplomatic ties, and may influence regional trade and political dynamics in the Caribbean and Latin America.",
+   "category": "Politics & law",
+   "importance": 71,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Cuba facing its ‘most difficult year’ in decades",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169010"
+    }
+   ],
+   "published": "2026-12-15T12:00:00+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
+  {
+   "id": "7989503265fd",
+   "headline": "UN inquiry finds Russia forced a patriotic curriculum on Ukrainian children in occupied areas, constituting persecution",
+   "summary": "An independent UN investigation concluded that Russia imposed a Russian‑centric, militarised school curriculum on children living in occupied parts of Ukraine, eroding their Ukrainian identity. The report classifies this forced indoctrination as a crime against humanity and highlights it as part of broader persecution in the conflict.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "International community"
+   ],
+   "inside": "Ukrainian children in occupied territories are compelled to study Russian‑approved lessons that promote patriotism and military values, stripping away Ukrainian language and culture and violating their right to education.",
+   "beyond": "The finding intensifies international scrutiny of Russia, potentially influencing diplomatic relations, sanctions, and legal actions by other states and global institutions.",
+   "category": "Politics & law",
+   "importance": 65,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169007"
+    }
+   ],
+   "published": "2026-12-15T12:00:00+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
+  {
+   "id": "0707ddef85d8",
+   "headline": "Libyan factions near election deal as UN warns against external conflict",
+   "summary": "The UN Security Council discussed Libya's stalled election timeline, noting that rival blocs have signed a UN‑brokered agreement to hold presidential and parliamentary polls within two years. More than half of the High Council of State members now back the deal, and the council cautioned that Libya must not become a battleground for outside powers.",
+   "country": "Libya",
+   "regions": [
+    "North Africa"
+   ],
+   "inside": "Libyan citizens could see a return to democratic processes, with elections potentially reshaping governance, civil rights, and public services.",
+   "beyond": "A stable Libya reduces the risk of regional spill‑over conflicts and limits opportunities for foreign powers to intervene, affecting neighboring states and broader Mediterranean security.",
+   "category": "Politics & law",
+   "importance": 62,
+   "confidence": 6,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-04-2026-WFP-Lebanon-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169006"
+    }
+   ],
+   "published": "2026-12-15T12:00:00+00:00",
+   "updated": "2026-12-16T05:57:28.041488+00:00"
+  },
   {
    "id": "cd15a9d05530",
    "headline": "US-hosted G20 summit in Florida draws key absences and focuses on AI, energy, and Trump‑Xi talks",
@@ -1441,474 +1649,6 @@
    ],
    "published": "2026-12-09T12:00:00+00:00",
    "updated": "2026-12-09T20:59:50.574099+00:00"
-  },
-  {
-   "id": "aeff8e1b76d6",
-   "headline": "Houthi missiles strike Saudi Arabia’s Kingdom Tower, injuring 13",
-   "summary": "The Iran‑aligned Houthi movement launched missiles at Riyadh’s iconic Kingdom Tower, causing damage to the skyscraper and injuring 13 people. The attack is the latest in a series of strikes on Saudi infrastructure, highlighting the ongoing spill‑over of the Yemen conflict into the Saudi capital.",
-   "country": "Saudi Arabia",
-   "regions": [
-    "Yemen",
-    "Iran",
-    "Gulf region"
-   ],
-   "inside": "Thirteen people were wounded and the landmark tower was damaged, prompting evacuations and raising security concerns for residents and workers in Riyadh.",
-   "beyond": "The strike escalates tensions between Saudi Arabia and the Houthi rebels in Yemen, drawing in Iran as a regional backer and heightening security worries across the Gulf states.",
-   "category": "Conflict",
-   "importance": 66,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/45d7539c1271b4c48ed03fb3d38000077c30eaca/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=5772c6f6627229cf72b578999627d9de",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-    },
-    {
-     "name": "DW",
-     "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-     "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "published": "2026-12-09T01:16:30+00:00",
-   "updated": "2026-12-09T04:47:59.967222+00:00"
-  },
-  {
-   "id": "2cb6ca43253a",
-   "headline": "US Senate Fails to Block Nuclear Technology Sharing Deal with Saudi Arabia",
-   "summary": "According to reports by The Guardian and Al Jazeera, the US Senate did not advance a resolution aimed at blocking a 30-year agreement to share nuclear technology with Saudi Arabia. The outlets report that critics and experts have raised proliferation concerns, pointing to past remarks by Saudi leadership regarding regional rival Iran.",
-   "country": "United States",
-   "regions": [
-    "Saudi Arabia",
-    "Iran",
-    "Middle East"
-   ],
-   "inside": "The failed vote removes a congressional obstacle, allowing the US administration to proceed with exporting nuclear technology under the proposed bilateral agreement.",
-   "beyond": "The technology transfer affects regional security dynamics in the Middle East, amid reported concerns over potential nuclear proliferation and responses from regional adversaries such as Iran.",
-   "category": "Politics & law",
-   "importance": 71,
-   "confidence": 7,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/05db27ca64676952868baacd405b7c5d5715f4db/125_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=4aad2fff3d3a84520cd698e6f6bf8494",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
-     "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
-    }
-   ],
-   "published": "2026-12-08T23:49:34+00:00",
-   "updated": "2026-12-09T04:47:59.967222+00:00"
-  },
-  {
-   "id": "dace0f46a64f",
-   "headline": "UN warns funding cuts could endanger Somali civilians, especially children",
-   "summary": "The UN Office for the Coordination of Humanitarian Affairs says that sharp reductions in humanitarian funding are putting Somali civilians, particularly children, at risk of catastrophic outcomes. Somalia has re‑entered the top‑ten humanitarian appeals for 2027, and the shortfall threatens essential food, health and protection services.",
-   "country": "Somalia",
-   "regions": [
-    "Kenya",
-    "Ethiopia",
-    "Horn of Africa"
-   ],
-   "inside": "Somali families, especially children, may lose access to food, medical care and other life‑saving assistance as aid budgets shrink.",
-   "beyond": "Reduced aid could increase refugee flows and strain resources in neighboring Kenya and Ethiopia, affecting regional stability.",
-   "category": "Other",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 2,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNICEF-Somalia.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-09T04:47:59.967222+00:00"
-  },
-  {
-   "id": "385666a8b8b7",
-   "headline": "UN agency reports rise in gender‑based violence in crises and launches aid appeal",
-   "summary": "A UN agency says gender‑based violence is surging in conflict‑affected areas worldwide, with Sudan highlighted as a hotspot where displaced women face rape and exploitation. The agency has launched a humanitarian appeal to provide critical assistance to victims.",
-   "country": "Sudan",
-   "regions": [
-    "Various crisis‑affected regions worldwide"
-   ],
-   "inside": "Women and girls fleeing conflict in Sudan are being raped, abused, and exploited, especially in overcrowded displacement camps.",
-   "beyond": "The UN appeal seeks international funding and coordination, influencing humanitarian responses in multiple countries facing similar crises.",
-   "category": "Other",
-   "importance": 69,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNFPA_Afghanistan.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-09T04:47:59.967222+00:00"
-  },
-  {
-   "id": "8edb41b4ccdc",
-   "headline": "AfD leader elected premier of Saxony-Anhalt, first far‑right state government in Germany since WWII",
-   "summary": "Ulrich Siegmund of the Alternative for Germany (AfD) was chosen as governor of Saxony-Anhalt, marking the first time a far‑right party will run a German state since the Nazi era. The election has sparked protests and concerns over potential policy shifts on refugees, integration and minority rights. German leaders have called it a \"profound turning point\" for liberal democracy.",
-   "country": "Germany",
-   "regions": [
-    "European Union",
-    "Poland",
-    "Czech Republic"
-   ],
-   "inside": "Residents of Saxony‑Anhalt could see changes to education, refugee accommodation and integration funding as the new government pursues its far‑right agenda.",
-   "beyond": "The development may influence EU migration policy debates, embolden similar parties across Europe, and affect Germany's diplomatic stance with neighboring states.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/aabe5880-f309-11f1-8bcd-7347ce762d59/w:1024/p:16x9/EN-20261208-130213-130456-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "A far-right party will lead a German state for the first time since the Nazi era",
-     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
-    },
-    {
-     "name": "France 24",
-     "title": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
-     "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era"
-    },
-    {
-     "name": "France 24",
-     "title": "Germany: Far right to lead a state for the first time since the Nazis",
-     "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Far-right politician elected as German state premier for first time since 1945",
-     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
-    },
-    {
-     "name": "The Guardian",
-     "title": "German migrant organisations call for protection as far-right premier elected",
-     "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-    }
-   ],
-   "published": "2026-12-08T12:29:28+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "7776b9a27a7f",
-   "headline": "Syria navigates challenging transition two years after fall of Assad regime",
-   "summary": "Two years after the collapse of Bashar al-Assad's rule, Syria remains under the leadership of interim president Ahmad al-Sharaa following the 2024 rebel advance on Damascus. While the security situation has stabilized, many residents report that daily living conditions have grown increasingly difficult. The political transition marks the end of over fifty years of Assad family rule, with the former president having fled to Russia.",
-   "country": "Syria",
-   "regions": [
-    "Russia"
-   ],
-   "inside": "Residents experience improved security and stability, but many find day-to-day life more difficult than under the previous regime.",
-   "beyond": "Former president Bashar al-Assad was granted refuge in Russia following the collapse of his government.",
-   "category": "Politics & law",
-   "importance": 57,
-   "confidence": 7,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Two years after Assad, optimism gives way to realism in Syria",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Two years after Assad's fall: Inside Syria's political transition",
-     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
-    }
-   ],
-   "published": "2026-12-08T05:53:15+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "9d59e7162490",
-   "headline": "Displaced Lebanese families still lack full recovery two years after Hezbollah‑Israel conflict",
-   "summary": "Two years after the Hezbollah‑Israel fighting, many families in southern Lebanon remain displaced and their homes destroyed. Schoolchildren in villages such as Zawtar al‑Gharbiyeh are trying to catch up on missed lessons, highlighting the ongoing humanitarian and reconstruction challenges.",
-   "country": "Lebanon",
-   "regions": [
-    "Israel"
-   ],
-   "inside": "Lebanese residents, especially displaced families, face destroyed homes, loss of livelihoods, and disrupted education as they attempt to return to their villages.",
-   "beyond": "The conflict continues to strain Lebanon‑Israel relations, contributes to regional instability, and affects cross‑border security and humanitarian considerations.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 7,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
-    }
-   ],
-   "published": "2026-12-07T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "f95daaa7986e",
-   "headline": "UNHCR Reports Return of Nearly Four Million Displaced Syrians Following Political Transition",
-   "summary": "According to the UN refugee agency, roughly four million Syrian refugees and internally displaced persons have gone back to their homes over the past two years following a political transition. The agency has urged the international community to maintain its support as available humanitarian funding remains insufficient.",
-   "country": "Syria",
-   "regions": [],
-   "inside": "Millions of formerly displaced citizens are re-establishing their lives in their home communities amid ongoing shortages in humanitarian aid.",
-   "beyond": "Countries previously hosting Syrian refugees are impacted by their departure, while the international community faces calls to address shortfalls in humanitarian assistance.",
-   "category": "Migration",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Nearly 4 million Syrians return home two years after political transition",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "2d835844f8a3",
-   "headline": "Violence Disrupts Healthcare Response During Severe Ebola Outbreak in DR Congo",
-   "summary": "Health workers in the Democratic Republic of the Congo are attempting to care for Ebola patients and manage burials while facing active gunfire. Ongoing violence is severely endangering response operations to contain the nation's worst recorded outbreak of the disease.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [],
-   "inside": "Patients and medical workers face direct danger from gunfire while dealing with a deadly Ebola outbreak, complicating medical treatment and safe burials.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 55,
-   "confidence": 7,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-07.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "817307a23727",
-   "headline": "UN Security Council discusses drug trafficking challenges across Africa",
-   "summary": "The UN Security Council held a briefing on the growing drug trafficking problem in Africa, noting that markets and routes are diversifying. Delegates debated the impact on communities and peace, and considered strategies to combat the scourge.",
-   "country": "African countries",
-   "regions": [],
-   "inside": "Communities across African nations face increased violence, addiction, and economic disruption as drug trafficking expands, directly threatening public safety and livelihoods.",
-   "beyond": "The illicit drug networks extend beyond Africa, influencing drug markets in Europe, the Middle East, and other regions, and posing transnational security and health challenges.",
-   "category": "Politics & law",
-   "importance": 76,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-06-2025-UNODC-Kenya.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168958"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "ba41cdbc59e4",
-   "headline": "UNICEF Warns Intensified Strikes and Power Outages Threaten Millions of Ukrainian Children",
-   "summary": "UNICEF has reported that children in Ukraine are facing their most dangerous winter since the 2022 invasion amid surging drone attacks and strikes on the nation's energy grid. The continuous bombardments have led to extended power cuts that are directly impacting millions across the country.",
-   "country": "Ukraine",
-   "regions": [],
-   "inside": "Children and families are being forced underground for safety while enduring freezing winter conditions and prolonged power outages caused by attacks on energy facilities.",
-   "beyond": "",
-   "category": "Conflict",
-   "importance": 58,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "e1a2510facf1",
-   "headline": "UN launches initiative to expand university and vocational training for young refugees",
-   "summary": "The United Nations has introduced the \"Aiming Higher\" initiative to remove obstacles that prevent refugee youth from accessing university and vocational education. The program seeks to provide scholarships, credential recognition, and support services across host nations, aiming to improve long‑term integration and economic prospects for displaced young people.",
-   "country": "Global",
-   "regions": [
-    "Various host countries for refugees"
-   ],
-   "inside": "Young refugees in host countries will gain pathways to higher education and vocational training, improving their personal development and employment prospects.",
-   "beyond": "Host nations and donor countries may benefit from better‑educated refugee populations, reduced social tensions, and stronger contributions to local economies.",
-   "category": "Politics & law",
-   "importance": 56,
-   "confidence": 7,
-   "scores": {
-    "scale": 6,
-    "severity": 5,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNHCR_Aiming_Higher_Odile.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Aiming Higher initiative increases education opportunities for young refugees",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168954"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
-  },
-  {
-   "id": "c047423eae0f",
-   "headline": "UN Water Conference launches in Abu Dhabi urging global action on water access",
-   "summary": "The United Nations Water Conference, co‑hosted by the United Arab Emirates and Senegal, opened in Abu Dhabi with Secretary‑General António Guterres emphasizing water as a basic human right and a driver for development, justice and peace. The gathering aims to mobilise international cooperation to ensure universal access to safe water and to address water‑related challenges worldwide.",
-   "country": "Global",
-   "regions": [
-    "United Arab Emirates",
-    "Senegal",
-    "UN member states"
-   ],
-   "inside": "Residents of the United Arab Emirates and Senegal see their nations hosting a high‑profile UN event that could spur national water‑management projects and raise public awareness about water security.",
-   "beyond": "The conference seeks to shape international policies, financing and cooperation on water resources, influencing water‑related development, health and environmental outcomes across many countries and transboundary river basins.",
-   "category": "Politics & law",
-   "importance": 82,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UN-Abu-Dhabi-UAE-water-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168952"
-    }
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "updated": "2026-12-08T18:28:01.341682+00:00"
   }
  ]
 }
