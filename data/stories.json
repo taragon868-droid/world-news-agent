@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-17T19:01:30.992178+00:00",
+ "updated": "2026-12-17T23:38:24.452301+00:00",
  "stories": [
+  {
+   "id": "70d3da0da36a",
+   "headline": "ICC issues arrest warrants for senior Venezuelan officials over alleged crimes against humanity",
+   "summary": "The International Criminal Court has unsealed arrest warrants for two high‑ranking Venezuelan security officials accused of torture and sexual violence against political opponents of President Nicolás Maduro. The move signals heightened international scrutiny of Venezuela’s crackdown on dissent and could influence diplomatic relations.",
+   "country": "Venezuela",
+   "regions": [
+    "International"
+   ],
+   "inside": "Venezuelan citizens, especially opposition supporters, face increased legal and political pressure as the regime confronts international criminal charges, potentially affecting the climate of repression and future political negotiations.",
+   "beyond": "The warrants engage the global community, prompting other states and international bodies to consider cooperation with the ICC and possibly reshaping diplomatic ties with Venezuela.",
+   "category": "Politics & law",
+   "importance": 64,
+   "confidence": 9,
+   "scores": {
+    "scale": 5,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
+     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+    }
+   ],
+   "published": "2026-12-17T16:51:48+00:00",
+   "updated": "2026-12-17T23:38:24.452301+00:00"
+  },
+  {
+   "id": "0e5d80d0ac1f",
+   "headline": "UN Urges Safe Aid Delivery in South Sudan Amid Rising Violence and Launches $1.9 Billion Appeal",
+   "summary": "The United Nations peacekeeping chief has called on South Sudanese leaders to grant safe, unhindered access for humanitarian operations following reports of surging violence against civilians. The appeal coincides with the launch of a $1.9 billion aid plan by the UN and its partners to address critical humanitarian needs.",
+   "country": "South Sudan",
+   "regions": [],
+   "inside": "Civilians face increasing violence and depend on critical relief efforts that require unimpeded humanitarian access across the country.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 58,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 7,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
+    }
+   ],
+   "published": "2026-12-17T12:00:00+00:00",
+   "updated": "2026-12-17T23:38:24.452301+00:00"
+  },
   {
    "id": "e86688279da3",
    "headline": "Four Nepalese UN peacekeepers killed in Israeli strike on Golan position",
