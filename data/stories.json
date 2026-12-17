@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-17T00:05:27.381429+00:00",
+ "updated": "2026-12-17T05:53:01.670975+00:00",
  "stories": [
+  {
+   "id": "462cd9a8146a",
+   "headline": "India Reaches Major Trade Accords With the European Union and the United States",
+   "summary": "India has finalized a landmark free trade agreement with the European Union that encompasses a combined population of two billion people. Additionally, India and the United States concluded an interim trade deal following months of friction over tariffs. Officials anticipate that both pacts will bolster their respective economies, despite lingering caution regarding their overall impact.",
+   "country": "India",
+   "regions": [
+    "European Union",
+    "United States"
+   ],
+   "inside": "The agreements are expected to influence national economic growth and trade opportunities, though some stakeholders remain cautious about the domestic outcomes.",
+   "beyond": "The deals resolve tariff tensions with the United States and establish an expansive free trade framework connecting European markets with India.",
+   "category": "Economy & trade",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 6,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "DW",
+     "title": "India-US trade deal: What's at stake for the Indian economy?",
+     "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "India and EU sign trade deal covering 2 billion people",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-16T14:27:00+00:00",
+   "updated": "2026-12-17T05:53:01.670975+00:00"
+  },
   {
    "id": "1b5d4f9f8757",
    "headline": "Canada intelligence chief links Iran to Toronto synagogue and US consulate attacks",
