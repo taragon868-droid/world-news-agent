@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-17T23:38:24.452301+00:00",
+ "updated": "2026-12-18T05:24:27.426083+00:00",
  "stories": [
+  {
+   "id": "d8dcf0a7e0e2",
+   "headline": "Egypt to train civilian police force for Gaza under US‑backed peace board",
+   "summary": "Egypt has signed an agreement with a US‑backed Board of Peace and a Palestinian administration to train a new civilian police force for Gaza. The programme, involving about 400 Palestinians, aims to replace Hamas rule with a security structure that could reshape governance in the war‑torn enclave.",
+   "country": "Palestine",
+   "regions": [
+    "Egypt",
+    "Israel",
+    "United States",
+    "Middle East"
+   ],
+   "inside": "Gaza residents could see a shift in daily security and law enforcement as a new civilian police force replaces Hamas‑run security, potentially affecting safety, movement and civil rights.",
+   "beyond": "The deal ties Egypt and the United States more closely to Gaza’s governance, influencing Israeli security calculations and broader regional stability in the Middle East.",
+   "category": "Politics & law",
+   "importance": 69,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+     "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-17T21:58:47+00:00",
+   "updated": "2026-12-18T05:24:27.426083+00:00"
+  },
+  {
+   "id": "1c3f7530ff29",
+   "headline": "UN loss and damage climate fund releases first payments to five vulnerable nations",
+   "summary": "The United Nations' loss and damage climate fund has made its inaugural disbursement of $84 million to Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. The cash, representing less than 3 % of the total demand, is intended to help these countries recover from climate‑related losses and build resilience.",
+   "country": "Global",
+   "regions": [],
+   "inside": "People in Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu will receive cash to support recovery, rebuilding and climate‑resilience projects after extreme weather events.",
+   "beyond": "The payouts set a precedent for climate‑finance mechanisms, encouraging other vulnerable nations to seek similar support and influencing international climate policy.",
+   "category": "Climate & disasters",
+   "importance": 64,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "New climate fund approves first tranche of $84m for five countries",
+     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-17T16:38:34+00:00",
+   "updated": "2026-12-18T05:24:27.426083+00:00"
+  },
+  {
+   "id": "058e5c74f397",
+   "headline": "UN Security Council reviews progress on holding attackers of peacekeepers accountable",
+   "summary": "The United Nations Security Council met in New York to evaluate how well it is advancing the prosecution of those who deliberately target UN peacekeepers, after recent fatalities including four killed by Israeli fire in the Golan Heights. The session follows a unanimous resolution six months earlier calling for stronger action, and highlights the ongoing challenges in securing justice for attacks on Blue Helmets.",
+   "country": "Global",
+   "regions": [
+    "Israel",
+    "Syria (Golan Heights)",
+    "United Nations member states"
+   ],
+   "inside": "The deaths of UN peacekeepers raise safety concerns for the multinational troops serving in conflict zones and affect the families and governments of the personnel involved.",
+   "beyond": "Accountability measures set precedents for international law, influence diplomatic relations with Israel and other conflict parties, and impact how future peacekeeping missions are conducted worldwide.",
+   "category": "Politics & law",
+   "importance": 76,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
+    }
+   ],
+   "published": "2026-12-17T12:00:00+00:00",
+   "updated": "2026-12-18T05:24:27.426083+00:00"
+  },
+  {
+   "id": "c731a2ed7f05",
+   "headline": "UN Security Council meets after Israeli strike kills UN peacekeepers and addresses Gaza crisis",
+   "summary": "The UN Security Council convened following an Israeli attack in the Golan Heights that killed four UN peacekeepers and injured eleven, prompting discussion of the long‑standing Israel‑Syria ceasefire force. Delegates also examined Israel’s occupation of Palestinian territories, the humanitarian emergency in Gaza and ongoing settler violence.",
+   "country": "Israel",
+   "regions": [
+    "Syria",
+    "Palestine (Gaza)",
+    "Middle East",
+    "United Nations member states"
+   ],
+   "inside": "The Israeli strike directly caused deaths and injuries among UN peacekeepers stationed in the Golan, heightening security concerns for Israelis and Syrians, while Palestinians in Gaza face worsening living conditions and settler attacks.",
+   "beyond": "The Security Council meeting shapes international diplomatic responses, influencing regional stability and involving multiple countries in discussions about the Israel‑Syria ceasefire and the broader Israeli‑Palestinian conflict.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169019"
+    }
+   ],
+   "published": "2026-12-17T12:00:00+00:00",
+   "updated": "2026-12-18T05:24:27.426083+00:00"
+  },
   {
    "id": "70d3da0da36a",
    "headline": "ICC issues arrest warrants for senior Venezuelan officials over alleged crimes against humanity",
