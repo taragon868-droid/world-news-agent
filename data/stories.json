@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-18T05:24:27.426083+00:00",
+ "updated": "2026-12-18T12:46:16.806855+00:00",
  "stories": [
+  {
+   "id": "add6f837064e",
+   "headline": "Ukraine attacks Kerch bridge linking Russia to Crimea, disrupting rail traffic",
+   "summary": "Ukrainian forces launched a drone strike on the Kerch rail bridge, a vital supply route between Russia and the annexed Crimean peninsula. The attack caused a temporary suspension of train services, highlighting the ongoing conflict's impact on logistics and regional security.",
+   "country": "Russia",
+   "regions": [
+    "Ukraine",
+    "Crimea",
+    "Europe"
+   ],
+   "inside": "Residents and commuters in Russia and Crimea experienced brief rail service interruptions, affecting daily travel and the movement of goods to the peninsula.",
+   "beyond": "The strike escalates tensions between Ukraine and Russia, drawing international attention and potentially influencing European security and energy considerations.",
+   "category": "Conflict",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+    }
+   ],
+   "published": "2026-12-18T06:57:24+00:00",
+   "updated": "2026-12-18T12:46:16.806855+00:00"
+  },
+  {
+   "id": "01cd84fd7f07",
+   "headline": "Japan raises interest rates to 1.5%, its third hike of the year",
+   "summary": "The Bank of Japan increased its key policy rate to 1.5%, marking the third rise in 2024 and the strongest level since 1995. The move aims to curb inflation driven by higher energy costs and an AI‑driven economic surge, and it follows two earlier hikes this year.",
+   "country": "Japan",
+   "regions": [
+    "Global financial markets",
+    "Asia",
+    "United States"
+   ],
+   "inside": "Japanese households and businesses face higher borrowing costs on mortgages, loans and corporate financing, while savers see modestly better returns on deposits.",
+   "beyond": "The rate hike strengthens the yen, affects export competitiveness, and influences global bond yields and capital flows, impacting investors and economies worldwide.",
+   "category": "Economy & trade",
+   "importance": 67,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Japan hikes interest rates to highest level since 1995",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-18T08:12:12+00:00",
+   "updated": "2026-12-18T12:46:16.806855+00:00"
+  },
   {
    "id": "d8dcf0a7e0e2",
    "headline": "Egypt to train civilian police force for Gaza under US‑backed peace board",
@@ -1701,190 +1789,6 @@
    ],
    "published": "2026-12-11T12:00:00+00:00",
    "updated": "2026-12-11T23:32:13.856969+00:00"
-  },
-  {
-   "id": "970bbf47f84e",
-   "headline": "Israel approves Gadi Eisenkot as new prime minister, ending Netanyahu's tenure",
-   "summary": "Israel's Knesset voted to install former military chief Gadi Eisenkot as prime minister, replacing long‑standing leader Benjamin Netanyahu. Eisenkot pledged to heal internal divisions and restore Israel's international standing, prompting reactions from global leaders. The change marks a shift from four years of far‑right rule to a new government.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "United States",
-    "Middle East",
-    "European Union"
-   ],
-   "inside": "Israeli citizens will experience a change in leadership that could alter domestic policies, security approaches, and the political climate after years of Netanyahu's rule.",
-   "beyond": "The transition is expected to affect diplomatic relations across the Middle East, U.S. policy toward the region, and the broader international community's engagement with Israel and the Israeli‑Palestinian conflict.",
-   "category": "Politics & law",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/aebf26f0-f4d8-11f1-8e2b-f11af202405b/w:1024/p:16x9/0e2767eb900087a52eebef506efb373c3faaead6.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
-    },
-    {
-     "name": "France 24",
-     "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-     "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-10T20:16:13+00:00",
-   "updated": "2026-12-11T05:53:04.861809+00:00"
-  },
-  {
-   "id": "db54a02d752f",
-   "headline": "UN offers mechanism to move grain and fertilizer across Black Sea pending political will",
-   "summary": "The head of UNOPS said the United Nations can set up a system to transport grain, fertilizer and other essential commodities across the Black Sea, but it depends on the parties’ political commitment. The proposal aims to ease shortages caused by blockades and restore critical supply chains in the region.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Turkey",
-    "European Union",
-    "Middle East",
-    "North Africa"
-   ],
-   "inside": "Ukrainian farmers and consumers could see their grain exports resume and fertilizer supplies restored, reducing food insecurity and supporting the agricultural sector.",
-   "beyond": "Neighbouring countries and distant markets that rely on Black Sea grain and fertilizer shipments would benefit from stabilized supplies and lower prices.",
-   "category": "Economy & trade",
-   "importance": 76,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/05-05-2026-UNICEF-Power_Cut.jpeg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
-    }
-   ],
-   "published": "2026-12-10T12:00:00+00:00",
-   "updated": "2026-12-11T05:53:04.861809+00:00"
-  },
-  {
-   "id": "2af3f264848a",
-   "headline": "Heavy rains cause deadly floods and displacement in Gaza",
-   "summary": "Heavy rain in Gaza has triggered deadly floods, resulting in deaths, injuries and widespread displacement as damaged infrastructure collapses. The UN OCHA issued a warning after six structures, including three war‑damaged buildings, fell, underscoring the deepening humanitarian crisis.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Middle East"
-   ],
-   "inside": "Residents of Gaza are experiencing fatalities, injuries, loss of homes and forced displacement as floods destroy already fragile, war‑damaged structures.",
-   "beyond": "The disaster is prompting increased humanitarian aid requests from neighboring states and international donors, potentially affecting regional stability and resource allocation.",
-   "category": "Climate & disasters",
-   "importance": 66,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
-    }
-   ],
-   "published": "2026-12-10T12:00:00+00:00",
-   "updated": "2026-12-11T05:53:04.861809+00:00"
-  },
-  {
-   "id": "6997c784aecd",
-   "headline": "Record 8.7 Million People in South Sudan Face Severe Food Shortages, UN Warns",
-   "summary": "A record 8.7 million people in South Sudan are projected to experience high levels of acute food insecurity during the upcoming lean season. UN agencies attributed the worsening crisis to poor harvests caused by conflict and dry spells, raising famine concerns in five counties.",
-   "country": "South Sudan",
-   "regions": [],
-   "inside": "Millions of residents face life-threatening hunger and potential famine as local harvests have been devastated by dry weather and fighting.",
-   "beyond": "",
-   "category": "Climate & disasters",
-   "importance": 58,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
-    }
-   ],
-   "published": "2026-12-10T12:00:00+00:00",
-   "updated": "2026-12-11T05:53:04.861809+00:00"
-  },
-  {
-   "id": "6d0e1f86f956",
-   "headline": "UNICEF Seeks $7.63 Billion to Aid 73 Million Children Globally",
-   "summary": "UNICEF has announced a funding appeal of $7.63 billion for the upcoming year. The requested funds are intended to provide vital, lifesaving humanitarian support to 73 million children around the world.",
-   "country": "Global",
-   "regions": [],
-   "inside": "Vulnerable children worldwide stand to receive critical lifesaving aid and essential support if the funding targets are met.",
-   "beyond": "The appeal calls on international donors and governments across the globe to contribute billions in humanitarian funding.",
-   "category": "Other",
-   "importance": 74,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Myanmar.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168972"
-    }
-   ],
-   "published": "2026-12-10T12:00:00+00:00",
-   "updated": "2026-12-11T05:53:04.861809+00:00"
   }
  ]
 }
