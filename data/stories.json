@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-19T17:05:56.632241+00:00",
+ "updated": "2026-12-19T21:19:04.642431+00:00",
  "stories": [
+  {
+   "id": "2216d25cb2c5",
+   "headline": "Israeli Strikes in Lebanon and Syria Kill Two People and Four UN Peacekeepers",
+   "summary": "An Israeli strike in southern Lebanon has killed two people as United Nations peacekeepers prepare to leave the region. In a separate incident, Nepal and Syria have demanded an independent UN investigation after an Israeli attack killed four Nepalese peacekeepers in Syria.",
+   "country": "Syria",
+   "regions": [
+    "Lebanon",
+    "Nepal",
+    "Israel"
+   ],
+   "inside": "Residents and deployed peacekeepers in Syria face heightened physical danger from cross-border military strikes into UN-patrolled buffer zones.",
+   "beyond": "The strikes have caused fatalities in Lebanon and prompted diplomatic demands from Nepal and Syria for an international United Nations investigation.",
+   "category": "Conflict",
+   "importance": 52,
+   "confidence": 8,
+   "scores": {
+    "scale": 3,
+    "severity": 6,
+    "cross_border": 7,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+     "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"
+    }
+   ],
+   "published": "2026-12-19T15:45:05+00:00",
+   "updated": "2026-12-19T21:19:04.642431+00:00"
+  },
+  {
+   "id": "63e8d607258f",
+   "headline": "UN Security Council Votes to Begin Phased Withdrawal of Peacekeepers from Southern Lebanon",
+   "summary": "The United Nations Security Council has approved plans for the final phase and withdrawal of its peacekeeping mission in southern Lebanon over the next year. Peacekeepers will continue limited operations, including clearing explosives and aiding the Lebanese Navy, as Lebanon cautions against creating a security vacuum.",
+   "country": "Lebanon",
+   "regions": [],
+   "inside": "Residents and security personnel in southern Lebanon face the departure of peacekeepers who have maintained a presence since 1978, while continuing to rely on them for explosive clearance in the transition period.",
+   "beyond": "The United Nations Security Council decision winds down a decades-long international peacekeeping commitment in the area.",
+   "category": "Conflict",
+   "importance": 63,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 6,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+    }
+   ],
+   "published": "2026-12-18T12:00:00+00:00",
+   "updated": "2026-12-19T21:19:04.642431+00:00"
+  },
+  {
+   "id": "e9e4a574636f",
+   "headline": "Deepfakes undermine trust in evidence and threaten societies worldwide",
+   "summary": "The UN warns that deepfake technology can produce realistic false images and videos, leading to personal harm, political manipulation, and a loss of confidence in what people see and hear. As verifying truth becomes harder than creating lies, the phenomenon poses a growing risk to individual rights and public discourse.",
+   "country": "Global",
+   "regions": [],
+   "inside": "Individuals can be targeted with fabricated explicit images or fake videos, causing personal distress, reputational damage, and potential legal or safety issues.",
+   "beyond": "Governments and media outlets in multiple countries may face misinformation campaigns, diplomatic tensions, and election interference driven by deepfake content.",
+   "category": "Technology",
+   "importance": 78,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 9
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
+    }
+   ],
+   "published": "2026-12-19T12:00:00+00:00",
+   "updated": "2026-12-19T21:19:04.642431+00:00"
+  },
   {
    "id": "309b41b52f86",
    "headline": "US Considers Deporting Thousands of Somali Refugees Over Stated Security Concerns, Reports Say",
