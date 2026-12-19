@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-19T12:09:24.266882+00:00",
+ "updated": "2026-12-19T17:05:56.632241+00:00",
  "stories": [
+  {
+   "id": "309b41b52f86",
+   "headline": "US Considers Deporting Thousands of Somali Refugees Over Stated Security Concerns, Reports Say",
+   "summary": "According to reporting from BBC News and The Guardian, US Secretary of State Marco Rubio determined that thousands of Somali refugees without permanent residency status pose a national security threat. This designation allows the Department of Homeland Security to begin removal proceedings. The State Department asserted that the refugees present an ongoing terrorist concern.",
+   "country": "United States",
+   "regions": [
+    "Somalia"
+   ],
+   "inside": "Thousands of Somali refugees residing in the US without permanent status could be subjected to deportation proceedings.",
+   "beyond": "Deportations would potentially return thousands of individuals to Somalia, affecting the receiving country and international refugee flows.",
+   "category": "Migration",
+   "importance": 64,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+    }
+   ],
+   "published": "2026-12-19T07:27:23+00:00",
+   "updated": "2026-12-19T17:05:56.632241+00:00"
+  },
+  {
+   "id": "6941716178fd",
+   "headline": "United States Moves Forward with Proposed Seven Billion Dollar Weapons Package for Israel",
+   "summary": "According to reports from Al Jazeera and The Guardian citing State Department documents, the Trump administration has advanced plans to provide nearly $7 billion in offensive weaponry to Israel. The notification to Congress proceeds despite objections raised by some senior congressional Democrats. Additional arms sales notifications were also submitted for the United Arab Emirates, Georgia, and El Salvador.",
+   "country": "Israel",
+   "regions": [
+    "United States",
+    "United Arab Emirates",
+    "Georgia",
+    "El Salvador"
+   ],
+   "inside": "The provision of advanced military hardware directly affects Israel's defense capabilities and operational military planning.",
+   "beyond": "The weapons transfer deepens United States military involvement in the region and affects international diplomatic relations, while signaling arms agreements with countries such as the UAE, El Salvador, and Georgia.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Proposed $7bn US weapons deal for Israel: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+    }
+   ],
+   "published": "2026-12-19T11:03:33+00:00",
+   "updated": "2026-12-19T17:05:56.632241+00:00"
+  },
   {
    "id": "e3a050f65975",
    "headline": "Japan Overhauls Defence Policy and Increases Military Spending Amid Regional Tensions",
