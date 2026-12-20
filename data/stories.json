@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-20T14:33:06.602706+00:00",
+ "updated": "2026-12-20T20:05:40.836075+00:00",
  "stories": [
+  {
+   "id": "daffa6237b6b",
+   "headline": "Ukrainian strikes suspend transport across Crimean Bridge",
+   "summary": "Ukraine stated that recent attacks on the Crimean Bridge have brought rail operations to a halt and fully cut transport links. Officials are currently inspecting the bridge to evaluate potential structural damage.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Residents and travelers in occupied Crimea face disruptions as vital transport and rail connections to the peninsula are halted.",
+   "beyond": "Transport routes originating from mainland Russia have been severed, affecting cross-strait transit and logistics.",
+   "category": "Conflict",
+   "importance": 56,
+   "confidence": 7,
+   "scores": {
+    "scale": 5,
+    "severity": 6,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "published": "2026-12-20T15:50:30+00:00",
+   "updated": "2026-12-20T20:05:40.836075+00:00"
+  },
   {
    "id": "c28143f9f31f",
    "headline": "Hezbollah supporters hold massive anti‑government rally in Beirut",
