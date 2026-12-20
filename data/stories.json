@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-20T08:11:19.309052+00:00",
+ "updated": "2026-12-20T14:33:06.602706+00:00",
  "stories": [
+  {
+   "id": "c28143f9f31f",
+   "headline": "Hezbollah supporters hold massive anti‑government rally in Beirut",
+   "summary": "Tens of thousands of Hezbollah supporters gathered in central Beirut demanding the release of suspects in an explosives case and the lifting of a ban on the group’s military activities. The protest, the largest of its kind for the group, underscores a deepening power struggle between Hezbollah and the Lebanese government and includes calls to expel the U.S. ambassador.",
+   "country": "Lebanon",
+   "regions": [
+    "Iran",
+    "United States",
+    "Middle East"
+   ],
+   "inside": "Lebanese citizens face heightened political tension, roadblocks and the risk of security crackdowns as the government and Hezbollah clash over legal and security issues.",
+   "beyond": "The rally amplifies regional concerns about Iran‑backed influence in Lebanon and could strain Lebanon‑U.S. relations, affecting broader Middle‑East stability.",
+   "category": "Politics & law",
+   "importance": 61,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+    },
+    {
+     "name": "France 24",
+     "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+     "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government"
+    },
+    {
+     "name": "France 24",
+     "title": "Hezbollah supporters set for show of force in major Beirut rally",
+     "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally"
+    },
+    {
+     "name": "NPR",
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+    },
+    {
+     "name": "BBC News",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-20T08:30:52+00:00",
+   "updated": "2026-12-20T14:33:06.602706+00:00"
+  },
   {
    "id": "b7d67774d7ba",
    "headline": "Australian Home Affairs Department Hit by Cyberattack, Disrupting Services",
