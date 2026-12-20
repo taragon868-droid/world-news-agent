@@ -1,6 +1,122 @@
 {
- "updated": "2026-12-20T00:58:18.480695+00:00",
+ "updated": "2026-12-20T08:11:19.309052+00:00",
  "stories": [
+  {
+   "id": "b7d67774d7ba",
+   "headline": "Australian Home Affairs Department Hit by Cyberattack, Disrupting Services",
+   "summary": "Australia's Department of Home Affairs suffered a cyberattack that forced it to take several online portals offline. The breach also affected major retailers such as Aldi and Kmart, highlighting a wider wave of AI‑driven cyber threats across the country.",
+   "country": "Australia",
+   "regions": [],
+   "inside": "Australian residents may be unable to access immigration, visa, passport and other essential government services, and risk exposure of personal data held by the department.",
+   "beyond": "The incident underscores the global nature of cyber threats and could influence how foreign businesses and governments interact with Australian digital infrastructure.",
+   "category": "Technology",
+   "importance": 64,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    },
+    {
+     "name": "BBC News",
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-20T03:55:02+00:00",
+   "updated": "2026-12-20T08:11:19.309052+00:00"
+  },
+  {
+   "id": "0730e3cb5d33",
+   "headline": "Anti-government protests in Israel turn violent, injuring dozens",
+   "summary": "Thousands of Israelis gathered in Tel Aviv after former Prime Minister Benjamin Netanyahu called for anti-government demonstrations. The protests escalated into clashes with police, leaving dozens injured and disrupting daily life in the city.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East"
+   ],
+   "inside": "Residents of Tel Aviv faced street violence, injuries, and disruptions as the protests turned confrontational.",
+   "beyond": "The unrest raises concerns for regional stability, potentially influencing Israeli‑Palestinian relations and neighboring countries' security outlooks.",
+   "category": "Politics & law",
+   "importance": 59,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Anti-govt protests erupt in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Dozens injured as Israel anti-government protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-20T00:04:24+00:00",
+   "updated": "2026-12-20T08:11:19.309052+00:00"
+  },
+  {
+   "id": "b805ec3b8a55",
+   "headline": "Large anti‑government protest in Israel injures police and leads to arrests",
+   "summary": "Thousands of Israelis gathered to block a major highway and light bonfires in the biggest protest since Prime Minister Gadi Eisenkot took office. Police reported dozens of injuries among officers and arrested dozens of demonstrators, while warning against violence targeting Arab citizens.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East"
+   ],
+   "inside": "The protest disrupted traffic, caused injuries to 43 police officers, and resulted in 45 arrests, heightening domestic tension and concerns over safety for citizens, especially Arab communities.",
+   "beyond": "The unrest could influence regional dynamics, prompting neighboring states and Palestinian authorities to monitor potential spill‑over effects and heightened security alerts.",
+   "category": "Politics & law",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Dozens injured at Israel’s biggest protest yet against new government",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    }
+   ],
+   "published": "2026-12-20T02:13:56+00:00",
+   "updated": "2026-12-20T08:11:19.309052+00:00"
+  },
   {
    "id": "2216d25cb2c5",
    "headline": "Israeli Strikes in Lebanon and Syria Kill Two People and Four UN Peacekeepers",
@@ -1937,44 +2053,6 @@
    ],
    "published": "2026-12-14T11:03:53+00:00",
    "updated": "2026-12-14T14:06:53.692269+00:00"
-  },
-  {
-   "id": "125019e4d655",
-   "headline": "Trump Urges Zelenskyy to Pursue Moscow Peace Talks as War Escalates",
-   "summary": "According to reports from France 24 and Al Jazeera, US President Donald Trump stated that Russian President Vladimir Putin would halt escalation in the Ukraine conflict. Trump urged Ukrainian President Volodymyr Zelenskyy to travel to Moscow to negotiate a peace deal following recent Russian strikes that killed 25 civilians.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "United States"
-   ],
-   "inside": "Civilians in Ukraine continue to face severe safety threats, including deadly strikes on buses that recently claimed 25 lives, while leadership confronts diplomatic pressure regarding negotiations.",
-   "beyond": "Diplomatic pressure from the United States could influence international peace efforts and shift strategic calculations for Russia, the US, and broader European security.",
-   "category": "Conflict",
-   "importance": 78,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/6755f4ec-f587-11f1-a9d2-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E24Q6ZX-v1-HighRes-776604130.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-12T20:45:50+00:00",
-   "updated": "2026-12-13T06:26:28.629937+00:00"
   }
  ]
 }
