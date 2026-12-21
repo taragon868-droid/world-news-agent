@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-21T05:41:45.107060+00:00",
+ "updated": "2026-12-21T15:23:23.933575+00:00",
  "stories": [
+  {
+   "id": "854d27f8460d",
+   "headline": "French foreign minister makes symbolic entry into Gaza to deliver aid",
+   "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip via the Kerem Shalom crossing, becoming the first foreign minister to do so since the war began. The visit was largely symbolic, aimed at delivering aid and urging Israel to keep the crossing open for humanitarian assistance, journalists and diplomats. It underscores ongoing humanitarian concerns and France’s criticism of Israeli restrictions.",
+   "country": "Israel",
+   "regions": [
+    "Palestine (Gaza)",
+    "France"
+   ],
+   "inside": "Palestinians in Gaza see the brief entry as a sign of increased diplomatic attention and a potential opening for more humanitarian aid and media access.",
+   "beyond": "The visit signals France’s stance on the conflict, potentially influencing international pressure on Israel and affecting diplomatic relations between France, Israel and other Western nations.",
+   "category": "Politics & law",
+   "importance": 50,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 5,
+    "cross_border": 4,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/42ff7d18-fd23-11f1-8f41-93f4f5b28d02/w:1024/p:16x9/7512bb39a068acdb797fb19417fc4237762f1da8.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+     "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
+    },
+    {
+     "name": "France 24",
+     "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+     "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
+    },
+    {
+     "name": "France 24",
+     "title": "France's Barrot first FM to enter Gaza since war",
+     "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war"
+    },
+    {
+     "name": "France 24",
+     "title": "French foreign minister Barrot briefly enters Gaza",
+     "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza"
+    },
+    {
+     "name": "France 24",
+     "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+     "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
+    },
+    {
+     "name": "The Guardian",
+     "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+     "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
+    }
+   ],
+   "published": "2026-12-21T08:49:30+00:00",
+   "updated": "2026-12-21T15:23:23.933575+00:00"
+  },
+  {
+   "id": "f54d8346bcae",
+   "headline": "WHO Warns Violence in Eastern DR Congo Is Obstructing Ebola Response",
+   "summary": "The head of the World Health Organization warned that ongoing violence in eastern Democratic Republic of the Congo is endangering lives and impeding efforts to halt an Ebola outbreak. He called for an immediate cessation of hostilities so health teams can reach impacted communities.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [],
+   "inside": "Residents face heightened dangers from both ongoing fighting and the spread of Ebola as violence prevents medical responders from assisting affected areas.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 57,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169037"
+    }
+   ],
+   "published": "2026-12-20T12:00:00+00:00",
+   "updated": "2026-12-21T15:23:23.933575+00:00"
+  },
+  {
+   "id": "7e1a5094fc29",
+   "headline": "UN Security Council addresses widening Sudan conflict, civilian drone strikes and rising Ethiopia tensions",
+   "summary": "Fighting in Sudan has spread into Blue Nile State, with drone strikes killing civilians and large numbers of people displaced. The UN Security Council convened to discuss stalled cease‑fire talks, ongoing famine, and growing tensions with neighboring Ethiopia.",
+   "country": "Sudan",
+   "regions": [
+    "Ethiopia"
+   ],
+   "inside": "Sudanese civilians are facing increased violence from ground fighting and drone attacks, leading to deaths, displacement and worsening food insecurity.",
+   "beyond": "Escalating hostilities are straining relations with Ethiopia, raising the risk of a broader regional conflict in the Horn of Africa.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
+    }
+   ],
+   "published": "2026-12-21T12:00:00+00:00",
+   "updated": "2026-12-21T15:23:23.933575+00:00"
+  },
   {
    "id": "fcedd58368ca",
    "headline": "US Senate approves bill to tighten export controls on advanced chips amid Nvidia scandal",
@@ -2066,192 +2186,6 @@
    ],
    "published": "2026-12-15T12:00:00+00:00",
    "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "b0b0a72147b6",
-   "headline": "Earthquake in China's Gansu province kills over 60, dozens trapped amid freezing weather",
-   "summary": "A 5.4‑magnitude quake struck north‑western China's Gansu province, killing at least 62 people and injuring more than 120. Rescue teams are searching for survivors in sub‑zero temperatures as thousands of homes are damaged.",
-   "country": "China",
-   "regions": [
-    "Gansu",
-    "Ningxia"
-   ],
-   "inside": "Residents of Gansu face deaths, injuries, loss of homes and the added danger of freezing temperatures that hamper rescue efforts.",
-   "beyond": "The event has little direct impact beyond China, though neighboring areas are monitoring the situation and may offer humanitarian assistance.",
-   "category": "Climate & disasters",
-   "importance": 58,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 2,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-    },
-    {
-     "name": "BBC News",
-     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
-     "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest"
-    },
-    {
-     "name": "The Guardian",
-     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
-    }
-   ],
-   "published": "2026-12-14T06:46:24+00:00",
-   "updated": "2026-12-14T14:06:53.692269+00:00"
-  },
-  {
-   "id": "b3df49464b51",
-   "headline": "UK accuses Russia of major cyber‑attack on its energy sector",
-   "summary": "The British prime minister says a Russian state‑linked hacking group targeted the United Kingdom’s energy infrastructure, marking the first known cyber‑strike of this type against Britain. In response, London has imposed sanctions on a Russian intelligence unit, while Moscow calls the allegations baseless.",
-   "country": "United Kingdom",
-   "regions": [
-    "Russia",
-    "Europe"
-   ],
-   "inside": "UK residents could experience power disruptions, higher energy costs, and heightened concerns over the security of critical services.",
-   "beyond": "The accusation escalates diplomatic tensions between the UK and Russia and may influence broader European energy security and cyber‑defence policies.",
-   "category": "Technology",
-   "importance": 72,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
-    },
-    {
-     "name": "France 24",
-     "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
-     "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "UK accuses Russia of cyberattack on energy sector this summer",
-     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-14T08:05:06+00:00",
-   "updated": "2026-12-14T14:06:53.692269+00:00"
-  },
-  {
-   "id": "dc82d2dd1089",
-   "headline": "Israel's new government approves independent inquiry into October 7 security failures",
-   "summary": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot has approved a state commission to investigate the intelligence and security lapses that allowed Hamas's Oct. 7 attack, which killed over 1,200 people and took more than 250 hostages. The move, opposed by the previous Netanyahu administration, signals a shift toward accountability and could influence domestic politics and regional dynamics.",
-   "country": "Israel",
-   "regions": [
-    "Gaza",
-    "Palestinian territories",
-    "Middle East",
-    "United States"
-   ],
-   "inside": "The investigation will examine how Israeli security agencies missed warning signs, potentially reshaping public trust in the military and intelligence services and affecting political leadership.",
-   "beyond": "Findings could alter Israel's approach to Gaza and the broader Israeli‑Palestinian conflict, and may influence diplomatic relations with regional allies and international partners such as the United States.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/cfb3d4ec-f789-11f1-aa6e-efe0e62d6892/w:1024/p:16x9/2026-12-10T211542Z-1032202643-RC285PAORLZA-RTRMADP-3-ISRAEL-POLITICS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
-     "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
-    },
-    {
-     "name": "France 24",
-     "title": "🔴 Israel’s government approves state commission of inquiry into Oct. 7 attacks security failures",
-     "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
-    },
-    {
-     "name": "France 24",
-     "title": "Israel's new government approves long-awaited October 7 inquiry",
-     "url": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry"
-    },
-    {
-     "name": "France 24",
-     "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
-     "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures"
-    },
-    {
-     "name": "NPR",
-     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-    }
-   ],
-   "published": "2026-12-14T07:04:34+00:00",
-   "updated": "2026-12-14T14:06:53.692269+00:00"
-  },
-  {
-   "id": "22a6fce6075a",
-   "headline": "Israel's cabinet launches inquiry into failures preceding the Oct. 7 Hamas attack",
-   "summary": "Israel's newly formed cabinet has approved a state inquiry into the authorities' shortcomings that allowed the deadly Hamas‑led assault on October 7, 2023. The investigation will examine decision‑making in the years leading up to the attack.",
-   "country": "Israel",
-   "regions": [],
-   "inside": "The inquiry aims to uncover how Israeli officials missed warning signs, which could lead to policy changes that affect the safety and security of Israeli citizens.",
-   "beyond": "",
-   "category": "Politics & law",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 2,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-14T11:03:53+00:00",
-   "updated": "2026-12-14T14:06:53.692269+00:00"
   }
  ]
 }
