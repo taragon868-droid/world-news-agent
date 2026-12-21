@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-20T23:34:40.959964+00:00",
+ "updated": "2026-12-21T05:41:45.107060+00:00",
  "stories": [
+  {
+   "id": "fcedd58368ca",
+   "headline": "US Senate approves bill to tighten export controls on advanced chips amid Nvidia scandal",
+   "summary": "The US Senate passed legislation granting Congress authority to restrict exports of advanced semiconductor technology, aiming to curb Chinese access after a scandal involving Nvidia. The bill also requires companies to track chip shipments and will now move to the House for further consideration.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "Global"
+   ],
+   "inside": "US chip makers and related businesses will have to implement new tracking systems and may see limits on sales to China, affecting revenues and jobs in the domestic semiconductor sector.",
+   "beyond": "The restrictions are intended to limit China's ability to acquire cutting‑edge chips for AI and other high‑tech applications, influencing the broader geopolitical technology race and global supply chains.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US Senate passes chip export controls amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-21T00:19:42+00:00",
+   "updated": "2026-12-21T05:41:45.107060+00:00"
+  },
+  {
+   "id": "894968ab1e86",
+   "headline": "Anglo American copper mine continues to discharge contaminated water into Chilean river, prompting health alert",
+   "summary": "A copper mine operated by Anglo American in Chile is still releasing polluted water into a river, despite a temporary suspension order. Authorities have declared a health alert for the Santiago metropolitan area, home to about 7.8 million people.",
+   "country": "Chile",
+   "regions": [],
+   "inside": "Residents of the Santiago metropolitan region face potential exposure to contaminated water, prompting a health alert that could affect daily water use and public health.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 60,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Copper mine in Chile still spilling contaminated water into river",
+     "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+     "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+    }
+   ],
+   "published": "2026-12-21T03:15:23+00:00",
+   "updated": "2026-12-21T05:41:45.107060+00:00"
+  },
+  {
+   "id": "d8890c5c9c1a",
+   "headline": "Ecuador flood death toll rises to 19 as El Niño rains devastate coastal town",
+   "summary": "Heavy El Niño‑related rains have caused severe flooding in Ecuador's coastal town of San Vicente, killing 19 people and leaving one person missing. Hundreds of homes have been buried under mud, rocks and debris, adding to a total of 85 weather‑related deaths in the country since August.",
+   "country": "Ecuador",
+   "regions": [],
+   "inside": "The floods have killed 19 residents, left one missing, and buried many homes, forcing families to evacuate and seek emergency assistance.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 52,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 2,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/56deaf92-fce8-11f1-ad0c-93f4f5b28d02/w:1024/p:16x9/e4c02d3d82df03fce34bf669b586469ce0a940e4.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+     "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+     "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-21T03:25:56+00:00",
+   "updated": "2026-12-21T05:41:45.107060+00:00"
+  },
   {
    "id": "daffa6237b6b",
    "headline": "Ukrainian strikes suspend transport across Crimean Bridge",
