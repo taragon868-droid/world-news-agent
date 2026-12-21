@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-21T15:23:23.933575+00:00",
+ "updated": "2026-12-21T23:01:35.157522+00:00",
  "stories": [
+  {
+   "id": "36fe437be72a",
+   "headline": "Israeli security minister accuses Netanyahu of inciting hatred amid violent anti‑government protests",
+   "summary": "Protests against Israel's new coalition government erupted in Tel Aviv, leaving at least 45 people injured, including police officers. The security minister accused Prime Minister Netanyahu of stoking hatred toward the police, while authorities used water cannons and stun grenades to disperse rioters. The unrest highlights deep political divisions and raises concerns about future stability.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East",
+    "United States"
+   ],
+   "inside": "Israeli citizens are facing street violence, police confrontations, and disruptions to daily life as protests turn violent, with dozens injured and public order strained.",
+   "beyond": "The turmoil could spill over into the broader region, affecting Israeli‑Palestinian relations, regional security dynamics, and international diplomatic engagement with Israel.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+    },
+    {
+     "name": "NPR",
+     "title": "Israel's new government is facing massive protests and violence",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence"
+    }
+   ],
+   "published": "2026-12-20T15:52:00+00:00",
+   "updated": "2026-12-21T23:01:35.157522+00:00"
+  },
+  {
+   "id": "6a3759e0aa92",
+   "headline": "UN Security Council appoints Catherine Pollard as interim Secretary‑General",
+   "summary": "The United Nations Security Council voted unanimously to recommend Catherine Pollard as caretaker Secretary‑General for a two‑month period while a permanent successor to António Guterres is selected. The move ensures continuity of UN leadership and affects the organization’s work worldwide.",
+   "country": "Global",
+   "regions": [
+    "All UN member states"
+   ],
+   "inside": "People in every UN member country will experience uninterrupted UN programs, diplomatic initiatives, and humanitarian coordination under the interim leadership.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 85,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 10,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
+    },
+    {
+     "name": "France 24",
+     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
+    },
+    {
+     "name": "France 24",
+     "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
+    },
+    {
+     "name": "France 24",
+     "title": "Security Council picks top official Pollard as interim UN chief",
+     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
+    }
+   ],
+   "published": "2026-12-21T12:00:00+00:00",
+   "updated": "2026-12-21T23:01:35.157522+00:00"
+  },
+  {
+   "id": "360a7ddb8c9d",
+   "headline": "Deadly attacks kill over 10 and injure 70 in Ukraine’s Zaporizhzhia",
+   "summary": "More than ten people were killed and over seventy injured in a series of attacks on the southeastern Ukrainian city of Zaporizhzhia, according to the UN aid coordination office. The violence is part of the ongoing conflict affecting the region and draws international concern.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Eastern Europe"
+   ],
+   "inside": "Residents of Zaporizhzhia suffered deaths, injuries, damage to homes and infrastructure, and heightened fear and disruption to daily life.",
+   "beyond": "The attacks intensify the Ukraine‑Russia conflict, prompting regional security worries and influencing diplomatic and aid responses from other nations.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+    }
+   ],
+   "published": "2026-12-21T12:00:00+00:00",
+   "updated": "2026-12-21T23:01:35.157522+00:00"
+  },
+  {
+   "id": "1f105dc2f5e5",
+   "headline": "UN warns of real risk of security vacuum as peacekeepers prepare to leave Lebanon",
+   "summary": "The UN’s peacekeeping chief said a security vacuum in Lebanon is a real possibility once the UNIFIL mandate expires at the end of the month. The withdrawal could destabilise Lebanon and heighten tensions along its borders.",
+   "country": "Lebanon",
+   "regions": [
+    "Israel",
+    "Syria",
+    "Middle East"
+   ],
+   "inside": "Lebanese citizens could face increased insecurity, potential clashes, and a decline in public safety as the UN peacekeeping presence ends.",
+   "beyond": "Neighbouring Israel and Syria may experience heightened border tensions and possible spill‑over of violence, affecting regional stability.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
+    }
+   ],
+   "published": "2026-12-21T12:00:00+00:00",
+   "updated": "2026-12-21T23:01:35.157522+00:00"
+  },
+  {
+   "id": "26b4787947cd",
+   "headline": "UN agencies warn of imminent famine in parts of South Sudan",
+   "summary": "United Nations agencies have projected that famine will affect three areas of Jonglei State in South Sudan by late March. Humanitarian officials have urged donors to rapidly boost funding and called for unhindered aid access to the affected zones.",
+   "country": "South Sudan",
+   "regions": [],
+   "inside": "Residents in three areas of Jonglei State face severe starvation and life-threatening food shortages unless humanitarian access and aid are immediately expanded.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 55,
+   "confidence": 8,
+   "scores": {
+    "scale": 5,
+    "severity": 9,
+    "cross_border": 1,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-07-2025-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Famine projected in three areas of South Sudan by March",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
+    }
+   ],
+   "published": "2026-12-21T12:00:00+00:00",
+   "updated": "2026-12-21T23:01:35.157522+00:00"
+  },
   {
    "id": "854d27f8460d",
    "headline": "French foreign minister makes symbolic entry into Gaza to deliver aid",
