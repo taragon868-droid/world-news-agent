@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-21T23:01:35.157522+00:00",
+ "updated": "2026-12-22T06:44:45.827312+00:00",
  "stories": [
+  {
+   "id": "097b179cab6b",
+   "headline": "Saddam Haftar succeeds his father as commander of Libya's eastern forces",
+   "summary": "Saddam Haftar has taken over leadership of the eastern Libyan National Army, replacing his father Khalifa Haftar. The transition may shape Libya's reunification efforts and influence the country's ongoing conflict dynamics.",
+   "country": "Libya",
+   "regions": [
+    "Egypt",
+    "Tunisia",
+    "Sudan",
+    "Middle East"
+   ],
+   "inside": "Libyans in eastern Libya will experience continuity of Haftar's military leadership, affecting security, political prospects, and daily life in the region.",
+   "beyond": "Neighboring countries monitor the shift for possible impacts on border security and regional power balances, especially amid broader North African instability.",
+   "category": "Conflict",
+   "importance": 58,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1024/p:16x9/AP26166348007107.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+     "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+     "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-21T14:01:14+00:00",
+   "updated": "2026-12-22T06:44:45.827312+00:00"
+  },
+  {
+   "id": "4b22e57b360d",
+   "headline": "Israeli Prime Minister Gadi Eisenkot to meet President Donald Trump in Florida to reset bilateral ties",
+   "summary": "Israel's new prime minister Gadi Eisenkot will meet U.S. President Donald Trump at Mar‑a‑Lago, aiming to repair relations strained under Benjamin Netanyahu and amid the Gaza conflict. The meeting signals a potential shift in U.S. policy toward Israel and the broader Middle East.",
+   "country": "Israel",
+   "regions": [
+    "United States",
+    "Palestinian territories",
+    "Middle East"
+   ],
+   "inside": "Israelis anticipate that a refreshed U.S. partnership could affect military aid, diplomatic backing, and the government's handling of the Gaza war.",
+   "beyond": "U.S. involvement may influence regional stability, aid flows to Gaza, and the broader geopolitical balance in the Middle East.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot leaves for first meeting with President Trump",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-22T02:05:19+00:00",
+   "updated": "2026-12-22T06:44:45.827312+00:00"
+  },
   {
    "id": "36fe437be72a",
    "headline": "Israeli security minister accuses Netanyahu of inciting hatred amid violent anti‑government protests",
