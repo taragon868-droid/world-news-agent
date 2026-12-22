@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-22T15:53:16.146404+00:00",
+ "updated": "2026-12-22T21:28:29.794811+00:00",
  "stories": [
+  {
+   "id": "80cd6461c4df",
+   "headline": "Russia and Ukraine intensify bridge attacks ahead of planned Christmas ceasefire",
+   "summary": "Both sides have stepped up strikes on key bridges as the first Christmas‑time ceasefire approaches, while Ukraine says it has successfully tested a new domestically produced ballistic missile. Experts discuss whether the holiday pause could evolve into a longer truce, highlighting the urgency for a de‑escalation.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "inside": "Ukrainian civilians face disrupted transport, heightened risk of casualties, and damage to critical infrastructure as bridge attacks intensify.",
+   "beyond": "The fighting and any ceasefire negotiations affect regional security, European energy markets, and diplomatic relations across the continent.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "published": "2026-12-22T15:18:27+00:00",
+   "updated": "2026-12-22T21:28:29.794811+00:00"
+  },
+  {
+   "id": "57112982db93",
+   "headline": "UN Reports Fifth Infant Dies of Hypothermia in Gaza Amid Ongoing Israeli Aid Restrictions",
+   "summary": "A 12-day-old infant has become the fifth baby to die from hypothermia in Gaza over a six-week period during the winter. A United Nations official confirmed that Israel's government has maintained its blockade on critical humanitarian aid supplies despite expectations of a softened stance.",
+   "country": "Palestine",
+   "regions": [
+    "Israel"
+   ],
+   "inside": "Vulnerable residents in Gaza, including newborns, face severe winter cold without adequate supplies, leading to fatal hypothermia.",
+   "beyond": "Israel is maintaining border restrictions and an aid blockade that limits the flow of international humanitarian assistance into Gaza.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/c9e8980887140d065a0b290ad71868450d6abe90/1081_0_5406_4325/master/5406.jpg?width=140&quality=85&auto=format&fit=max&s=10c4cdd150ce657a566ac01a422fa4a1",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+     "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+    }
+   ],
+   "published": "2026-12-22T15:50:33+00:00",
+   "updated": "2026-12-22T21:28:29.794811+00:00"
+  },
   {
    "id": "6d43bbd0907e",
    "headline": "Iran accuses United States of drone strike in Iraq that killed three Iranians and an Iraqi, vows retaliation",
