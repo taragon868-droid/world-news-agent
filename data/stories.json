@@ -1,6 +1,129 @@
 {
- "updated": "2026-12-22T06:44:45.827312+00:00",
+ "updated": "2026-12-22T15:53:16.146404+00:00",
  "stories": [
+  {
+   "id": "6d43bbd0907e",
+   "headline": "Iran accuses United States of drone strike in Iraq that killed three Iranians and an Iraqi, vows retaliation",
+   "summary": "Iran has blamed the United States for a drone strike on a vehicle in southern Iraq that killed three Iranian nationals and an Iraqi militant. Tehran called the attack a violation of international law and promised a painful revenge, while Iraq’s prime minister demanded an investigation. The incident raises the risk of heightened tensions between Iran, the US and Iraq.",
+   "country": "Iran",
+   "regions": [
+    "Iraq",
+    "United States",
+    "Kuwait",
+    "Middle East"
+   ],
+   "inside": "The deaths of three Iranian citizens have sparked public anger and concern over national security, and the government’s vow of retaliation could lead to further domestic mobilization.",
+   "beyond": "The strike threatens to worsen US‑Iran relations, challenges Iraq’s sovereignty, and could prompt retaliatory actions that affect US forces in the region and neighboring countries such as Kuwait.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+    }
+   ],
+   "published": "2026-12-22T10:54:11+00:00",
+   "updated": "2026-12-22T15:53:16.146404+00:00"
+  },
+  {
+   "id": "aa1da4cbcadd",
+   "headline": "UN says Gaza and West Bank need $4.6 billion in aid as conditions worsen",
+   "summary": "The UN warned that humanitarian conditions in Gaza and the West Bank are deteriorating sharply, requiring $4.6 billion in assistance. The warning was issued at the launch of a 2027 humanitarian needs and response plan in Geneva. The call highlights the urgent need for international support amid ongoing conflict.",
+   "country": "Palestine",
+   "regions": [
+    "Israel",
+    "Egypt",
+    "Jordan",
+    "Lebanon",
+    "Middle East"
+   ],
+   "inside": "Residents of Gaza and the West Bank face shortages of food, water, medical care and shelter as the conflict intensifies, putting millions at risk of famine and disease.",
+   "beyond": "The humanitarian crisis threatens regional stability, could increase refugee flows into neighboring countries, and requires substantial aid contributions from the international community.",
+   "category": "Conflict",
+   "importance": 81,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
+    }
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "updated": "2026-12-22T15:53:16.146404+00:00"
+  },
+  {
+   "id": "a677ea97c888",
+   "headline": "Super El Niño reaches peak, impacts expected to continue through 2027",
+   "summary": "The World Meteorological Organization says the super El Niño is at its peak as 2026 ends and will gradually weaken, but its effects are projected to last until 2027. The phenomenon will drive extreme weather worldwide, affecting agriculture, water supplies and economies.",
+   "country": "Global",
+   "regions": [
+    "Asia",
+    "Africa",
+    "North America",
+    "South America",
+    "Oceania",
+    "Europe"
+   ],
+   "inside": "People around the world will face floods, droughts, heatwaves and related disruptions to food production, health and daily life.",
+   "beyond": "The widespread climate anomalies will influence global commodity markets, supply chains and may heighten geopolitical tensions over scarce resources.",
+   "category": "Climate & disasters",
+   "importance": 85,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "As super El Niño peaks, impact will last through 2027",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169045"
+    }
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "updated": "2026-12-22T15:53:16.146404+00:00"
+  },
   {
    "id": "097b179cab6b",
    "headline": "Saddam Haftar succeeds his father as commander of Libya's eastern forces",
@@ -2069,390 +2192,6 @@
    ],
    "published": "2026-12-15T12:00:00+00:00",
    "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "cd15a9d05530",
-   "headline": "US-hosted G20 summit in Florida draws key absences and focuses on AI, energy, and Trump‑Xi talks",
-   "summary": "The G20 summit at Trump National Doral in Miami convenes leaders of the world's largest economies, but notable figures such as Saudi Crown Prince Mohammed bin Salman and Russian President Vladimir Putin are absent, and South Africa's president was barred. The agenda centers on artificial‑intelligence regulation, energy policy, and a private dinner between President Donald Trump and Chinese President Xi Jinping, signaling potential shifts in global economic and security dynamics.",
-   "country": "United States",
-   "regions": [
-    "Saudi Arabia",
-    "Russia",
-    "South Africa",
-    "China",
-    "Other G20 member states"
-   ],
-   "inside": "U.S. businesses and consumers could feel immediate effects from any agreements on AI standards, energy production, or trade that emerge from the summit, influencing jobs, technology adoption, and market stability.",
-   "beyond": "Decisions on AI governance, energy policy, and diplomatic ties will shape regulatory frameworks and economic relations for the other G20 nations and the broader global economy.",
-   "category": "Politics & law",
-   "importance": 84,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    },
-    {
-     "name": "BBC News",
-     "title": "Diplomacy and Trump branding collide at G20 summit",
-     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
-     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "'Some of them I do not like': Trump on G20 leaders",
-     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
-     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
-    }
-   ],
-   "published": "2026-12-14T09:03:21+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "7d00de8eda99",
-   "headline": "Putin claims Russia did not invade Ukraine during G20 address",
-   "summary": "Speaking by video link at the G20 summit in Florida, President Vladimir Putin denied that Russia's war in Ukraine was an invasion, describing it as a self‑determination effort and blaming sanctions for Europe's deindustrialisation. The remarks were met with criticism from U.S. President Donald Trump and European leaders, highlighting ongoing diplomatic tensions.",
-   "country": "Russia",
-   "regions": [
-    "Ukraine",
-    "United States",
-    "European Union",
-    "Global"
-   ],
-   "inside": "Ukrainians continue to endure the war and its humanitarian toll, while Russian citizens receive the official narrative that the conflict is not an invasion, shaping public opinion and policy.",
-   "beyond": "The denial fuels diplomatic friction with the United States and European nations, influences sanctions regimes, and impacts global security calculations.",
-   "category": "Politics & law",
-   "importance": 86,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/6c299cd6-f7f7-11f1-8d86-83105f3b55ed/w:1024/p:16x9/EN-20261214-203257-203455-CS-01.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-     "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-     "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-14T20:07:37+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "5cf40bd5ae51",
-   "headline": "Putin says Russia is ready to work with Ukraine, the US and Europe in G20 address",
-   "summary": "In a rare video address to the G20, President Vladimir Putin declared that Russia is open to cooperating with Ukraine, the United States and European nations to achieve peace. The statement sparked sharp criticism from European leaders, underscoring the ongoing international pressure to end the war in Ukraine.",
-   "country": "Russia",
-   "regions": [
-    "Ukraine",
-    "United States",
-    "European Union",
-    "G20 member states"
-   ],
-   "inside": "Russian and Ukrainian citizens could see a potential shift toward diplomatic negotiations that may affect the intensity of the conflict and civilian safety in both countries.",
-   "beyond": "A Russian openness to peace could reshape relations with the US, Europe and other G20 nations, influencing sanctions, aid flows and broader geopolitical stability.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
-     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
-    },
-    {
-     "name": "NPR",
-     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-    }
-   ],
-   "published": "2026-12-14T17:00:49+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "175496c8f60c",
-   "headline": "Morocco appoints first ambassador to Israel, deepening diplomatic ties",
-   "summary": "King Mohammed VI named Zineb Bentahila as Morocco's inaugural ambassador to Israel, a move that follows the 2020 normalization accord and comes as Israel forms a new government. The appointment is intended to expand political, economic and security cooperation between the two nations.",
-   "country": "Morocco",
-   "regions": [
-    "Israel",
-    "Middle East",
-    "North Africa"
-   ],
-   "inside": "Moroccans may experience increased trade, tourism and cultural exchanges as diplomatic channels open, though immediate daily life changes are modest.",
-   "beyond": "The posting signals stronger Morocco‑Israel relations, potentially reshaping regional alliances and encouraging other Arab states to deepen ties with Israel.",
-   "category": "Politics & law",
-   "importance": 55,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 5,
-    "cross_border": 7,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/7a1da7d0-f7fa-11f1-9acd-bff35957a09a/w:1024/p:16x9/AFP-20260116-bial06642-v1-HighRes-Bial06642.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
-    },
-    {
-     "name": "France 24",
-     "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Morocco appoints first ambassador to Israel to deepen ties",
-     "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
-    }
-   ],
-   "published": "2026-12-14T20:13:27+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "4def2f912913",
-   "headline": "Syria discovers two additional suspected chemical weapons, informs UN Security Council",
-   "summary": "Syrian authorities reported finding two more large chemical bombs similar to those used in the 2017 sarin attack. The discovery was presented to the UN Security Council by the OPCW chief, underscoring ongoing concerns about chemical weapons in the conflict.",
-   "country": "Syria",
-   "regions": [
-    "United Nations",
-    "International community"
-   ],
-   "inside": "The finding heightens the risk of chemical attacks on civilians within Syria, reinforcing fears for public safety and health.",
-   "beyond": "The discovery prompted discussion at the UN Security Council, influencing global non‑proliferation policy and raising security concerns among other nations.",
-   "category": "Conflict",
-   "importance": 74,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169002"
-    }
-   ],
-   "published": "2026-12-14T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "37947dbe7fae",
-   "headline": "UN reports rising civilian toll in Ukraine war and crises in DR Congo and Afghanistan",
-   "summary": "UN human rights chief Volker Türk said civilian casualties in Russia's full‑scale invasion of Ukraine have reached their highest level since 2022. Ongoing fighting in the Democratic Republic of Congo is disrupting health care, while a harsh winter is deepening hardship in Afghanistan.",
-   "country": "Ukraine",
-   "regions": [
-    "Democratic Republic of Congo",
-    "Afghanistan",
-    "Europe"
-   ],
-   "inside": "Ukrainian civilians are experiencing a surge in deaths, injuries and displacement as the war intensifies, worsening human‑rights violations across the country.",
-   "beyond": "The conflict threatens European security, fuels refugee flows and economic strain, while health disruptions in the DR Congo and winter hardship in Afghanistan can spill over borders through disease spread and migration.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169001"
-    }
-   ],
-   "published": "2026-12-14T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "3a31f952eace",
-   "headline": "UN Security Council discusses escalating Russian attacks on Ukraine",
-   "summary": "The UN Security Council held a briefing on the worsening situation in Ukraine, noting a surge in Russian drone strikes and civilian casualties. The meeting highlighted the growing damage and humanitarian toll as the conflict intensifies.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "European Union",
-    "NATO member states",
-    "Global"
-   ],
-   "inside": "Ukrainian civilians are experiencing increased drone attacks, rising casualties, and widespread destruction of homes and infrastructure.",
-   "beyond": "The escalation heightens security concerns for neighboring countries, NATO allies, and the broader international community, potentially influencing diplomatic and economic responses worldwide.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 9
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Ukraine under fire",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
-    }
-   ],
-   "published": "2026-12-14T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "656bd5efa0d9",
-   "headline": "Violence in Sudan's Blue Nile displaces over 250,000 people, UNICEF reports",
-   "summary": "UNICEF says that insecurity in Sudan's Blue Nile state has forced more than 257,000 people to flee their homes this year, about half of them children. The displacement reflects escalating violence in the region and adds pressure to humanitarian response efforts.",
-   "country": "Sudan",
-   "regions": [
-    "South Sudan",
-    "Ethiopia",
-    "Chad"
-   ],
-   "inside": "Hundreds of thousands of Sudanese, many of them children, have lost their homes and livelihoods, facing urgent needs for shelter, food, and protection.",
-   "beyond": "The mass displacement risks spilling over into neighboring countries as refugees seek safety, potentially straining resources and stability in South Sudan, Ethiopia, and Chad.",
-   "category": "Conflict",
-   "importance": 65,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168997"
-    }
-   ],
-   "published": "2026-12-14T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "249060132119",
-   "headline": "El Niño threatens over two million children in Burundi with flooding, displacement and disease",
-   "summary": "More than two million children in Burundi are facing heightened risks due to El Niño‑related heavy rains. The resulting floods are causing displacement and increasing the spread of disease among the young population.",
-   "country": "Burundi",
-   "regions": [],
-   "inside": "Children are experiencing flooding, being forced from their homes, and confronting heightened disease risk as a result of El Niño‑driven weather.",
-   "beyond": "",
-   "category": "Climate & disasters",
-   "importance": 59,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 1,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "El Niño threatens more than 2 million children in Burundi",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168996"
-    }
-   ],
-   "published": "2026-12-14T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
-  },
-  {
-   "id": "fea75f1925ef",
-   "headline": "UNICEF warns child homicide rates in Latin America and Caribbean are three times the global average",
-   "summary": "UNICEF reports that homicide rates among children and adolescents in Latin America and the Caribbean are more than three times higher than the world average. The surge in armed violence is causing a sharp rise in child deaths across the region.",
-   "country": "Global",
-   "regions": [
-    "Latin America",
-    "Caribbean"
-   ],
-   "inside": "Children and teenagers in the affected countries face a dramatically higher risk of being killed, leading to loss of life, trauma for families, and a climate of insecurity.",
-   "beyond": "The alarming figures are likely to prompt international humanitarian and policy responses, influencing aid allocations and child‑protection initiatives worldwide.",
-   "category": "Health",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 9,
-    "cross_border": 3,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Child homicide rates in Latin America and Caribbean triple global average",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169003"
-    }
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "updated": "2026-12-15T11:27:36.857343+00:00"
   }
  ]
 }
