@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-23T02:21:19.358137+00:00",
+ "updated": "2026-12-23T11:29:20.756727+00:00",
  "stories": [
+  {
+   "id": "a8bbcfcfd313",
+   "headline": "Russian missile and drone strikes kill civilians in Ukraine ahead of planned Christmas ceasefire",
+   "summary": "Russian forces launched missile and drone attacks on Kyiv and Zaporizhzhia, killing at least ten civilians and cutting power to thousands of residents. The assaults came hours before a three‑day Christmas ceasefire was scheduled to begin, highlighting the fragility of any pause in fighting.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Poland",
+    "European Union",
+    "NATO"
+   ],
+   "inside": "Ukrainian civilians suffered deaths, injuries, loss of electricity and damage to homes, deepening fear and hardship amid the holiday season.",
+   "beyond": "The attacks heighten security concerns across Europe, strain diplomatic efforts for a ceasefire, and reinforce NATO’s focus on the Russia‑Ukraine conflict.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 8,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    }
+   ],
+   "published": "2026-12-23T09:22:23+00:00",
+   "updated": "2026-12-23T11:29:20.756727+00:00"
+  },
+  {
+   "id": "e398d944daa7",
+   "headline": "Hezbollah supporters block major roads in Beirut, paralyzing traffic",
+   "summary": "Supporters of Hezbollah staged coordinated roadblocks across Beirut, shutting down bridges, highways and the main route to the international airport. The protests are part of an anti‑government wave as Lebanon seeks to disarm the Iran‑backed group, causing near‑total traffic paralysis in the capital.",
+   "country": "Lebanon",
+   "regions": [],
+   "inside": "Residents and commuters in Beirut face severe disruption to daily travel, commerce and access to the airport, while businesses suffer losses from the shutdown.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+    }
+   ],
+   "published": "2026-12-23T06:07:12+00:00",
+   "updated": "2026-12-23T11:29:20.756727+00:00"
+  },
   {
    "id": "225f94c1da9a",
    "headline": "Trump meets new Israeli PM Eisenkot, says no immediate Iran strike plan",
@@ -2225,214 +2305,6 @@
    ],
    "published": "2026-12-16T12:00:00+00:00",
    "updated": "2026-12-16T17:14:54.480115+00:00"
-  },
-  {
-   "id": "dc1dfebbacc1",
-   "headline": "Russia and Ukraine complete first phase of largest prisoner swap of the war",
-   "summary": "Russia and Ukraine each released 500 prisoners of war in the first leg of a major exchange, the biggest since the conflict began. The swap, brokered by the United States after talks in Abu Dhabi, took place in Belarus and is part of a larger planned exchange of over 1,700 prisoners per side.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Belarus",
-    "United Arab Emirates",
-    "United States"
-   ],
-   "inside": "Ukrainian families are reunited with 500 of their captured soldiers, providing relief and a morale boost to the population.",
-   "beyond": "The exchange, facilitated by U.S. mediation and agreed in Abu Dhabi, impacts Russia‑Ukraine relations and signals diplomatic activity that could influence regional stability and future negotiations.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/bd2bcf0a-f89c-11f1-bc2c-c96e65c7c051/w:1024/p:16x9/2026-12-15T151359Z-904365081-RC2F8PAZCR34-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
-     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
-    },
-    {
-     "name": "BBC News",
-     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-15T14:38:06+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "e2cc3c883e72",
-   "headline": "Three Salvadoran soldiers killed in clashes with Haitian gangs",
-   "summary": "Three Salvadoran troops deployed to Haiti were killed while fighting local gangs as part of an anti‑gang operation. The incident underscores the dangers faced by foreign forces and the volatility of Haiti's security situation.",
-   "country": "Haiti",
-   "regions": [
-    "El Salvador",
-    "Caribbean region"
-   ],
-   "inside": "The deaths occur amid a broader crackdown that affects Haitian civilians, who face increased violence and uncertainty as foreign soldiers engage armed groups.",
-   "beyond": "The loss of Salvadoran soldiers may strain El Salvador‑Haiti ties and raise regional concerns about the use of foreign troops in Haiti's security efforts.",
-   "category": "Conflict",
-   "importance": 61,
-   "confidence": 8,
-   "scores": {
-    "scale": 5,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/855b916e-f8fb-11f1-a4fa-b345180e84f4/w:1024/p:16x9/AP26341647525777.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-     "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-16T03:18:17+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "fb7a80f0f79d",
-   "headline": "UN General Assembly President calls for balanced AI policies to manage risks and seize benefits",
-   "summary": "The UN General Assembly President warned that while artificial intelligence can accelerate development, widening access gaps and safety concerns could undermine its promise. He urged member states to adopt clear‑eyed policies that mitigate risks and ensure equitable opportunities.",
-   "country": "Global",
-   "regions": [
-    "All member states"
-   ],
-   "inside": "People worldwide could experience faster economic growth and improved services from AI, but also face risks such as job displacement, bias, and safety hazards if safeguards are not put in place.",
-   "beyond": "National AI strategies and international standards shaped by UN discussions will affect trade, security, and regulatory frameworks across countries, influencing global competition and cooperation.",
-   "category": "Technology",
-   "importance": 82,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 7,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UN-GA-artificial-intelligence.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169009"
-    }
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "78e4c841f965",
-   "headline": "UN says Cuba faces its toughest year in decades amid tightened US sanctions",
-   "summary": "A UN official warned that Cuba is experiencing its most difficult year in recent history as health, water and food needs have surged after the United States tightened sanctions in January. The sanctions are straining essential services and deepening shortages across the island.",
-   "country": "Cuba",
-   "regions": [
-    "United States",
-    "Latin America"
-   ],
-   "inside": "Cuban residents are confronting severe shortages of food, clean water and medical supplies, leading to heightened hardship in daily life.",
-   "beyond": "The tightened U.S. sanctions also impact American companies and diplomatic ties, and may influence regional trade and political dynamics in the Caribbean and Latin America.",
-   "category": "Politics & law",
-   "importance": 71,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Cuba facing its ‘most difficult year’ in decades",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169010"
-    }
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "7989503265fd",
-   "headline": "UN inquiry finds Russia forced a patriotic curriculum on Ukrainian children in occupied areas, constituting persecution",
-   "summary": "An independent UN investigation concluded that Russia imposed a Russian‑centric, militarised school curriculum on children living in occupied parts of Ukraine, eroding their Ukrainian identity. The report classifies this forced indoctrination as a crime against humanity and highlights it as part of broader persecution in the conflict.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "International community"
-   ],
-   "inside": "Ukrainian children in occupied territories are compelled to study Russian‑approved lessons that promote patriotism and military values, stripping away Ukrainian language and culture and violating their right to education.",
-   "beyond": "The finding intensifies international scrutiny of Russia, potentially influencing diplomatic relations, sanctions, and legal actions by other states and global institutions.",
-   "category": "Politics & law",
-   "importance": 65,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169007"
-    }
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
-  },
-  {
-   "id": "0707ddef85d8",
-   "headline": "Libyan factions near election deal as UN warns against external conflict",
-   "summary": "The UN Security Council discussed Libya's stalled election timeline, noting that rival blocs have signed a UN‑brokered agreement to hold presidential and parliamentary polls within two years. More than half of the High Council of State members now back the deal, and the council cautioned that Libya must not become a battleground for outside powers.",
-   "country": "Libya",
-   "regions": [
-    "North Africa"
-   ],
-   "inside": "Libyan citizens could see a return to democratic processes, with elections potentially reshaping governance, civil rights, and public services.",
-   "beyond": "A stable Libya reduces the risk of regional spill‑over conflicts and limits opportunities for foreign powers to intervene, affecting neighboring states and broader Mediterranean security.",
-   "category": "Politics & law",
-   "importance": 62,
-   "confidence": 6,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-04-2026-WFP-Lebanon-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169006"
-    }
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "updated": "2026-12-16T05:57:28.041488+00:00"
   }
  ]
 }
