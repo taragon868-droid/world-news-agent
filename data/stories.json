@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-23T11:29:20.756727+00:00",
+ "updated": "2026-12-23T18:59:43.826212+00:00",
  "stories": [
+  {
+   "id": "f832080bea56",
+   "headline": "Kenya declared Ebola‑free after 42 days with no new cases",
+   "summary": "Kenya's health ministry announced the country is free of Ebola after a 42‑day period without new infections, ending an outbreak that began in October and caused nine cases and two deaths linked to a traveler from the Democratic Republic of Congo. The declaration underscores improvements in border screening and the nation's public‑health response.",
+   "country": "Kenya",
+   "regions": [
+    "Democratic Republic of Congo",
+    "Uganda",
+    "East Africa"
+   ],
+   "inside": "Kenyan residents faced a health emergency with two deaths and heightened surveillance, prompting stricter border checks and public‑health measures across the country.",
+   "beyond": "Neighboring DRC and Uganda intensified their own border screening and health alerts to prevent further spread, and regional partners monitored the situation closely.",
+   "category": "Health",
+   "importance": 57,
+   "confidence": 9,
+   "scores": {
+    "scale": 5,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 4
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-23T11:09:01+00:00",
+   "updated": "2026-12-23T18:59:43.826212+00:00"
+  },
+  {
+   "id": "be4005ef9027",
+   "headline": "UN Secretary‑General urges peace as millions endure war during holiday season",
+   "summary": "UN Secretary‑General António Guterres called for an end to conflict, stressing that peace cannot be a seasonal gesture. He highlighted that millions of people are living through war while many around the world celebrate Christmas and the New Year.",
+   "country": "Global",
+   "regions": [
+    "Conflict‑affected countries worldwide"
+   ],
+   "inside": "Millions of civilians in war‑torn nations are experiencing violence, displacement and loss during the holiday period.",
+   "beyond": "The appeal may shape diplomatic initiatives, humanitarian aid and peace‑building efforts across the international community.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169064"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-23T18:59:43.826212+00:00"
+  },
+  {
+   "id": "a1b89af4986b",
+   "headline": "UN reports Iran's repression of protests has intensified a year after crackdown",
+   "summary": "A UN Independent International Fact-Finding Mission says Iran's violent repression of nationwide protests over economic hardship has continued and grown more intense nearly a year after the original crackdown. The report highlights ongoing human‑rights violations and a tightening of state control.",
+   "country": "Iran",
+   "regions": [
+    "Middle East",
+    "Gulf Cooperation Council"
+   ],
+   "inside": "Iranians face heightened arrests, use of force, and restrictions on freedoms as the government intensifies its crackdown on dissent.",
+   "beyond": "The repression risks worsening Iran's diplomatic relations with neighboring states and the broader international community, potentially affecting regional stability.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169062"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-23T18:59:43.826212+00:00"
+  },
+  {
+   "id": "65eb12f4b770",
+   "headline": "UN reports 380,000 people displaced in Sudan as conflict escalates",
+   "summary": "UN agencies say fighting in Sudan's Darfur, Kordofan and Blue Nile states continues to drive mass displacement, with 380,000 people forced to flee and entire communities cut off from humanitarian aid. The escalation creates colossal humanitarian needs across the affected regions.",
+   "country": "Sudan",
+   "regions": [],
+   "inside": "Sudanese civilians are being forced from their homes, losing access to essential aid and facing heightened safety risks as fighting intensifies.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 60,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-23T18:59:43.826212+00:00"
+  },
+  {
+   "id": "cb201eb7d685",
+   "headline": "Kenya declared Ebola‑free by WHO, urges continued vigilance",
+   "summary": "The World Health Organization praised Kenya for completing 42 days without a confirmed Ebola case, declaring the country free of the disease. WHO also warned that the nation must stay alert as Ebola continues to circulate in the wider region.",
+   "country": "Kenya",
+   "regions": [
+    "Uganda",
+    "Tanzania",
+    "South Sudan",
+    "Democratic Republic of the Congo",
+    "Somalia"
+   ],
+   "inside": "Kenyan citizens can resume normal daily activities, travel and trade with reduced fear of Ebola, though health authorities advise continued monitoring and rapid response capacity.",
+   "beyond": "Kenya's Ebola‑free status lowers regional transmission risk and may ease travel restrictions for neighboring East African nations, prompting them to maintain strong surveillance to prevent re‑introduction.",
+   "category": "Health",
+   "importance": 59,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 4,
+    "durability": 5
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-23T18:59:43.826212+00:00"
+  },
   {
    "id": "a8bbcfcfd313",
    "headline": "Russian missile and drone strikes kill civilians in Ukraine ahead of planned Christmas ceasefire",
@@ -2147,164 +2322,6 @@
    ],
    "published": "2026-12-16T12:00:00+00:00",
    "updated": "2026-12-17T00:05:27.381429+00:00"
-  },
-  {
-   "id": "9f2bd77a6e19",
-   "headline": "Israeli artillery strike kills two UN peacekeepers in southern Syria",
-   "summary": "An Israeli artillery shell hit a United Nations facility in southern Syria, killing two Nepalese peacekeepers and wounding ten other UN staff. The incident prompted condemnation from the Syrian government and the UN, raising concerns over the safety of peacekeeping missions in the region.",
-   "country": "Syria",
-   "regions": [
-    "Israel",
-    "Nepal",
-    "United Nations"
-   ],
-   "inside": "The strike directly harmed UN personnel operating in Syria, resulting in two deaths and multiple injuries, and heightened security concerns for staff on the ground.",
-   "beyond": "The deaths of Nepalese peacekeepers affect Nepal and the broader UN peacekeeping community, while the incident strains diplomatic relations between Israel, Syria, and the international community.",
-   "category": "Conflict",
-   "importance": 56,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
-    }
-   ],
-   "published": "2026-12-16T14:53:16+00:00",
-   "updated": "2026-12-16T17:14:54.480115+00:00"
-  },
-  {
-   "id": "85e21b23d1fe",
-   "headline": "Trump hosts G20 summit focusing on Ukraine, US‑China talks and AI regulation",
-   "summary": "President Trump chaired the G20 summit, meeting Chinese leader Xi Jinping one‑on‑one and highlighting the Ukraine war as a central issue. The summit saw little progress on AI regulation and underscored divergent positions between Russia and Ukraine, reflecting broader geopolitical tensions.",
-   "country": "United States",
-   "regions": [
-    "China",
-    "Russia",
-    "Ukraine",
-    "Other G20 members"
-   ],
-   "inside": "U.S. citizens are directly affected by potential policy shifts arising from the president’s meeting with Xi and the summit’s stance on AI regulation, trade, and security matters.",
-   "beyond": "The summit influences US‑China relations, the Russia‑Ukraine conflict, and global AI governance, impacting the economies and security environments of multiple countries.",
-   "category": "Politics & law",
-   "importance": 74,
-   "confidence": 6,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "NPR",
-     "title": "Takeaways from the Trump-hosted G20 summit",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
-    },
-    {
-     "name": "BBC News",
-     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-15T17:01:00+00:00",
-   "updated": "2026-12-16T17:14:54.480115+00:00"
-  },
-  {
-   "id": "b42b4b187bd1",
-   "headline": "Israeli artillery shell unintentionally hits UN post in southern Syria, killing two peacekeepers",
-   "summary": "An Israeli artillery shell struck a United Nations facility in southern Syria, killing two Nepalese peacekeepers. Israel said the strike was inadvertent and expressed regret, while Syria condemned it as a blatant attack, heightening regional tensions.",
-   "country": "Syria",
-   "regions": [
-    "Israel",
-    "Nepal",
-    "United Nations"
-   ],
-   "inside": "The strike occurred on Syrian soil, killing two UN peacekeepers and threatening the safety of staff and nearby civilians.",
-   "beyond": "The incident strains Israel‑Syria relations, raises concerns within the UN peacekeeping community, and involves Nepal due to the loss of its nationals.",
-   "category": "Conflict",
-   "importance": 56,
-   "confidence": 9,
-   "scores": {
-    "scale": 4,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
-    }
-   ],
-   "published": "2026-12-16T15:42:52+00:00",
-   "updated": "2026-12-16T17:14:54.480115+00:00"
-  },
-  {
-   "id": "395b207edafe",
-   "headline": "Nearly 4 million Ukrainians displaced as war and cold power cuts intensify",
-   "summary": "In the past year, almost four million people in Ukraine have been forced to leave their homes due to the ongoing war and worsening winter conditions, including power outages. IOM chief Amy Pope warned that without urgent assistance, millions more could be displaced as the cold deepens.",
-   "country": "Ukraine",
-   "regions": [
-    "Poland",
-    "Romania",
-    "Hungary",
-    "Other European Union countries"
-   ],
-   "inside": "Ukrainians are losing their homes, facing severe cold, and coping with power cuts, putting their safety and basic needs at risk.",
-   "beyond": "The displacement is driving large refugee flows into neighboring European states, straining their social services and heightening regional security concerns.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 8,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Ukraine: War and cold forced nearly 4 million to flee",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169012"
-    }
-   ],
-   "published": "2026-12-16T12:00:00+00:00",
-   "updated": "2026-12-16T17:14:54.480115+00:00"
   }
  ]
 }
