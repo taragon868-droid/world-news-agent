@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-22T21:28:29.794811+00:00",
+ "updated": "2026-12-23T02:21:19.358137+00:00",
  "stories": [
+  {
+   "id": "225f94c1da9a",
+   "headline": "Trump meets new Israeli PM Eisenkot, says no immediate Iran strike plan",
+   "summary": "U.S. President Donald Trump met Israel’s new prime minister Gadi Eisenkot at Mar‑a‑Lago, discussing Iran, Gaza, Syria and Lebanon. Both leaders said there is no immediate plan for new military action against Iran, indicating a cautious stance in U.S.–Israel relations.",
+   "country": "United States",
+   "regions": [
+    "Israel",
+    "Iran",
+    "Palestinian territories (Gaza)",
+    "Syria",
+    "Lebanon"
+   ],
+   "inside": "The meeting could shape U.S. foreign policy, affect national security decisions, and influence domestic political debates over involvement in the Middle East.",
+   "beyond": "Israel’s security posture, Iran’s regional calculations, and broader Middle‑East stability may shift based on the diplomatic tone set by the U.S. and Israeli leaders.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-22T20:01:27+00:00",
+   "updated": "2026-12-23T02:21:19.358137+00:00"
+  },
+  {
+   "id": "7c6917701619",
+   "headline": "Nigeria closes borders with Niger amid arrival of thousands of Arab migrants",
+   "summary": "Nigeria has partially shut its border with Niger after roughly 13,000 Arab nomads crossed into the country following expulsions from Niger. The government is in talks with Chad about possibly relocating the migrants, raising regional security and humanitarian concerns.",
+   "country": "Nigeria",
+   "regions": [
+    "Niger",
+    "Chad"
+   ],
+   "inside": "Nigerians living near the border face disrupted travel, trade and heightened security concerns as the government manages the sudden influx of thousands of migrants.",
+   "beyond": "The border closure affects Niger's economy and prompts negotiations with Chad over migrant relocation, influencing regional stability and cross‑border relations.",
+   "category": "Migration",
+   "importance": 59,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Nigeria partially shuts Niger border over refugee influx",
+     "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx"
+    }
+   ],
+   "published": "2026-12-22T17:38:10+00:00",
+   "updated": "2026-12-23T02:21:19.358137+00:00"
+  },
+  {
+   "id": "f26ce2293ff7",
+   "headline": "UN says aid reached 95 million people in 2026 as Yemen displacement may double and Congo Ebola response stalls",
+   "summary": "The United Nations reported that its partners delivered life‑saving assistance to 95 million people in 2026 despite funding cuts. At the same time, displacement in Yemen could double and the Ebola response in the Democratic Republic of Congo has been disrupted, highlighting ongoing humanitarian challenges.",
+   "country": "Global",
+   "regions": [
+    "Yemen",
+    "Democratic Republic of Congo"
+   ],
+   "inside": "In Yemen, millions risk being displaced as the crisis could double the number of people forced to flee, while in the Democratic Republic of Congo the interruption of Ebola response threatens public health and safety.",
+   "beyond": "The scale of UN aid and the humanitarian pressures in Yemen and the DRC can affect neighboring states through refugee flows and regional disease spread, influencing broader stability and aid needs.",
+   "category": "Other",
+   "importance": 78,
+   "confidence": 7,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169058"
+    }
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "updated": "2026-12-23T02:21:19.358137+00:00"
+  },
+  {
+   "id": "566f2c62cbd6",
+   "headline": "UNICEF warns hundreds of thousands of Ukrainian children forced to live underground as war continues",
+   "summary": "UNICEF reports that relentless attacks in Ukraine are driving hundreds of thousands of children to spend extended periods underground, where they study, sleep and even receive medical care. The situation underscores the severe humanitarian toll of the fifth year of the full‑scale war.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "Poland",
+    "European Union"
+   ],
+   "inside": "Ukrainian children are compelled to stay in shelters and basements, missing normal schooling and daily life while facing health and safety risks.",
+   "beyond": "The conflict strains regional security, prompts humanitarian assistance from neighboring states and international organisations, and shapes diplomatic relations across Europe and beyond.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169054"
+    }
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "updated": "2026-12-23T02:21:19.358137+00:00"
+  },
   {
    "id": "80cd6461c4df",
    "headline": "Russia and Ukraine intensify bridge attacks ahead of planned Christmas ceasefire",
