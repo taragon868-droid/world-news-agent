@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-23T18:59:43.826212+00:00",
+ "updated": "2026-12-24T00:22:43.092242+00:00",
  "stories": [
+  {
+   "id": "285fc822cc68",
+   "headline": "Deadly mudslides strike southern Peru amid record El Niño rains",
+   "summary": "Two mudslides in a week in southern Peru have killed at least 34 people and injured more than 100 as the region endures the strongest El Niño on record, bringing heavy rain and flooding. The disaster has created an urgent humanitarian crisis and underscores the broader climate challenges facing the area.",
+   "country": "Peru",
+   "regions": [],
+   "inside": "Residents of San Gaban and surrounding communities in southern Peru suffered deaths, injuries, loss of homes and displacement as the mudslides swept through the area.",
+   "beyond": "The mudslides are linked to an unusually strong El Niño event, a climate phenomenon that can alter weather patterns across the Pacific and affect other nations' rainfall and flood risks.",
+   "category": "Climate & disasters",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 6
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Dozens killed in second deadly mudslide in Peru in a week",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Dozens dead in second landslide to hit Peru in a week",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-23T10:18:51+00:00",
+   "updated": "2026-12-24T00:22:43.092242+00:00"
+  },
+  {
+   "id": "8896d5482f4e",
+   "headline": "UN appoints Catherine Pollard as caretaker Secretary‑General",
+   "summary": "Guyanese diplomat Catherine Pollard has been appointed by the United Nations General Assembly as caretaker Secretary‑General for a two‑month term from 1 January to 28 February 2027, ending a deadlock over a permanent appointment. The interim leadership provides continuity for the UN’s global programmes while member states continue negotiations for a permanent chief.",
+   "country": "Global",
+   "regions": [],
+   "inside": "The appointment ensures that UN operations, peace‑keeping missions, humanitarian aid and development programmes continue without interruption, directly affecting the lives of people in all member states.",
+   "beyond": "",
+   "category": "Politics & law",
+   "importance": 73,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 5,
+    "cross_border": 10,
+    "durability": 4
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
+    },
+    {
+     "name": "France 24",
+     "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-24T00:22:43.092242+00:00"
+  },
+  {
+   "id": "78de70c30b4f",
+   "headline": "SpaceX limits Starlink speeds in Ukraine over alleged unauthorized drone use",
+   "summary": "SpaceX imposed speed limits on Ukraine's Starlink satellite internet after claiming the service was being used for unauthorized drone operations. The move sparked a dispute involving President Zelenskyy, the White House and Elon Musk over who ordered the restrictions.",
+   "country": "Ukraine",
+   "regions": [
+    "United States",
+    "Russia",
+    "NATO countries"
+   ],
+   "inside": "Ukrainian civilians and military experience slower internet, reducing access to information, communications and potentially hampering drone‑related activities.",
+   "beyond": "The restriction underscores the influence of a US‑based private company on the conflict, affecting diplomatic relations and raising concerns for other nations that rely on Starlink for connectivity.",
+   "category": "Conflict",
+   "importance": 66,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+    },
+    {
+     "name": "BBC News",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-23T19:28:27+00:00",
+   "updated": "2026-12-24T00:22:43.092242+00:00"
+  },
+  {
+   "id": "e9a1ace825a3",
+   "headline": "Civilian casualties rise as attacks hit Kyiv and Zaporizhzhia in Ukraine",
+   "summary": "The UN aid coordination office reported that at least 20 civilians were killed and more than 70 injured in Ukraine after large‑scale attacks on Kyiv and Zaporizhzhia. Hostilities continue on the front lines, raising concerns about further civilian harm.",
+   "country": "Ukraine",
+   "regions": [],
+   "inside": "Ukrainian civilians are directly suffering deaths, injuries and disruption to daily life as the attacks strike major cities and front‑line areas.",
+   "beyond": "The violence adds to regional security tensions and prompts international diplomatic and humanitarian responses.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+    }
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "updated": "2026-12-24T00:22:43.092242+00:00"
+  },
   {
    "id": "f832080bea56",
    "headline": "Kenya declared Ebola‑free after 42 days with no new cases",
@@ -2182,146 +2321,6 @@
    ],
    "published": "2026-12-16T14:27:00+00:00",
    "updated": "2026-12-17T05:53:01.670975+00:00"
-  },
-  {
-   "id": "1b5d4f9f8757",
-   "headline": "Canada intelligence chief links Iran to Toronto synagogue and US consulate attacks",
-   "summary": "CSIS director Dan Rogers said a gun‑for‑hire network that targeted synagogues and the US consulate in Toronto is likely connected to Iran. Canadian authorities are investigating and have foiled suspected lethal plots involving an individual tied to Iranian intelligence.",
-   "country": "Canada",
-   "regions": [
-    "United States",
-    "Iran"
-   ],
-   "inside": "Toronto residents and the broader Canadian public face heightened security concerns as authorities investigate foreign‑backed attacks on religious sites and a US diplomatic mission.",
-   "beyond": "The alleged Iranian involvement strains Canada‑US relations and raises diplomatic concerns for Iran with Western nations.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=50152c74bfe52d3aae9746e2544c3988",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-     "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
-    },
-    {
-     "name": "France 24",
-     "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
-     "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites"
-    }
-   ],
-   "published": "2026-12-16T20:48:09+00:00",
-   "updated": "2026-12-17T00:05:27.381429+00:00"
-  },
-  {
-   "id": "9bbf9464092c",
-   "headline": "Google to pay $1 billion settlement, letting schools disable AI search features for children",
-   "summary": "Google has agreed to a $1 billion settlement with the U.S. Federal Trade Commission over alleged privacy violations involving children’s use of its AI‑enabled search. The deal requires Google to let schools and parents worldwide turn off AI features in its search engine, giving families greater control over what children see online.",
-   "country": "United States",
-   "regions": [
-    "Global"
-   ],
-   "inside": "U.S. students and schools will be able to disable AI‑driven search results, giving parents more control over their children's online experience and ensuring compliance with privacy rules.",
-   "beyond": "The settlement extends to schools and parents worldwide, allowing them to opt out of AI features, which could reshape how educational technology is deployed in many countries.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/56606ee6-eb33-11f1-bf1a-174dac1c1bf0/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Google agrees to $1bn settlement over AI use in schools",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Google agrees to $1 billion children's privacy settlement over AI search",
-     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
-    }
-   ],
-   "published": "2026-12-16T21:48:39+00:00",
-   "updated": "2026-12-17T00:05:27.381429+00:00"
-  },
-  {
-   "id": "65696aa5cec5",
-   "headline": "Violence in Port-au-Prince forces over 30,000 to flee, nearly 300 killed in anti‑gang crackdown",
-   "summary": "More than 30,000 people have been displaced in two weeks as gangs and security forces clash in Haiti's capital. An anti‑gang operation in the nearby Carrefour district has killed almost 300 people, leaving thousands stranded.",
-   "country": "Haiti",
-   "regions": [
-    "Dominican Republic",
-    "Caribbean region"
-   ],
-   "inside": "Haitians in Port‑au‑Prince and Carrefour are fleeing their homes, facing threats of violence, loss of livelihood, and the risk of death or injury. Many remain trapped in the city without safe shelter or access to basic services.",
-   "beyond": "The surge of displaced persons raises the risk of refugee flows into the Dominican Republic and could destabilize the wider Caribbean, affecting regional security and humanitarian assistance.",
-   "category": "Conflict",
-   "importance": 62,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
-    }
-   ],
-   "published": "2026-12-16T12:00:00+00:00",
-   "updated": "2026-12-17T00:05:27.381429+00:00"
-  },
-  {
-   "id": "e6a43f039dc0",
-   "headline": "UN Security Council debates ways to sustain global peace",
-   "summary": "The United Nations Security Council, chaired by Liberia, held an open debate on how to make peace lasting as wars continue to flare worldwide. Delegates discussed strategies for durable peace agreements that could affect millions of people across many regions.",
-   "country": "Global",
-   "regions": [
-    "Various regions affected by conflict"
-   ],
-   "inside": "Populations around the world are directly impacted by ongoing wars and stand to benefit from any lasting peace agreements that emerge from the discussion.",
-   "beyond": "",
-   "category": "Politics & law",
-   "importance": 87,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 9,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/03/29-03-2018_NICA_750383-UNMIL.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: How do we make peace last?",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169013"
-    }
-   ],
-   "published": "2026-12-16T12:00:00+00:00",
-   "updated": "2026-12-17T00:05:27.381429+00:00"
   }
  ]
 }
