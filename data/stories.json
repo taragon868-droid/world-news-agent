@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-24T08:52:17.696929+00:00",
+ "updated": "2026-12-24T17:16:31.132951+00:00",
  "stories": [
+  {
+   "id": "8a80fcb1bd9c",
+   "headline": "Ukraine and Russia urged to extend Christmas ceasefire amid mutual accusations of violations",
+   "summary": "Ukrainian President Volodymyr Zelenskyy and European leaders have called for the 48‑hour Christmas truce with Russia to be lengthened to two weeks. Both Kyiv and Moscow claim the other side broke the initial pause, highlighting the fragility of the ceasefire in the ongoing war.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "European Union",
+    "Eastern Europe"
+   ],
+   "inside": "Ukrainian civilians hope the extended pause will provide a brief respite from fighting, but reported violations mean many still face danger and disruption to daily life.",
+   "beyond": "The push for a longer ceasefire involves EU governments and affects regional security dynamics, influencing diplomatic relations between Europe, Russia, and NATO allies.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=845d25b252622c10bf7e7eb0c184fdc1",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+    },
+    {
+     "name": "NPR",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+     "name": "France 24",
+     "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
+    }
+   ],
+   "published": "2026-12-24T13:52:43+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
+  {
+   "id": "07f3b40f2997",
+   "headline": "Fighting in eastern DR Congo hampers Ebola containment efforts",
+   "summary": "Armed conflict in eastern Democratic Republic of Congo is displacing families and blocking humanitarian access, making it harder to control the ongoing Ebola outbreak. The WHO and Africa CDC are urging ceasefires so health workers can reach affected communities and prevent further spread.",
+   "country": "Democratic Republic of Congo",
+   "regions": [
+    "Uganda",
+    "Rwanda",
+    "Burundi",
+    "South Sudan"
+   ],
+   "inside": "Congolese residents are being forced from their homes, losing access to treatment centers and facing higher risk of infection as aid cannot reach them.",
+   "beyond": "The outbreak threatens neighboring countries, raising regional health security concerns and the potential for cross‑border transmission.",
+   "category": "Health",
+   "importance": 78,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 6,
+    "durability": 8
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "DW",
+     "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+     "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-23T13:41:00+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
+  {
+   "id": "5467c00f2d44",
+   "headline": "Suicide bombing kills at least 27 at funeral in Pakistan's Khyber Pakhtunkhwa province",
+   "summary": "A suicide bomber attacked a funeral in Khyber Pakhtunkhwa, northwest Pakistan, killing at least 27 people and wounding dozens more. Authorities say the militants behind the attack operate from across the Afghan border, a claim denied by the Taliban government.",
+   "country": "Pakistan",
+   "regions": [
+    "Afghanistan"
+   ],
+   "inside": "The bombing struck a funeral gathering, causing mass casualties and heightening fear among residents of the Khyber Pakhtunkhwa province.",
+   "beyond": "The incident fuels cross‑border tensions, as Pakistan blames Afghan‑based militants while the Taliban government rejects responsibility, potentially affecting regional security dynamics.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/0724b90e-ff8d-11f1-a43c-dda51d11c6f2/w:1024/p:16x9/79f163dec492bbe2ca6060d0e559796bdaf8ed1b.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+    },
+    {
+     "name": "BBC News",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-24T10:07:41+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
+  {
+   "id": "5b8b42226a13",
+   "headline": "WHO to deploy emergency medical teams to three governorates in conflict‑hit Yemen",
+   "summary": "The World Health Organization announced it will continue providing expert emergency medical teams to three governorates in Yemen, where health services are severely strained by ongoing fighting. The assistance aims to bolster civilian healthcare, save lives and mitigate the humanitarian crisis.",
+   "country": "Yemen",
+   "regions": [
+    "Saudi Arabia",
+    "Oman"
+   ],
+   "inside": "Yemeni civilians in the targeted governorates will receive additional medical expertise, supplies and treatment capacity, improving access to lifesaving care amid the war.",
+   "beyond": "Stabilising health services in Yemen can help curb cross‑border refugee flows and reduce the risk of wider regional health threats, benefiting neighboring countries.",
+   "category": "Health",
+   "importance": 69,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 3,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169071"
+    }
+   ],
+   "published": "2026-12-24T12:00:00+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
+  {
+   "id": "e970f73067ac",
+   "headline": "Sudan launches polio vaccination campaign for 6.6 million children amid war",
+   "summary": "Sudan's health ministry, with support from WHO and UNICEF, has begun a second round of polio immunisation covering 12 states and targeting about 6.6 million children under five despite ongoing conflict. The drive aims to protect vulnerable children from polio and help prevent the disease from spreading regionally.",
+   "country": "Sudan",
+   "regions": [],
+   "inside": "The campaign will deliver polio vaccines to millions of young children across war‑affected areas, directly safeguarding their health and reducing the risk of paralysis or death.",
+   "beyond": "By reducing polio transmission in Sudan, the effort helps lower the chance of the virus crossing borders to neighboring countries and the wider region.",
+   "category": "Health",
+   "importance": 54,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169070"
+    }
+   ],
+   "published": "2026-12-24T12:00:00+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
+  {
+   "id": "4b657bf88b5e",
+   "headline": "UN calls for swift ratification of cybercrime treaty to combat online fraud and trafficking",
+   "summary": "The United Nations Office on Drugs and Crime urges all countries to ratify a new cybercrime treaty as online fraud, recruitment, and human trafficking threats increase. It stresses the need for greater public awareness and stronger international cooperation to address these cross‑border dangers.",
+   "country": "Global",
+   "regions": [
+    "All UN member states"
+   ],
+   "inside": "People worldwide would benefit from stronger legal tools and awareness campaigns that help protect them from online scams, recruitment schemes, and trafficking operations.",
+   "beyond": "Ratifying the treaty would enhance cooperation among nations, reducing the ability of criminal networks to operate across borders and improving global security.",
+   "category": "Politics & law",
+   "importance": 80,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN urges ratification of cybercrime treaty as threat grows",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169069"
+    }
+   ],
+   "published": "2026-12-24T12:00:00+00:00",
+   "updated": "2026-12-24T17:16:31.132951+00:00"
+  },
   {
    "id": "5e3d774228e6",
    "headline": "US and China extend trade truce for six months",
@@ -2364,103 +2580,6 @@
    ],
    "published": "2026-12-17T12:00:00+00:00",
    "updated": "2026-12-17T19:01:30.992178+00:00"
-  },
-  {
-   "id": "1ac7d2de3671",
-   "headline": "Philippine Senate impeaches and removes Vice President Sara Duterte, banning her from future office",
-   "summary": "The Philippine Senate, acting as an impeachment court, voted to convict Vice President Sara Duterte of amassing unexplained wealth, resulting in her removal from office and a lifetime ban from holding public positions. The decision also ends her planned 2028 presidential bid and triggers a reshuffle of the country's political landscape.",
-   "country": "Philippines",
-   "regions": [
-    "Southeast Asia",
-    "United States",
-    "ASEAN"
-   ],
-   "inside": "The removal creates a vacancy in the executive branch, alters the line of succession, and eliminates a key political figure from future elections, affecting governance and public confidence in the Philippines.",
-   "beyond": "The ouster may shift regional power dynamics, influencing the Philippines' diplomatic posture toward the United States, China, and other ASEAN members, and could affect broader Southeast Asian cooperation.",
-   "category": "Politics & law",
-   "importance": 60,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 3,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/76dc604a-fa14-11f1-a29f-93f4f5b28d02/w:1024/p:16x9/AP26351388934557.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Philippine Senate votes to impeach VP Sara Duterte",
-     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Philippine Senate votes to oust VP Duterte, barring her presidential bid",
-     "url": "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Philippines votes to impeach Vice President Sara Duterte",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-    },
-    {
-     "name": "BBC News",
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-17T09:04:16+00:00",
-   "updated": "2026-12-17T13:06:29.827040+00:00"
-  },
-  {
-   "id": "a601ed24888b",
-   "headline": "India and EU finalize major trade agreement amid US tariff tensions",
-   "summary": "The European Union and India have signed a comprehensive trade pact that will lower tariffs and expand market access, marking a significant shift in their economic relationship as the United States pursues its own tariff agenda. While the deal promises to boost bilateral trade, analysts remain skeptical about its ability to ease broader geopolitical tensions.",
-   "country": "India",
-   "regions": [
-    "European Union",
-    "United States"
-   ],
-   "inside": "Indian exporters and consumers will benefit from reduced EU tariffs and greater market access, while EU businesses will find it easier to sell goods and services in India's large market.",
-   "beyond": "The pact could reshape global trade dynamics, influencing US trade policy and affecting other nations that rely on EU or Indian supply chains.",
-   "category": "Economy & trade",
-   "importance": 74,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-     "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-17T06:22:05+00:00",
-   "updated": "2026-12-17T13:06:29.827040+00:00"
   }
  ]
 }
