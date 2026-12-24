@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-24T00:22:43.092242+00:00",
+ "updated": "2026-12-24T08:52:17.696929+00:00",
  "stories": [
+  {
+   "id": "5e3d774228e6",
+   "headline": "US and China extend trade truce for six months",
+   "summary": "The United States and China have agreed to prolong their existing trade truce for another six months, keeping tariffs low and easing export restrictions until July 2027. The extension averts a fresh escalation in the trade war between the world’s two largest economies and maintains stability in key supply chains such as rare‑earth minerals. The move comes amid discussions in Washington about tighter chip export controls.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "Global markets",
+    "Europe",
+    "Asia"
+   ],
+   "inside": "American manufacturers and consumers benefit from continued low tariffs on Chinese goods, while US exporters avoid new barriers that could raise costs. Workers in sectors tied to China‑U.S. trade, such as agriculture and technology, see greater certainty in their jobs.",
+   "beyond": "Chinese exporters retain access to the US market without additional duties, supporting employment and revenue in China. Global supply chains, especially for rare‑earth elements and electronics, remain stable, helping economies worldwide that depend on these inputs.",
+   "category": "Economy & trade",
+   "importance": 85,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=140&quality=85&auto=format&fit=max&s=569565439743f13de6867ea977f16ef5",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "US and China agree to extend trade truce for another six months",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US and China extend trade truce by 6 months",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+    },
+    {
+     "name": "BBC News",
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    }
+   ],
+   "published": "2026-12-23T22:48:12+00:00",
+   "updated": "2026-12-24T08:52:17.696929+00:00"
+  },
+  {
+   "id": "fd2d4fd5232e",
+   "headline": "48‑hour Christmas ceasefire begins in Ukraine after deadly Russian strikes",
+   "summary": "A 48‑hour ceasefire was announced for Christmas in Ukraine after a wave of Russian missile and drone attacks that killed at least 12 people. Both sides have warned they will retaliate if the truce is broken, and the pause is seen as a rare moment of relief for civilians amid the ongoing war.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "European Union",
+    "NATO member states"
+   ],
+   "inside": "Ukrainians experience a temporary reduction in bombardment, allowing families a brief respite during the holidays and the chance to attend to urgent needs without constant danger.",
+   "beyond": "The ceasefire influences Russia’s diplomatic posture, NATO and EU responses, and broader international efforts to de‑escalate the conflict.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-23T23:38:15+00:00",
+   "updated": "2026-12-24T08:52:17.696929+00:00"
+  },
+  {
+   "id": "bb55c0946b52",
+   "headline": "Bangladeshi ex‑PM Sheikh Hasina plans return from India amid death sentence and rising India‑Bangladesh tensions",
+   "summary": "Former Bangladeshi prime minister Sheikh Hasina, sentenced to death in absentia for a crackdown on protests, is set to cross back from India. Her planned homecoming is heightening diplomatic friction with India and could spark unrest within Bangladesh.",
+   "country": "Bangladesh",
+   "regions": [
+    "India"
+   ],
+   "inside": "Bangladeshi citizens could see protests, clashes, and a crackdown on dissent as the former leader returns under a death sentence, affecting public safety and political freedoms.",
+   "beyond": "India may face diplomatic pressure and heightened border security concerns, while regional stability in South Asia could be impacted by the renewed India‑Bangladesh tension.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+    }
+   ],
+   "published": "2026-12-23T01:18:57+00:00",
+   "updated": "2026-12-24T08:52:17.696929+00:00"
+  },
+  {
+   "id": "f8ed9ceaedef",
+   "headline": "US judge blocks Trump administration's plan to deport Somali refugees",
+   "summary": "A federal judge in Boston issued a temporary injunction halting the Trump administration's effort to deport more than 4,400 Somali refugees who were admitted as refugees. The order pauses the deportations until early January while legal challenges are considered, marking a win for advocacy groups.",
+   "country": "United States",
+   "regions": [
+    "Somalia"
+   ],
+   "inside": "Somali refugees living in the United States are currently protected from deportation and can remain in the country while the case proceeds.",
+   "beyond": "The decision could affect US‑Somalia diplomatic relations and set a precedent for future refugee and immigration policies in the United States.",
+   "category": "Politics & law",
+   "importance": 57,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-23T20:55:41+00:00",
+   "updated": "2026-12-24T08:52:17.696929+00:00"
+  },
   {
    "id": "285fc822cc68",
    "headline": "Deadly mudslides strike southern Peru amid record El Niño rains",
@@ -2283,44 +2461,6 @@
    ],
    "published": "2026-12-17T06:22:05+00:00",
    "updated": "2026-12-17T13:06:29.827040+00:00"
-  },
-  {
-   "id": "462cd9a8146a",
-   "headline": "India Reaches Major Trade Accords With the European Union and the United States",
-   "summary": "India has finalized a landmark free trade agreement with the European Union that encompasses a combined population of two billion people. Additionally, India and the United States concluded an interim trade deal following months of friction over tariffs. Officials anticipate that both pacts will bolster their respective economies, despite lingering caution regarding their overall impact.",
-   "country": "India",
-   "regions": [
-    "European Union",
-    "United States"
-   ],
-   "inside": "The agreements are expected to influence national economic growth and trade opportunities, though some stakeholders remain cautious about the domestic outcomes.",
-   "beyond": "The deals resolve tariff tensions with the United States and establish an expansive free trade framework connecting European markets with India.",
-   "category": "Economy & trade",
-   "importance": 80,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 6,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "DW",
-     "title": "India-US trade deal: What's at stake for the Indian economy?",
-     "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "India and EU sign trade deal covering 2 billion people",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-16T14:27:00+00:00",
-   "updated": "2026-12-17T05:53:01.670975+00:00"
   }
  ]
 }
