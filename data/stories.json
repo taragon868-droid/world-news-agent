@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-25T13:47:43.154567+00:00",
+ "updated": "2026-12-25T19:50:47.867435+00:00",
  "stories": [
+  {
+   "id": "6cc525514830",
+   "headline": "Severe floods in Kinshasa kill at least 115 and displace thousands",
+   "summary": "Heavy rains caused days of flooding in Kinshasa, the capital of the Democratic Republic of the Congo, resulting in at least 115 deaths and affecting more than 5,600 households. Dozens are missing and many residents suffered injuries from drowning, electrocution, and building collapses.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [],
+   "inside": "Residents of Kinshasa faced loss of life, injuries, and the destruction of homes, with thousands of households left without shelter or basic services.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 60,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+    }
+   ],
+   "published": "2026-12-24T23:14:26+00:00",
+   "updated": "2026-12-25T19:50:47.867435+00:00"
+  },
+  {
+   "id": "3e68168e8c05",
+   "headline": "Bangladesh tightens border security amid fears of former PM Sheikh Hasina's return",
+   "summary": "Bangladesh is on high alert as authorities reinforce border controls in anticipation of ousted Prime Minister Sheikh Hasina possibly re-entering from India. The prospect has sparked protests, especially in her stronghold of Gopalganj, raising concerns about unrest and regional tensions.",
+   "country": "Bangladesh",
+   "regions": [
+    "India"
+   ],
+   "inside": "People across Bangladesh, particularly supporters and opponents of Hasina, face heightened security measures, protests, and potential disruptions to daily life as the government prepares for her possible return.",
+   "beyond": "India may experience increased border scrutiny and diplomatic strain as Bangladesh tightens security to manage or prevent Hasina's crossing.",
+   "category": "Politics & law",
+   "importance": 66,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+    },
+    {
+     "name": "DW",
+     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "published": "2026-12-25T10:48:41+00:00",
+   "updated": "2026-12-25T19:50:47.867435+00:00"
+  },
   {
    "id": "4268b720ef85",
    "headline": "Ukraine and Russia observe first holiday ceasefire amid mutual accusations of violations",
@@ -2347,106 +2419,6 @@
    ],
    "published": "2026-12-19T00:52:41+00:00",
    "updated": "2026-12-19T05:14:15.582453+00:00"
-  },
-  {
-   "id": "b970ff5e7c86",
-   "headline": "German states launch working group to study possible ban on far‑right AfD",
-   "summary": "Twelve of Germany's sixteen federal states voted to create a commission that will examine whether the far‑right Alternative für Deutschland can be prohibited under the constitution. The move follows the party's recent state leadership win and sparks debate over democratic limits and political stability.",
-   "country": "Germany",
-   "regions": [
-    "European Union",
-    "Austria",
-    "Poland",
-    "France"
-   ],
-   "inside": "German citizens could see a major shift in the political landscape, with the potential removal of a party that currently holds seats in parliaments and influences policy, affecting voters' representation and civil liberties.",
-   "beyond": "The decision may set a precedent for how European democracies handle extremist parties, influencing EU discussions on political extremism and affecting neighboring countries' domestic politics.",
-   "category": "Politics & law",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 4,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/4f833fd5985f4fdd763358fc8a102b7bb986886c/359_0_3333_2666/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=c1dcf3f1847cd9b0a78d68922313ad54",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "German states appoint working group to examine possible AfD ban",
-     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
-    },
-    {
-     "name": "BBC News",
-     "title": "German states back commission to assess possible ban on far-right AfD",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-18T14:39:08+00:00",
-   "updated": "2026-12-18T18:55:22.322495+00:00"
-  },
-  {
-   "id": "0b0feb42e54e",
-   "headline": "Funding Shortages Threaten Afghan Health Clinics and Child Malnutrition Treatment, UNICEF Warns",
-   "summary": "UNICEF has warned that reductions in funding are forcing health centres across Afghanistan to shut down, placing more children at risk of dying. The warning comes despite a record one million children receiving treatment for acute malnutrition in the country this year.",
-   "country": "Afghanistan",
-   "regions": [],
-   "inside": "Vulnerable children in Afghanistan face a higher risk of death and loss of essential medical care as local health centres close due to lack of funding.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 61,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 9,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
-    }
-   ],
-   "published": "2026-12-18T12:00:00+00:00",
-   "updated": "2026-12-18T18:55:22.322495+00:00"
-  },
-  {
-   "id": "322b73e613d4",
-   "headline": "UN Migration Chief Warns of Growing Global Anti-Migrant Sentiment",
-   "summary": "The UN migration chief said that migrants fleeing war or seeking work are encountering increasingly restrictive policies and rising hostility worldwide. This trend signals a tightening of migration regimes and growing opposition to migrants across many nations.",
-   "country": "Global",
-   "regions": [],
-   "inside": "Migrants in numerous countries are facing stricter entry rules, reduced protections, and heightened public hostility, limiting their ability to seek safety or employment.",
-   "beyond": "The shift toward harsher migration policies can strain diplomatic ties, affect labor markets, and create economic and humanitarian pressures for both origin and destination nations.",
-   "category": "Migration",
-   "importance": 82,
-   "confidence": 6,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-07-2025-IOM-Belgium.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
-    }
-   ],
-   "published": "2026-12-18T12:00:00+00:00",
-   "updated": "2026-12-18T18:55:22.322495+00:00"
   }
  ]
 }
