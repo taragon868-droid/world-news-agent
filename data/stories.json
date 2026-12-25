@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-25T06:00:12.845147+00:00",
+ "updated": "2026-12-25T13:47:43.154567+00:00",
  "stories": [
+  {
+   "id": "4268b720ef85",
+   "headline": "Ukraine and Russia observe first holiday ceasefire amid mutual accusations of violations",
+   "summary": "A US‑brokered 48‑hour Christmas truce between Ukraine and Russia began with both sides reporting violations but no major attacks. The pause is largely holding, yet the broader conflict remains deadlocked and casualties continue to be reported.",
+   "country": "Ukraine",
+   "regions": [
+    "Russia",
+    "United States",
+    "Europe",
+    "NATO"
+   ],
+   "inside": "Ukrainians experience a brief reduction in large‑scale assaults during the 48‑hour window, but still face artillery, drone fire and civilian casualties, affecting safety and displacement.",
+   "beyond": "The ceasefire’s stability influences regional security dynamics, NATO and US diplomatic efforts, and signals to other nations the risk of wider escalation.",
+   "category": "Conflict",
+   "importance": 84,
+   "confidence": 9,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+    },
+    {
+     "name": "France 24",
+     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+    },
+    {
+     "name": "France 24",
+     "title": "Kyiv, Moscow trade blame over ceasefire violations",
+     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    },
+    {
+     "name": "BBC News",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Russia says ceasefire holding as both sides report thousands of violations",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-24T15:54:34+00:00",
+   "updated": "2026-12-25T13:47:43.154567+00:00"
+  },
+  {
+   "id": "a8aae0cb413c",
+   "headline": "Peru landslide kills dozens as heavy rains continue",
+   "summary": "Heavy rains linked to the El Nino phenomenon triggered a landslide in Peru that destroyed homes, a highway and buried vehicles, killing at least 64 people. Rescue operations are ongoing, marking the second major landslide in the country within weeks.",
+   "country": "Peru",
+   "regions": [],
+   "inside": "The disaster has caused significant loss of life, destroyed homes and infrastructure, and left many residents displaced while rescue teams work to recover victims.",
+   "beyond": "The event is tied to the El Nino climate pattern, which can bring similar extreme weather to other countries in the region, raising concerns about broader regional impacts.",
+   "category": "Climate & disasters",
+   "importance": 52,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 2,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-24T13:07:54+00:00",
+   "updated": "2026-12-25T13:47:43.154567+00:00"
+  },
+  {
+   "id": "a6231a97974c",
+   "headline": "Trump to sign bill restricting Chinese access to advanced U.S. AI chips",
+   "summary": "President Trump announced he will sign legislation that limits the export of advanced AI chips and related equipment to China, while retaining discretion over specific sales. The measure, already passed by Congress, is intended to curb China's AI capabilities and has broad implications for U.S.-China technology competition.",
+   "country": "United States",
+   "regions": [
+    "China",
+    "global technology markets"
+   ],
+   "inside": "U.S. chip manufacturers and national security agencies will see tighter export controls, affecting sales and supply chains within the United States.",
+   "beyond": "Chinese AI firms will face reduced access to cutting‑edge chips, potentially slowing their development and altering global tech supply dynamics.",
+   "category": "Economy & trade",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+     "name": "NPR",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    }
+   ],
+   "published": "2026-12-25T00:33:24+00:00",
+   "updated": "2026-12-25T13:47:43.154567+00:00"
+  },
   {
    "id": "7503fdb05904",
    "headline": "Brief Christmas truce starts in Ukraine following deadly Russian strikes",
@@ -2314,94 +2447,6 @@
    ],
    "published": "2026-12-18T12:00:00+00:00",
    "updated": "2026-12-18T18:55:22.322495+00:00"
-  },
-  {
-   "id": "add6f837064e",
-   "headline": "Ukraine attacks Kerch bridge linking Russia to Crimea, disrupting rail traffic",
-   "summary": "Ukrainian forces launched a drone strike on the Kerch rail bridge, a vital supply route between Russia and the annexed Crimean peninsula. The attack caused a temporary suspension of train services, highlighting the ongoing conflict's impact on logistics and regional security.",
-   "country": "Russia",
-   "regions": [
-    "Ukraine",
-    "Crimea",
-    "Europe"
-   ],
-   "inside": "Residents and commuters in Russia and Crimea experienced brief rail service interruptions, affecting daily travel and the movement of goods to the peninsula.",
-   "beyond": "The strike escalates tensions between Ukraine and Russia, drawing international attention and potentially influencing European security and energy considerations.",
-   "category": "Conflict",
-   "importance": 76,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-    }
-   ],
-   "published": "2026-12-18T06:57:24+00:00",
-   "updated": "2026-12-18T12:46:16.806855+00:00"
-  },
-  {
-   "id": "01cd84fd7f07",
-   "headline": "Japan raises interest rates to 1.5%, its third hike of the year",
-   "summary": "The Bank of Japan increased its key policy rate to 1.5%, marking the third rise in 2024 and the strongest level since 1995. The move aims to curb inflation driven by higher energy costs and an AI‑driven economic surge, and it follows two earlier hikes this year.",
-   "country": "Japan",
-   "regions": [
-    "Global financial markets",
-    "Asia",
-    "United States"
-   ],
-   "inside": "Japanese households and businesses face higher borrowing costs on mortgages, loans and corporate financing, while savers see modestly better returns on deposits.",
-   "beyond": "The rate hike strengthens the yen, affects export competitiveness, and influences global bond yields and capital flows, impacting investors and economies worldwide.",
-   "category": "Economy & trade",
-   "importance": 67,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Japan hikes interest rates to highest level since 1995",
-     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-18T08:12:12+00:00",
-   "updated": "2026-12-18T12:46:16.806855+00:00"
   }
  ]
 }
