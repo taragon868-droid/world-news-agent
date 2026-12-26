@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-25T19:50:47.867435+00:00",
+ "updated": "2026-12-25T23:59:53.140400+00:00",
  "stories": [
+  {
+   "id": "c69e6aa8fcf4",
+   "headline": "Winter storms and flooding disrupt travel and power across the U.S. on Christmas Day",
+   "summary": "Heavy rain, snow and strong winds have caused widespread flooding, power outages and flight cancellations in the United States, especially in the Northeast. More than 2,700 flights are delayed or cancelled and thousands of residents are without electricity.",
+   "country": "United States",
+   "regions": [],
+   "inside": "American residents are facing power outages, flooded roads and major travel disruptions, with thousands of flights delayed or cancelled and many commuters unable to reach their destinations.",
+   "beyond": "International travelers are affected by flight cancellations and delays, and airlines may need to adjust schedules for routes connecting the U.S. to other countries.",
+   "category": "Climate & disasters",
+   "importance": 53,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 2,
+    "durability": 4
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+     "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-25T12:38:55+00:00",
+   "updated": "2026-12-25T23:59:53.140400+00:00"
+  },
+  {
+   "id": "ed31524a70ae",
+   "headline": "Finland intercepts suspected Russian cruise missile, prompting NATO to reinforce eastern flank",
+   "summary": "Finland's air force reported that it likely shot down an armed Russian cruise missile that violated its airspace, leading officials to summon the Russian ambassador. In response to the incident, NATO announced plans to further bolster defensive measures along its eastern borders. Finnish leadership stated there was no immediate evidence the incursion was an intentional attack on the country.",
+   "country": "Finland",
+   "regions": [
+    "Russia"
+   ],
+   "inside": "Finnish residents face heightened regional security tensions and military vigilance as their air force monitors and intercepts airspace threats.",
+   "beyond": "The incident has prompted NATO to reinforce defenses across its eastern flank and intensified diplomatic friction with Russia.",
+   "category": "Conflict",
+   "importance": 56,
+   "confidence": 8,
+   "scores": {
+    "scale": 3,
+    "severity": 6,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Finland says it likely shot down an armed Russian cruise missile",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    }
+   ],
+   "published": "2026-12-25T15:10:00+00:00",
+   "updated": "2026-12-25T23:59:53.140400+00:00"
+  },
+  {
+   "id": "d9fd5ad32c75",
+   "headline": "Yemen's funding cuts force women to give birth on roads amid ongoing conflict",
+   "summary": "In war‑torn Yemen, cuts to humanitarian funding have left pregnant women delivering without medical assistance, often on roadside makeshift settings. The shortage also threatens services for survivors of gender‑based violence, worsening an already dire health crisis.",
+   "country": "Yemen",
+   "regions": [],
+   "inside": "Women in Yemen are forced to give birth on roads without skilled care, exposing mothers and newborns to life‑threatening complications and limiting access to gender‑based violence support.",
+   "beyond": "Reduced funding strains international aid operations, potentially limiting assistance from donor countries and affecting regional stability.",
+   "category": "Health",
+   "importance": 62,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 9,
+    "cross_border": 2,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Yemen: Women forced into roadside births amid funding cuts",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+    }
+   ],
+   "published": "2026-12-25T12:00:00+00:00",
+   "updated": "2026-12-25T23:59:53.140400+00:00"
+  },
   {
    "id": "6cc525514830",
    "headline": "Severe floods in Kinshasa kill at least 115 and displace thousands",
