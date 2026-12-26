@@ -1,6 +1,85 @@
 {
- "updated": "2026-12-26T13:04:30.415671+00:00",
+ "updated": "2026-12-26T18:52:22.554592+00:00",
  "stories": [
+  {
+   "id": "6b765e4417a6",
+   "headline": "Serbia prepares for presidential election as EU‑integration candidate leads race",
+   "summary": "Serbia is set to hold a presidential election with over six million voters, following a student‑led coalition’s parliamentary win and a recent arms‑factory explosion that killed at least 20 people. Front‑runner Radomir Saičić of the Students List is campaigning on closer ties with the European Union, making the vote pivotal for the country’s future direction.",
+   "country": "Serbia",
+   "regions": [
+    "European Union",
+    "Bosnia and Herzegovina",
+    "Kosovo",
+    "Croatia",
+    "Montenegro",
+    "North Macedonia"
+   ],
+   "inside": "Serbian citizens will vote to choose their president, determining domestic policies, EU integration prospects, and the government’s response to the recent industrial tragedy, affecting the lives of millions.",
+   "beyond": "The election outcome could reshape Serbia’s relationship with the EU and impact regional stability in the Balkans, influencing neighboring countries and EU enlargement plans.",
+   "category": "Politics & law",
+   "importance": 65,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 6,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "What to expect as Serbia heads to key presidential election?",
+     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Serbia to hold presidential election",
+     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election"
+    }
+   ],
+   "published": "2026-12-26T13:00:57+00:00",
+   "updated": "2026-12-26T18:52:22.554592+00:00"
+  },
+  {
+   "id": "344715b4369d",
+   "headline": "Hezbollah supporters block road to Beirut airport, forcing travelers to walk with luggage",
+   "summary": "Hezbollah supporters resumed protests in Beirut, blocking the main access roads to the city's airport. The blockage forced passengers to carry their bags on foot and caused significant travel delays, highlighting a sharp political showdown between the group and the Lebanese government.",
+   "country": "Lebanon",
+   "regions": [
+    "Middle East"
+   ],
+   "inside": "Travelers using Beirut's airport are forced to walk their luggage and endure delays, disrupting daily commuting and tourism.",
+   "beyond": "The heightened tension between Hezbollah and the government could ripple across the region, affecting Lebanon's relations with neighboring countries and broader Middle‑East stability.",
+   "category": "Politics & law",
+   "importance": 51,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Hezbollah supporters block Beirut airport road as protests resume",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-26T15:42:01+00:00",
+   "updated": "2026-12-26T18:52:22.554592+00:00"
+  },
   {
    "id": "2d1078a6391a",
    "headline": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
@@ -2564,83 +2643,6 @@
    ],
    "published": "2026-12-19T12:00:00+00:00",
    "updated": "2026-12-19T21:19:04.642431+00:00"
-  },
-  {
-   "id": "309b41b52f86",
-   "headline": "US Considers Deporting Thousands of Somali Refugees Over Stated Security Concerns, Reports Say",
-   "summary": "According to reporting from BBC News and The Guardian, US Secretary of State Marco Rubio determined that thousands of Somali refugees without permanent residency status pose a national security threat. This designation allows the Department of Homeland Security to begin removal proceedings. The State Department asserted that the refugees present an ongoing terrorist concern.",
-   "country": "United States",
-   "regions": [
-    "Somalia"
-   ],
-   "inside": "Thousands of Somali refugees residing in the US without permanent status could be subjected to deportation proceedings.",
-   "beyond": "Deportations would potentially return thousands of individuals to Somalia, affecting the receiving country and international refugee flows.",
-   "category": "Migration",
-   "importance": 64,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "US says thousands of Somali refugees could be deported",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
-    }
-   ],
-   "published": "2026-12-19T07:27:23+00:00",
-   "updated": "2026-12-19T17:05:56.632241+00:00"
-  },
-  {
-   "id": "6941716178fd",
-   "headline": "United States Moves Forward with Proposed Seven Billion Dollar Weapons Package for Israel",
-   "summary": "According to reports from Al Jazeera and The Guardian citing State Department documents, the Trump administration has advanced plans to provide nearly $7 billion in offensive weaponry to Israel. The notification to Congress proceeds despite objections raised by some senior congressional Democrats. Additional arms sales notifications were also submitted for the United Arab Emirates, Georgia, and El Salvador.",
-   "country": "Israel",
-   "regions": [
-    "United States",
-    "United Arab Emirates",
-    "Georgia",
-    "El Salvador"
-   ],
-   "inside": "The provision of advanced military hardware directly affects Israel's defense capabilities and operational military planning.",
-   "beyond": "The weapons transfer deepens United States military involvement in the region and affects international diplomatic relations, while signaling arms agreements with countries such as the UAE, El Salvador, and Georgia.",
-   "category": "Conflict",
-   "importance": 72,
-   "confidence": 7,
-   "scores": {
-    "scale": 7,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Proposed $7bn US weapons deal for Israel: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
-    }
-   ],
-   "published": "2026-12-19T11:03:33+00:00",
-   "updated": "2026-12-19T17:05:56.632241+00:00"
   }
  ]
 }
