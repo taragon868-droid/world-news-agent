@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-27T13:18:12.477197+00:00",
+ "updated": "2026-12-27T18:52:44.359167+00:00",
  "stories": [
+  {
+   "id": "706be9c11187",
+   "headline": "Serbia holds presidential election amid aftermath of deadly factory blast",
+   "summary": "Serbia is conducting a presidential election following a massive arms‑factory explosion that killed at least 20 people, injured nearly 1,800 and left hundreds homeless. The vote is viewed as a test for the student‑led movement that recently toppled Aleksandar Vučić’s long‑ruling party, with chemistry professor Radomir Saicic positioned as the frontrunner.",
+   "country": "Serbia",
+   "regions": [
+    "Balkans",
+    "European Union"
+   ],
+   "inside": "Serbian voters are choosing a new president while the country copes with the humanitarian and reconstruction needs caused by the blast, directly affecting the lives of those injured, displaced, and the broader population.",
+   "beyond": "The election outcome could shape Serbia’s future relationship with the EU and impact political stability across the Balkan region.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    },
+    {
+     "name": "France 24",
+     "title": "Serbia votes for new president in wake of deadly arms factory blast",
+     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+     "name": "DW",
+     "title": "Serbia votes for president in shadow of factory blasts",
+     "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "published": "2026-12-27T07:31:29+00:00",
+   "updated": "2026-12-27T18:52:44.359167+00:00"
+  },
+  {
+   "id": "16b75969aaa9",
+   "headline": "Bangladesh warns ousted former PM Sheikh Hasina will be arrested if she returns from exile",
+   "summary": "Bangladesh's chief prosecutor has said former prime minister Sheikh Hasina will be taken into custody immediately if she crosses back into the country from India. Hasina, who has been living in exile since a 2024 uprising, faces a death sentence in absentia for alleged crimes against humanity, which she denies.",
+   "country": "Bangladesh",
+   "regions": [
+    "India",
+    "South Asia"
+   ],
+   "inside": "Bangladeshans could see heightened political tension, possible protests, and a legal crackdown if Hasina attempts to re‑enter the country.",
+   "beyond": "India may experience diplomatic friction over the border crossing, and neighboring South Asian nations could be concerned about regional stability.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/94f87f94-01b9-11f2-beed-b345180e84f4/w:1024/p:16x9/c67ec5b35f01b99b6cb517782d8490432f100ff1.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
+     "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+    },
+    {
+     "name": "France 24",
+     "title": "Hasina faces arrest threat from Bangladeshi government",
+     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
+    }
+   ],
+   "published": "2026-12-27T06:49:40+00:00",
+   "updated": "2026-12-27T18:52:44.359167+00:00"
+  },
+  {
+   "id": "9d5ab581d837",
+   "headline": "US warship approaches Cuba as president vows resistance",
+   "summary": "A US Navy vessel was observed near Cuba's coast, prompting Cuban President Miguel Díaz‑Canel to declare the island will not surrender to what he called U.S. aggression. The sighting has raised speculation about a possible American military move and heightened tensions in the region.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean region"
+   ],
+   "inside": "Cuban citizens face heightened anxiety over a potential military confrontation, possible disruptions to daily life, and concerns for their safety and sovereignty.",
+   "beyond": "The incident strains U.S.–Cuba relations and could impact regional security, prompting reactions from neighboring Caribbean nations and influencing broader diplomatic dynamics.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Tracking the US warship spotted off Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-27T13:15:52+00:00",
+   "updated": "2026-12-27T18:52:44.359167+00:00"
+  },
+  {
+   "id": "bc5f4fa0c236",
+   "headline": "Famine threatens South Sudan as conflict and extreme weather leave mothers starving",
+   "summary": "A worsening famine in South Sudan, driven by ongoing conflict, harsh weather and dwindling humanitarian aid, is pushing families toward catastrophe. Women describe severe hunger and fear for their children's lives as assistance struggles to reach remote areas.",
+   "country": "South Sudan",
+   "regions": [
+    "Uganda",
+    "Ethiopia",
+    "Sudan",
+    "Kenya",
+    "Central African Republic"
+   ],
+   "inside": "Families across South Sudan, especially mothers and children, are facing extreme hunger, malnutrition and the risk of death as food supplies run out and aid delivery falters.",
+   "beyond": "The crisis is prompting cross‑border displacement and strains resources in neighboring countries, raising regional security and humanitarian concerns.",
+   "category": "Health",
+   "importance": 76,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/23-12-2026-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+    }
+   ],
+   "published": "2026-12-27T12:00:00+00:00",
+   "updated": "2026-12-27T18:52:44.359167+00:00"
+  },
   {
    "id": "11729fd66730",
    "headline": "Pro‑Netanyahu protesters clash with police in Tel Aviv",
@@ -2541,60 +2701,6 @@
    ],
    "published": "2026-12-20T15:50:30+00:00",
    "updated": "2026-12-20T20:05:40.836075+00:00"
-  },
-  {
-   "id": "c28143f9f31f",
-   "headline": "Hezbollah supporters hold massive anti‑government rally in Beirut",
-   "summary": "Tens of thousands of Hezbollah supporters gathered in central Beirut demanding the release of suspects in an explosives case and the lifting of a ban on the group’s military activities. The protest, the largest of its kind for the group, underscores a deepening power struggle between Hezbollah and the Lebanese government and includes calls to expel the U.S. ambassador.",
-   "country": "Lebanon",
-   "regions": [
-    "Iran",
-    "United States",
-    "Middle East"
-   ],
-   "inside": "Lebanese citizens face heightened political tension, roadblocks and the risk of security crackdowns as the government and Hezbollah clash over legal and security issues.",
-   "beyond": "The rally amplifies regional concerns about Iran‑backed influence in Lebanon and could strain Lebanon‑U.S. relations, affecting broader Middle‑East stability.",
-   "category": "Politics & law",
-   "importance": 61,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
-    },
-    {
-     "name": "France 24",
-     "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-     "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government"
-    },
-    {
-     "name": "France 24",
-     "title": "Hezbollah supporters set for show of force in major Beirut rally",
-     "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally"
-    },
-    {
-     "name": "NPR",
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-    },
-    {
-     "name": "BBC News",
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-20T08:30:52+00:00",
-   "updated": "2026-12-20T14:33:06.602706+00:00"
   }
  ]
 }
