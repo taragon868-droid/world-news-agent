@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-27T05:46:18.343965+00:00",
+ "updated": "2026-12-27T13:18:12.477197+00:00",
  "stories": [
+  {
+   "id": "11729fd66730",
+   "headline": "Pro‑Netanyahu protesters clash with police in Tel Aviv",
+   "summary": "Hundreds of supporters of former Prime Minister Benjamin Netanyahu staged a protest in Tel Aviv against the new government, breaking barricades and sparking violent clashes with police. Dozens of officers and demonstrators were injured, prompting Netanyahu to call for non‑violence while urging further rallies.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "Middle East"
+   ],
+   "inside": "Israeli citizens witnessed street fighting, road closures and injuries to police and protesters, highlighting domestic tension over the new coalition government.",
+   "beyond": "The unrest adds to regional volatility, potentially influencing diplomatic relations and security calculations across the Middle East.",
+   "category": "Politics & law",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 3,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "DW",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "BBC News",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Pro-Netanyahu supporters clash with police, set fires",
+     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
+    }
+   ],
+   "published": "2026-12-27T08:44:00+00:00",
+   "updated": "2026-12-27T13:18:12.477197+00:00"
+  },
+  {
+   "id": "f1c14383f346",
+   "headline": "Israel airstrikes in Lebanon kill Hezbollah commander, sparking protests and regional tension",
+   "summary": "Israel carried out airstrikes in Lebanon’s Bekaa Valley that killed a senior Hezbollah commander, prompting widespread protests and condemnation from Lebanese President Joseph Aoun as a violation of sovereignty. The strikes heighten the risk of further escalation in the Israel‑Lebanon conflict.",
+   "country": "Lebanon",
+   "regions": [
+    "Israel"
+   ],
+   "inside": "Lebanese civilians were ordered to evacuate the strike zone and face the threat of casualties, while protests erupted against the government’s handling of the crisis.",
+   "beyond": "The attack raises tensions between Israel and Lebanon and could draw in Hezbollah’s regional allies, affecting broader Middle‑East stability.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+    },
+    {
+     "name": "DW",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-27T09:15:20+00:00",
+   "updated": "2026-12-27T13:18:12.477197+00:00"
+  },
   {
    "id": "09788570c373",
    "headline": "Supporters protest as ex‑PM Sheikh Hasina prepares to return to Bangladesh",
@@ -2510,122 +2595,6 @@
    ],
    "published": "2026-12-20T08:30:52+00:00",
    "updated": "2026-12-20T14:33:06.602706+00:00"
-  },
-  {
-   "id": "b7d67774d7ba",
-   "headline": "Australian Home Affairs Department Hit by Cyberattack, Disrupting Services",
-   "summary": "Australia's Department of Home Affairs suffered a cyberattack that forced it to take several online portals offline. The breach also affected major retailers such as Aldi and Kmart, highlighting a wider wave of AI‑driven cyber threats across the country.",
-   "country": "Australia",
-   "regions": [],
-   "inside": "Australian residents may be unable to access immigration, visa, passport and other essential government services, and risk exposure of personal data held by the department.",
-   "beyond": "The incident underscores the global nature of cyber threats and could influence how foreign businesses and governments interact with Australian digital infrastructure.",
-   "category": "Technology",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 6
-   },
-   "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-    },
-    {
-     "name": "BBC News",
-     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-20T03:55:02+00:00",
-   "updated": "2026-12-20T08:11:19.309052+00:00"
-  },
-  {
-   "id": "0730e3cb5d33",
-   "headline": "Anti-government protests in Israel turn violent, injuring dozens",
-   "summary": "Thousands of Israelis gathered in Tel Aviv after former Prime Minister Benjamin Netanyahu called for anti-government demonstrations. The protests escalated into clashes with police, leaving dozens injured and disrupting daily life in the city.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "Middle East"
-   ],
-   "inside": "Residents of Tel Aviv faced street violence, injuries, and disruptions as the protests turned confrontational.",
-   "beyond": "The unrest raises concerns for regional stability, potentially influencing Israeli‑Palestinian relations and neighboring countries' security outlooks.",
-   "category": "Politics & law",
-   "importance": 59,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 5,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Anti-govt protests erupt in Israel",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Dozens injured as Israel anti-government protests turn violent",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-20T00:04:24+00:00",
-   "updated": "2026-12-20T08:11:19.309052+00:00"
-  },
-  {
-   "id": "b805ec3b8a55",
-   "headline": "Large anti‑government protest in Israel injures police and leads to arrests",
-   "summary": "Thousands of Israelis gathered to block a major highway and light bonfires in the biggest protest since Prime Minister Gadi Eisenkot took office. Police reported dozens of injuries among officers and arrested dozens of demonstrators, while warning against violence targeting Arab citizens.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "Middle East"
-   ],
-   "inside": "The protest disrupted traffic, caused injuries to 43 police officers, and resulted in 45 arrests, heightening domestic tension and concerns over safety for citizens, especially Arab communities.",
-   "beyond": "The unrest could influence regional dynamics, prompting neighboring states and Palestinian authorities to monitor potential spill‑over effects and heightened security alerts.",
-   "category": "Politics & law",
-   "importance": 58,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 4,
-    "durability": 6
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Dozens injured at Israel’s biggest protest yet against new government",
-     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    }
-   ],
-   "published": "2026-12-20T02:13:56+00:00",
-   "updated": "2026-12-20T08:11:19.309052+00:00"
   }
  ]
 }
