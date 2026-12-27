@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-26T23:40:33.488352+00:00",
+ "updated": "2026-12-27T05:46:18.343965+00:00",
  "stories": [
+  {
+   "id": "09788570c373",
+   "headline": "Supporters protest as ex‑PM Sheikh Hasina prepares to return to Bangladesh",
+   "summary": "Former Bangladeshi prime minister Sheikh Hasina, who has been in exile in India for two years, is set to return amid a death‑sentence case linked to the 2024 crackdown on protesters. Demonstrations have erupted across the country, with some turning violent, as authorities boost security ahead of her arrival.",
+   "country": "Bangladesh",
+   "regions": [
+    "India"
+   ],
+   "inside": "Bangladeshi citizens are facing street protests, barricades, and heightened police presence, creating uncertainty about safety and potential political upheaval.",
+   "beyond": "India, where Hasina has been living in exile, may experience diplomatic pressure and security concerns, while neighboring South Asian nations watch for possible spill‑over instability.",
+   "category": "Politics & law",
+   "importance": 71,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/97198832-010e-11f2-8c8a-216aed18483f/w:1024/p:16x9/bd6bf03664c1326565a0e2af9bf0b5d23799d2fd.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+     "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+    },
+    {
+     "name": "France 24",
+     "title": "Ex PM Hasina to return to Bangladesh on Monday",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+    },
+    {
+     "name": "BBC News",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-26T09:27:39+00:00",
+   "updated": "2026-12-27T05:46:18.343965+00:00"
+  },
   {
    "id": "023319155005",
    "headline": "Israel conducts airstrike targeting Hezbollah chief of staff in Lebanon",
