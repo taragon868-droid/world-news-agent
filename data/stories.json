@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-27T18:52:44.359167+00:00",
+ "updated": "2026-12-27T23:55:38.824184+00:00",
  "stories": [
+  {
+   "id": "151b67d0e904",
+   "headline": "US-Cuba tensions rise as sanctions and military threats prompt Caribbean mediation",
+   "summary": "Economic sanctions and President Trump's escalating threats of military action have heightened tensions between the United States and Cuba. Caribbean leaders, through CARICOM, have offered to mediate and called for restraint as the situation worsens.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean",
+    "Latin America"
+   ],
+   "inside": "Cuban citizens face worsening economic conditions from sanctions and fear of possible military conflict, affecting daily life and security.",
+   "beyond": "The United States faces diplomatic and political repercussions, while Caribbean nations worry about regional stability and are seeking to mediate the dispute.",
+   "category": "Politics & law",
+   "importance": 74,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-26T17:10:46+00:00",
+   "updated": "2026-12-27T23:55:38.824184+00:00"
+  },
+  {
+   "id": "72e809ec7e99",
+   "headline": "Russian aerial strikes kill dozens in Ukraine and trigger airspace breaches in neighboring states",
+   "summary": "Russian drone and aerial bomb attacks across Ukraine have killed at least a dozen civilians. The strikes also caused drones to crash in Moldova and Poland, showing the conflict’s spill‑over into neighboring airspace.",
+   "country": "Ukraine",
+   "regions": [
+    "Moldova",
+    "Poland"
+   ],
+   "inside": "Ukrainian civilians have been killed and injured, and communities face damage to homes and infrastructure, heightening fear and disruption of daily life.",
+   "beyond": "Moldova and Poland experienced drone crashes and airspace violations, prompting security alerts and diplomatic concerns about the conflict’s regional reach.",
+   "category": "Conflict",
+   "importance": 67,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Russian attacks kill at least 13 across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+    }
+   ],
+   "published": "2026-12-27T16:30:35+00:00",
+   "updated": "2026-12-27T23:55:38.824184+00:00"
+  },
+  {
+   "id": "06e7932c5a51",
+   "headline": "DR Congo Ebola Outbreak Surpasses 14,000 Cases and 7,000 Deaths",
+   "summary": "Health officials in the Democratic Republic of Congo report that confirmed Ebola cases have surpassed 14,000 since May. The fast-growing outbreak has claimed more than 7,000 lives across the country.",
+   "country": "DR Congo",
+   "regions": [],
+   "inside": "Thousands of residents have contracted the deadly virus, resulting in over 7,000 deaths and severe public health strains across affected communities.",
+   "beyond": "",
+   "category": "Health",
+   "importance": 65,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 9,
+    "cross_border": 2,
+    "durability": 8
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    }
+   ],
+   "published": "2026-12-27T18:01:45+00:00",
+   "updated": "2026-12-27T23:55:38.824184+00:00"
+  },
+  {
+   "id": "f3660c7f3d11",
+   "headline": "US-Cuba tensions rise as Trump threatens action and lawmakers warn against attack",
+   "summary": "U.S. lawmakers cautioned President Trump not to target Cuba as military exercises near the island intensify and sanctions strain Cuba’s energy supplies. Trump has claimed Cuba is developing drones and missiles and suggested a chance to \"free\" the country, raising the risk of a direct confrontation.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean"
+   ],
+   "inside": "Cuban citizens face worsening energy shortages and the looming threat of military action, which could disrupt daily life and safety on the island.",
+   "beyond": "The dispute could spill over into broader U.S.-Latin America relations, heightening regional security concerns and diplomatic tensions.",
+   "category": "Politics & law",
+   "importance": 69,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "name": "The Guardian",
+     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+    }
+   ],
+   "published": "2026-12-27T21:12:10+00:00",
+   "updated": "2026-12-27T23:55:38.824184+00:00"
+  },
+  {
+   "id": "cfbd8db5233e",
+   "headline": "El Niño rains kill over 100 people, displace hundreds of thousands and cause an oil spill in Ecuador",
+   "summary": "Heavy El Niño‑related rains in Ecuador have killed more than 100 people and affected over 373,000 residents. The floods also triggered an oil spill, prompting UN agencies to launch emergency assistance.",
+   "country": "Ecuador",
+   "regions": [],
+   "inside": "Ecuadorians are facing loss of life, displacement, damage to homes and infrastructure, and environmental contamination from the oil spill.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 57,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-26-Ecuador_01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+    }
+   ],
+   "published": "2026-12-27T12:00:00+00:00",
+   "updated": "2026-12-27T23:55:38.824184+00:00"
+  },
   {
    "id": "706be9c11187",
    "headline": "Serbia holds presidential election amid aftermath of deadly factory blast",
@@ -2664,43 +2844,6 @@
    ],
    "published": "2026-12-21T03:25:56+00:00",
    "updated": "2026-12-21T05:41:45.107060+00:00"
-  },
-  {
-   "id": "daffa6237b6b",
-   "headline": "Ukrainian strikes suspend transport across Crimean Bridge",
-   "summary": "Ukraine stated that recent attacks on the Crimean Bridge have brought rail operations to a halt and fully cut transport links. Officials are currently inspecting the bridge to evaluate potential structural damage.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia"
-   ],
-   "inside": "Residents and travelers in occupied Crimea face disruptions as vital transport and rail connections to the peninsula are halted.",
-   "beyond": "Transport routes originating from mainland Russia have been severed, affecting cross-strait transit and logistics.",
-   "category": "Conflict",
-   "importance": 56,
-   "confidence": 7,
-   "scores": {
-    "scale": 5,
-    "severity": 6,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "DW",
-     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "published": "2026-12-20T15:50:30+00:00",
-   "updated": "2026-12-20T20:05:40.836075+00:00"
   }
  ]
 }
