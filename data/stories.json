@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-28T06:35:09.072687+00:00",
+ "updated": "2026-12-28T19:01:32.293575+00:00",
  "stories": [
+  {
+   "id": "702c96f4ef7a",
+   "headline": "Cuban Americans in Miami Rally Following US Military Strikes on Cuba",
+   "summary": "Hundreds of Cuban Americans gathered in Miami's Little Havana to celebrate following US military strikes against Cuba, according to reports from France 24 and The Guardian. Demonstrators displayed American and Cuban flags while chanting slogans in support of US President Donald Trump. Ralliers called for an end to communist governance on the island in response to the military action.",
+   "country": "Cuba",
+   "regions": [
+    "United States"
+   ],
+   "inside": "People in Cuba have been subjected to US military strikes targeting the island nation.",
+   "beyond": "In the United States, hundreds of Cuban Americans mobilized in Florida to express political support for the action and call for regime change in Cuba.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/43b01f54-02cf-11f2-9094-b345180e84f4/w:1024/p:16x9/mini-43.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Cubans in Miami celebrate US strikes on Cuba",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
+     "url": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+    }
+   ],
+   "published": "2026-12-28T14:45:39+00:00",
+   "updated": "2026-12-28T19:01:32.293575+00:00"
+  },
+  {
+   "id": "cdfc7d47d198",
+   "headline": "Trump warns Cuba of massive retaliation after US airstrikes on Havana",
+   "summary": "President Donald Trump warned Cuba that it would face a \"crippling, devastating and overwhelming\" attack if it retaliated for recent US airstrikes on Havana, claiming Cuba's weapons program posed a direct threat to the United States. The warning raises the risk of further military escalation, affecting civilians in Cuba and heightening security concerns for the United States and the wider region.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean",
+    "Latin America"
+   ],
+   "inside": "Cuban civilians could be exposed to additional strikes, casualties, and disruption of daily life if the conflict escalates, while the country's infrastructure and economy may suffer further damage.",
+   "beyond": "The United States faces heightened security concerns and potential involvement in a broader regional conflict, while neighboring countries and U.S. allies may experience diplomatic and economic repercussions.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/9e5fb390-02db-11f2-b011-93f4f5b28d02/w:1024/p:16x9/minitrump-1.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Cuba: Trump issues stark warning after US airstrikes",
+     "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-28T16:38:37+00:00",
+   "updated": "2026-12-28T19:01:32.293575+00:00"
+  },
+  {
+   "id": "1a9d02be900b",
+   "headline": "Bangladesh's ousted prime minister Sheikh Hasina appears at India border and vows to return despite death sentence",
+   "summary": "Sheikh Hasina, the deposed prime minister of Bangladesh, made her first public appearance at the Indian border after fleeing amid a deadly student-led uprising that toppled her government. Despite a death sentence and recent violence that left casualties, she announced plans to try to return to Bangladesh.",
+   "country": "Bangladesh",
+   "regions": [
+    "India"
+   ],
+   "inside": "Bangladesh's population faces heightened political instability, potential unrest, and uncertainty over leadership as the former prime minister seeks to return amid a death sentence and recent violence.",
+   "beyond": "India must manage border security and diplomatic relations with Bangladesh, and the crisis could affect broader South Asian regional stability.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=140&quality=85&auto=format&fit=max&s=9d03bab7c5d6c5bf6ba0cd9780d0e0fe",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+     "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+    },
+    {
+     "name": "BBC News",
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-28T06:27:01+00:00",
+   "updated": "2026-12-28T19:01:32.293575+00:00"
+  },
+  {
+   "id": "716fb665e9b6",
+   "headline": "United States Launches Strikes on Military Sites in Havana, Cuba",
+   "summary": "According to reporting from France 24 and The Guardian, the United States conducted strikes on a naval shipyard and military facilities in Havana targeting Cuba's drone and missile capabilities. The strikes caused panic in parts of the Cuban capital and drew international scrutiny, leading to planned demonstrations in Australia.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Australia"
+   ],
+   "inside": "Residents in Havana faced panic following the strikes on port facilities, which targeted local military infrastructure amid heightened tensions.",
+   "beyond": "The United States carried out the action as part of sustained pressure on the Cuban government, leading to political criticism and planned protests in countries such as Australia.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&quality=85&auto=format&fit=max&s=0d5852dc417f3e7471777dfc1e8c3552",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+    },
+    {
+     "name": "France 24",
+     "title": "US strikes Cuba, warns against retaliation",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation"
+    },
+    {
+     "name": "France 24",
+     "title": "Seen and heard in Havana after US strikes on Cuba",
+     "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba"
+    }
+   ],
+   "published": "2026-12-28T12:18:18+00:00",
+   "updated": "2026-12-28T19:01:32.293575+00:00"
+  },
   {
    "id": "ed42235109f6",
    "headline": "Bangladesh readies to arrest ousted ex‑PM Sheikh Hasina as she attempts to return from exile",
@@ -2707,126 +2873,6 @@
    ],
    "published": "2026-12-21T12:00:00+00:00",
    "updated": "2026-12-21T23:01:35.157522+00:00"
-  },
-  {
-   "id": "854d27f8460d",
-   "headline": "French foreign minister makes symbolic entry into Gaza to deliver aid",
-   "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip via the Kerem Shalom crossing, becoming the first foreign minister to do so since the war began. The visit was largely symbolic, aimed at delivering aid and urging Israel to keep the crossing open for humanitarian assistance, journalists and diplomats. It underscores ongoing humanitarian concerns and France’s criticism of Israeli restrictions.",
-   "country": "Israel",
-   "regions": [
-    "Palestine (Gaza)",
-    "France"
-   ],
-   "inside": "Palestinians in Gaza see the brief entry as a sign of increased diplomatic attention and a potential opening for more humanitarian aid and media access.",
-   "beyond": "The visit signals France’s stance on the conflict, potentially influencing international pressure on Israel and affecting diplomatic relations between France, Israel and other Western nations.",
-   "category": "Politics & law",
-   "importance": 50,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 5,
-    "cross_border": 4,
-    "durability": 5
-   },
-   "image": "https://s.france24.com/media/display/42ff7d18-fd23-11f1-8f41-93f4f5b28d02/w:1024/p:16x9/7512bb39a068acdb797fb19417fc4237762f1da8.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-     "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
-    },
-    {
-     "name": "France 24",
-     "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-     "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
-    },
-    {
-     "name": "France 24",
-     "title": "France's Barrot first FM to enter Gaza since war",
-     "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war"
-    },
-    {
-     "name": "France 24",
-     "title": "French foreign minister Barrot briefly enters Gaza",
-     "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza"
-    },
-    {
-     "name": "France 24",
-     "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-     "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
-    },
-    {
-     "name": "The Guardian",
-     "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-     "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
-    }
-   ],
-   "published": "2026-12-21T08:49:30+00:00",
-   "updated": "2026-12-21T15:23:23.933575+00:00"
-  },
-  {
-   "id": "f54d8346bcae",
-   "headline": "WHO Warns Violence in Eastern DR Congo Is Obstructing Ebola Response",
-   "summary": "The head of the World Health Organization warned that ongoing violence in eastern Democratic Republic of the Congo is endangering lives and impeding efforts to halt an Ebola outbreak. He called for an immediate cessation of hostilities so health teams can reach impacted communities.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [],
-   "inside": "Residents face heightened dangers from both ongoing fighting and the spread of Ebola as violence prevents medical responders from assisting affected areas.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 57,
-   "confidence": 8,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 2,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169037"
-    }
-   ],
-   "published": "2026-12-20T12:00:00+00:00",
-   "updated": "2026-12-21T15:23:23.933575+00:00"
-  },
-  {
-   "id": "7e1a5094fc29",
-   "headline": "UN Security Council addresses widening Sudan conflict, civilian drone strikes and rising Ethiopia tensions",
-   "summary": "Fighting in Sudan has spread into Blue Nile State, with drone strikes killing civilians and large numbers of people displaced. The UN Security Council convened to discuss stalled cease‑fire talks, ongoing famine, and growing tensions with neighboring Ethiopia.",
-   "country": "Sudan",
-   "regions": [
-    "Ethiopia"
-   ],
-   "inside": "Sudanese civilians are facing increased violence from ground fighting and drone attacks, leading to deaths, displacement and worsening food insecurity.",
-   "beyond": "Escalating hostilities are straining relations with Ethiopia, raising the risk of a broader regional conflict in the Horn of Africa.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
-    }
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "updated": "2026-12-21T15:23:23.933575+00:00"
   }
  ]
 }
