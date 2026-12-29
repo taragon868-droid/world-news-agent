@@ -1,6 +1,180 @@
 {
- "updated": "2026-12-29T12:34:01.830973+00:00",
+ "updated": "2026-12-29T21:12:59.125408+00:00",
  "stories": [
+  {
+   "id": "604172a0e09d",
+   "headline": "U.S. defends Cuba missile strike at UN Security Council amid international criticism",
+   "summary": "The United States justified a missile strike on a naval shipyard in Havana, saying it was needed to protect the homeland. The attack prompted an emergency UN Security Council meeting where China, Russia and the UN Secretary‑General condemned the action as a breach of international law, leaving the U.S. increasingly isolated.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "China",
+    "Russia",
+    "United Nations"
+   ],
+   "inside": "Cuban citizens and military personnel face damage to the naval shipyard, possible casualties, and heightened security concerns as the government protests the strike.",
+   "beyond": "The strike strains U.S. relations with China and Russia, raises questions about adherence to international law, and could influence diplomatic dynamics worldwide.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    {
+     "name": "UN News",
+     "title": "Security Council LIVE: US attack on Cuba",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+    }
+   ],
+   "published": "2026-12-29T11:20:54+00:00",
+   "updated": "2026-12-29T21:12:59.125408+00:00"
+  },
+  {
+   "id": "d900bc029b77",
+   "headline": "Protests erupt worldwide against US military strikes on Cuba",
+   "summary": "The United States carried out air strikes against Cuba, prompting demonstrations in Australia, Japan, Canada, France and other nations. Hundreds gathered in Sydney and other cities to denounce the attacks and voice solidarity with the Cuban people. The rallies highlight growing international criticism of the US action and its diplomatic fallout.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Australia",
+    "Japan",
+    "Canada",
+    "France",
+    "Global"
+   ],
+   "inside": "Cuban citizens face the immediate threat of casualties, infrastructure damage and heightened insecurity from the US air strikes.",
+   "beyond": "The strikes have sparked protests across multiple countries, straining US diplomatic relations and prompting broader debate over its foreign‑policy approach in the region.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a2c6a987453ebb3a9d7dcdd8a32351c5",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+    },
+    {
+     "name": "France 24",
+     "title": "Cuba : Protests against US strikes held around the world",
+     "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-29T08:19:45+00:00",
+   "updated": "2026-12-29T21:12:59.125408+00:00"
+  },
+  {
+   "id": "739a043ef936",
+   "headline": "Bangladesh's former prime minister attempts return from India, sparking protests and diplomatic tension",
+   "summary": "Former Bangladeshi prime minister Sheikh Hasina tried to re-enter Bangladesh from India despite facing a death sentence, prompting widespread protests in Bangladesh. The episode puts New Delhi in a diplomatic dilemma as it balances political interests with its bilateral relationship with Bangladesh.",
+   "country": "Bangladesh",
+   "regions": [
+    "India"
+   ],
+   "inside": "Bangladeshi citizens are taking to the streets in protest, and the political climate is volatile as Hasina's attempted return raises fears of unrest and challenges to the current government's authority.",
+   "beyond": "India must navigate the situation carefully, as its handling of Hasina's return could affect Indo‑Bangladeshi diplomatic ties and regional stability.",
+   "category": "Politics & law",
+   "importance": 69,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 6
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "DW",
+     "title": "Hasina's failed return poses a dilemma for India",
+     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-29T12:24:00+00:00",
+   "updated": "2026-12-29T21:12:59.125408+00:00"
+  },
+  {
+   "id": "d8dd890f2af1",
+   "headline": "Funding Shortages Force WFP to Cut Food Aid for 900,000 People in Sudan",
+   "summary": "The UN World Food Programme reported that a lack of funds forced it to reduce food assistance to nearly one million people in Sudan last month. The cuts affected communities in the conflict-stricken nation, including regions currently facing the threat of famine.",
+   "country": "Sudan",
+   "regions": [],
+   "inside": "Nearly 900,000 people in war-affected and famine-risk areas have had critical food aid reduced or cut off due to the funding deficit.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 1,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/30-09-2026-IOM-Sudan-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Sudan: WFP reaches fewer people as funding falls short",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+    }
+   ],
+   "published": "2026-12-29T12:00:00+00:00",
+   "updated": "2026-12-29T21:12:59.125408+00:00"
+  },
   {
    "id": "c4793b052bb9",
    "headline": "Democrats seek war‑powers limits after US airstrikes on Cuba",
@@ -2865,129 +3039,6 @@
    ],
    "published": "2026-12-22T15:50:33+00:00",
    "updated": "2026-12-22T21:28:29.794811+00:00"
-  },
-  {
-   "id": "6d43bbd0907e",
-   "headline": "Iran accuses United States of drone strike in Iraq that killed three Iranians and an Iraqi, vows retaliation",
-   "summary": "Iran has blamed the United States for a drone strike on a vehicle in southern Iraq that killed three Iranian nationals and an Iraqi militant. Tehran called the attack a violation of international law and promised a painful revenge, while Iraq’s prime minister demanded an investigation. The incident raises the risk of heightened tensions between Iran, the US and Iraq.",
-   "country": "Iran",
-   "regions": [
-    "Iraq",
-    "United States",
-    "Kuwait",
-    "Middle East"
-   ],
-   "inside": "The deaths of three Iranian citizens have sparked public anger and concern over national security, and the government’s vow of retaliation could lead to further domestic mobilization.",
-   "beyond": "The strike threatens to worsen US‑Iran relations, challenges Iraq’s sovereignty, and could prompt retaliatory actions that affect US forces in the region and neighboring countries such as Kuwait.",
-   "category": "Conflict",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 7,
-    "durability": 7
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Iran blames US for deadly drone strike in Iraq",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-    }
-   ],
-   "published": "2026-12-22T10:54:11+00:00",
-   "updated": "2026-12-22T15:53:16.146404+00:00"
-  },
-  {
-   "id": "aa1da4cbcadd",
-   "headline": "UN says Gaza and West Bank need $4.6 billion in aid as conditions worsen",
-   "summary": "The UN warned that humanitarian conditions in Gaza and the West Bank are deteriorating sharply, requiring $4.6 billion in assistance. The warning was issued at the launch of a 2027 humanitarian needs and response plan in Geneva. The call highlights the urgent need for international support amid ongoing conflict.",
-   "country": "Palestine",
-   "regions": [
-    "Israel",
-    "Egypt",
-    "Jordan",
-    "Lebanon",
-    "Middle East"
-   ],
-   "inside": "Residents of Gaza and the West Bank face shortages of food, water, medical care and shelter as the conflict intensifies, putting millions at risk of famine and disease.",
-   "beyond": "The humanitarian crisis threatens regional stability, could increase refugee flows into neighboring countries, and requires substantial aid contributions from the international community.",
-   "category": "Conflict",
-   "importance": 81,
-   "confidence": 8,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
-    }
-   ],
-   "published": "2026-12-22T12:00:00+00:00",
-   "updated": "2026-12-22T15:53:16.146404+00:00"
-  },
-  {
-   "id": "a677ea97c888",
-   "headline": "Super El Niño reaches peak, impacts expected to continue through 2027",
-   "summary": "The World Meteorological Organization says the super El Niño is at its peak as 2026 ends and will gradually weaken, but its effects are projected to last until 2027. The phenomenon will drive extreme weather worldwide, affecting agriculture, water supplies and economies.",
-   "country": "Global",
-   "regions": [
-    "Asia",
-    "Africa",
-    "North America",
-    "South America",
-    "Oceania",
-    "Europe"
-   ],
-   "inside": "People around the world will face floods, droughts, heatwaves and related disruptions to food production, health and daily life.",
-   "beyond": "The widespread climate anomalies will influence global commodity markets, supply chains and may heighten geopolitical tensions over scarce resources.",
-   "category": "Climate & disasters",
-   "importance": 85,
-   "confidence": 7,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "As super El Niño peaks, impact will last through 2027",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169045"
-    }
-   ],
-   "published": "2026-12-22T12:00:00+00:00",
-   "updated": "2026-12-22T15:53:16.146404+00:00"
   }
  ]
 }
