@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-28T19:01:32.293575+00:00",
+ "updated": "2026-12-29T02:58:22.256924+00:00",
  "stories": [
+  {
+   "id": "ede7930cee6b",
+   "headline": "US military strikes Cuban shipyard, prompting Cuban defiance",
+   "summary": "The United States carried out precision strikes on a Cuban navy shipyard, claiming to target the island's drone and missile program. Cuba denied having offensive capabilities, cut diplomatic ties with the US and vowed not to make concessions. The incident has heightened tensions between the two nations.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean",
+    "Latin America"
+   ],
+   "inside": "Cuban citizens face the risk of casualties, increased security measures, and potential economic repercussions as the government tightens control in response to the strike.",
+   "beyond": "The attack escalates US‑Cuba tensions, potentially affecting US relations with other Latin American and Caribbean nations and prompting regional security concerns.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/99dc4c3e-02b8-11f2-9735-dda51d11c6f2/w:1024/p:16x9/EN-20261228-120316-121044-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime"
+    },
+    {
+     "name": "NPR",
+     "title": "Cuba vows defiance after U.S. military strikes",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-28T15:22:10+00:00",
+   "updated": "2026-12-29T02:58:22.256924+00:00"
+  },
+  {
+   "id": "3d29cae538df",
+   "headline": "UN chief says US attack on Cuba breaches international law",
+   "summary": "The United Nations Secretary‑General António Guterres condemned a recent US military strike on Cuba, calling it a violation of international law. Legal experts and US Democratic lawmakers echoed the criticism, urging the international community to denounce the action.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Latin America",
+    "International community"
+   ],
+   "inside": "Cuban citizens face heightened security risks and potential casualties as a result of the US strike, increasing uncertainty and fear within the country.",
+   "beyond": "The incident strains US‑Cuba relations and raises concerns among other nations about respect for international law and regional stability.",
+   "category": "Politics & law",
+   "importance": 70,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-01.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "US military attack on Cuba violates international law says UN chief",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Experts say US strike on Cuba violates domestic and international law",
+     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-28T12:00:00+00:00",
+   "updated": "2026-12-29T02:58:22.256924+00:00"
+  },
+  {
+   "id": "c283edf02a1d",
+   "headline": "UK voices concern over US strike on Cuba, stops short of condemnation",
+   "summary": "The United Kingdom said it was concerned about a US military strike on Cuba, stressing the need to uphold international law but not explicitly condemning the action. The strike ordered by President Trump raises questions about legality and could strain diplomatic relations across the region.",
+   "country": "Cuba",
+   "regions": [
+    "United Kingdom",
+    "United States",
+    "Latin America"
+   ],
+   "inside": "Cuban citizens face potential casualties, damage to infrastructure and heightened security concerns after the US attack.",
+   "beyond": "The strike could affect diplomatic ties between the US, Cuba, the UK and other nations, influencing regional stability and debates over international law.",
+   "category": "Conflict",
+   "importance": 72,
+   "confidence": 6,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=21d8e82a5cdb8fac5f1174e75a739bc6",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+     "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Why did Trump strike Cuba now?",
+     "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-28T19:41:14+00:00",
+   "updated": "2026-12-29T02:58:22.256924+00:00"
+  },
+  {
+   "id": "317fe3b1a013",
+   "headline": "Sudan accuses Ethiopia of backing RSF attacks and declares it an aggressor state",
+   "summary": "Sudan has labeled Ethiopia an aggressor, alleging that Ethiopian territory is being used by the Rapid Support Forces to launch cross‑border attacks. The accusation has heightened tensions between the two nations and prompted UN concern over regional security.",
+   "country": "Sudan",
+   "regions": [
+    "Ethiopia",
+    "Horn of Africa"
+   ],
+   "inside": "Sudanese civilians face increased insecurity as RSF fighters may strike from across the Ethiopian border, and diplomatic strains threaten aid, trade, and humanitarian access.",
+   "beyond": "Ethiopia faces international scrutiny and the risk of escalation, which could destabilize the broader Horn of Africa and affect neighboring countries.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/ffa70548-0305-11f2-8eea-b345180e84f4/w:1024/p:16x9/DN00001707-VOD-00013531.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+    }
+   ],
+   "published": "2026-12-28T19:57:42+00:00",
+   "updated": "2026-12-29T02:58:22.256924+00:00"
+  },
+  {
+   "id": "7beeceff1813",
+   "headline": "UN warns of deepening humanitarian crisis in Afghanistan for 2027",
+   "summary": "The UN Office for the Coordination of Humanitarian Affairs says more than 16 million Afghans will need assistance in 2027, with 7.5 million facing extreme, overlapping needs. The warning signals a worsening humanitarian situation across the country.",
+   "country": "Afghanistan",
+   "regions": [
+    "Pakistan",
+    "Iran",
+    "Tajikistan",
+    "Central Asia"
+   ],
+   "inside": "Millions of Afghans risk food insecurity, lack of health care, shelter shortages and displacement as aid needs surge.",
+   "beyond": "The crisis could drive increased refugee flows and strain resources in neighboring Pakistan, Iran and Central Asian states.",
+   "category": "Other",
+   "importance": 78,
+   "confidence": 8,
+   "scores": {
+    "scale": 9,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 8
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+    }
+   ],
+   "published": "2026-12-28T12:00:00+00:00",
+   "updated": "2026-12-29T02:58:22.256924+00:00"
+  },
   {
    "id": "702c96f4ef7a",
    "headline": "Cuban Americans in Miami Rally Following US Military Strikes on Cuba",
@@ -2690,189 +2885,6 @@
    ],
    "published": "2026-12-22T02:05:19+00:00",
    "updated": "2026-12-22T06:44:45.827312+00:00"
-  },
-  {
-   "id": "36fe437be72a",
-   "headline": "Israeli security minister accuses Netanyahu of inciting hatred amid violent anti‑government protests",
-   "summary": "Protests against Israel's new coalition government erupted in Tel Aviv, leaving at least 45 people injured, including police officers. The security minister accused Prime Minister Netanyahu of stoking hatred toward the police, while authorities used water cannons and stun grenades to disperse rioters. The unrest highlights deep political divisions and raises concerns about future stability.",
-   "country": "Israel",
-   "regions": [
-    "Palestinian territories",
-    "Middle East",
-    "United States"
-   ],
-   "inside": "Israeli citizens are facing street violence, police confrontations, and disruptions to daily life as protests turn violent, with dozens injured and public order strained.",
-   "beyond": "The turmoil could spill over into the broader region, affecting Israeli‑Palestinian relations, regional security dynamics, and international diplomatic engagement with Israel.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
-    },
-    {
-     "name": "NPR",
-     "title": "Israel's new government is facing massive protests and violence",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence"
-    }
-   ],
-   "published": "2026-12-20T15:52:00+00:00",
-   "updated": "2026-12-21T23:01:35.157522+00:00"
-  },
-  {
-   "id": "6a3759e0aa92",
-   "headline": "UN Security Council appoints Catherine Pollard as interim Secretary‑General",
-   "summary": "The United Nations Security Council voted unanimously to recommend Catherine Pollard as caretaker Secretary‑General for a two‑month period while a permanent successor to António Guterres is selected. The move ensures continuity of UN leadership and affects the organization’s work worldwide.",
-   "country": "Global",
-   "regions": [
-    "All UN member states"
-   ],
-   "inside": "People in every UN member country will experience uninterrupted UN programs, diplomatic initiatives, and humanitarian coordination under the interim leadership.",
-   "beyond": "",
-   "category": "Politics & law",
-   "importance": 85,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 8,
-    "cross_border": 10,
-    "durability": 6
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
-    },
-    {
-     "name": "France 24",
-     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-    },
-    {
-     "name": "France 24",
-     "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-    },
-    {
-     "name": "France 24",
-     "title": "Security Council picks top official Pollard as interim UN chief",
-     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
-    }
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "updated": "2026-12-21T23:01:35.157522+00:00"
-  },
-  {
-   "id": "360a7ddb8c9d",
-   "headline": "Deadly attacks kill over 10 and injure 70 in Ukraine’s Zaporizhzhia",
-   "summary": "More than ten people were killed and over seventy injured in a series of attacks on the southeastern Ukrainian city of Zaporizhzhia, according to the UN aid coordination office. The violence is part of the ongoing conflict affecting the region and draws international concern.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Eastern Europe"
-   ],
-   "inside": "Residents of Zaporizhzhia suffered deaths, injuries, damage to homes and infrastructure, and heightened fear and disruption to daily life.",
-   "beyond": "The attacks intensify the Ukraine‑Russia conflict, prompting regional security worries and influencing diplomatic and aid responses from other nations.",
-   "category": "Conflict",
-   "importance": 68,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
-    }
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "updated": "2026-12-21T23:01:35.157522+00:00"
-  },
-  {
-   "id": "1f105dc2f5e5",
-   "headline": "UN warns of real risk of security vacuum as peacekeepers prepare to leave Lebanon",
-   "summary": "The UN’s peacekeeping chief said a security vacuum in Lebanon is a real possibility once the UNIFIL mandate expires at the end of the month. The withdrawal could destabilise Lebanon and heighten tensions along its borders.",
-   "country": "Lebanon",
-   "regions": [
-    "Israel",
-    "Syria",
-    "Middle East"
-   ],
-   "inside": "Lebanese citizens could face increased insecurity, potential clashes, and a decline in public safety as the UN peacekeeping presence ends.",
-   "beyond": "Neighbouring Israel and Syria may experience heightened border tensions and possible spill‑over of violence, affecting regional stability.",
-   "category": "Politics & law",
-   "importance": 70,
-   "confidence": 8,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
-    }
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "updated": "2026-12-21T23:01:35.157522+00:00"
-  },
-  {
-   "id": "26b4787947cd",
-   "headline": "UN agencies warn of imminent famine in parts of South Sudan",
-   "summary": "United Nations agencies have projected that famine will affect three areas of Jonglei State in South Sudan by late March. Humanitarian officials have urged donors to rapidly boost funding and called for unhindered aid access to the affected zones.",
-   "country": "South Sudan",
-   "regions": [],
-   "inside": "Residents in three areas of Jonglei State face severe starvation and life-threatening food shortages unless humanitarian access and aid are immediately expanded.",
-   "beyond": "",
-   "category": "Health",
-   "importance": 55,
-   "confidence": 8,
-   "scores": {
-    "scale": 5,
-    "severity": 9,
-    "cross_border": 1,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-07-2025-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Famine projected in three areas of South Sudan by March",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
-    }
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "updated": "2026-12-21T23:01:35.157522+00:00"
   }
  ]
 }
