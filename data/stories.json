@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-29T02:58:22.256924+00:00",
+ "updated": "2026-12-29T12:34:01.830973+00:00",
  "stories": [
+  {
+   "id": "c4793b052bb9",
+   "headline": "Democrats seek war‑powers limits after US airstrikes on Cuba",
+   "summary": "U.S. Democrats are introducing legislation to curb war powers and military funding after President Trump ordered airstrikes on a shipyard in Havana, citing inadequate justification. The move reflects growing congressional concern over executive military authority and raises tensions between the United States and Cuba.",
+   "country": "United States",
+   "regions": [
+    "Cuba",
+    "Caribbean",
+    "Latin America"
+   ],
+   "inside": "American voters may see changes to how future military actions are authorized and funded, while Cuban citizens face the threat of further attacks and heightened insecurity.",
+   "beyond": "The strikes strain U.S.–Cuba relations and could destabilize the broader Caribbean region, prompting reactions from neighboring governments and international partners.",
+   "category": "Politics & law",
+   "importance": 72,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 6
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+    }
+   ],
+   "published": "2026-12-29T01:41:10+00:00",
+   "updated": "2026-12-29T12:34:01.830973+00:00"
+  },
+  {
+   "id": "001932d87db1",
+   "headline": "Storm kills three and leaves hundreds of thousands without power on US East Coast",
+   "summary": "A powerful storm swept the eastern seaboard of the United States, killing three people as trees fell in Virginia and New York. The storm knocked down power lines, leaving hundreds of thousands of homes and businesses without electricity and caused widespread travel disruptions after the Christmas holiday.",
+   "country": "United States",
+   "regions": [],
+   "inside": "Residents experienced power outages, blocked roads, and dangerous conditions as fallen trees and heavy snow disrupted daily life, with three fatalities reported.",
+   "beyond": "",
+   "category": "Climate & disasters",
+   "importance": 54,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 7,
+    "cross_border": 1,
+    "durability": 4
+   },
+   "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=69d44a686c5bd8b7af14987237057dfa",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "At least three killed as powerful storm batters US east coast",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-29T03:38:53+00:00",
+   "updated": "2026-12-29T12:34:01.830973+00:00"
+  },
+  {
+   "id": "7beb67562313",
+   "headline": "Global protests erupt over US strikes on Cuba",
+   "summary": "Demonstrations took place in capitals around the world condemning recent US military strikes on Havana. Protesters waved Cuban flags and called for an end to the attacks, showing broad international solidarity with Cuba.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "France",
+    "Global"
+   ],
+   "inside": "Cuban citizens are directly exposed to the US strikes, facing potential casualties, damage to infrastructure and heightened insecurity in daily life.",
+   "beyond": "The strikes strain US‑Cuba relations, provoke diplomatic criticism, and have sparked protests across multiple countries, influencing regional stability and foreign policy debates.",
+   "category": "Conflict",
+   "importance": 64,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/8d961366-0375-11f2-8a98-595a5dbdf734/w:1024/p:16x9/EN-20261229-110910-111039-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+     "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Thousands protest worldwide against US strikes on Cuba",
+     "url": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba"
+    }
+   ],
+   "published": "2026-12-29T07:05:12+00:00",
+   "updated": "2026-12-29T12:34:01.830973+00:00"
+  },
+  {
+   "id": "c21f1fc1a830",
+   "headline": "UK says it cannot back US military strike on Cuba",
+   "summary": "The British foreign secretary said the United Kingdom will not support a US military strike on Cuba, stressing a focus on de‑escalation and diplomatic solutions. The statement comes as the United States begins an operation against Havana, heightening tensions in the region and prompting diplomatic discussions.",
+   "country": "Cuba",
+   "regions": [
+    "United Kingdom",
+    "United States",
+    "Latin America"
+   ],
+   "inside": "The US strike threatens Cuban civilians, infrastructure and basic rights, putting many lives at risk and potentially causing widespread damage.",
+   "beyond": "Britain's refusal to back the attack could strain US‑UK relations and influence the stance of other allies, affecting regional stability and diplomatic dynamics across the Atlantic.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+    }
+   ],
+   "published": "2026-12-29T11:23:03+00:00",
+   "updated": "2026-12-29T12:34:01.830973+00:00"
+  },
+  {
+   "id": "e643e4668019",
+   "headline": "UN Deputy Secretary‑General urges peace, security and early recovery in Haiti",
+   "summary": "The UN Deputy Secretary‑General visited Haiti and reaffirmed UN solidarity, calling for stability amid the country's deepening security, political and humanitarian crisis. The appeal emphasizes the need for peace, security measures and early recovery efforts to address the suffering of the Haitian population.",
+   "country": "Haiti",
+   "regions": [
+    "Dominican Republic",
+    "Caribbean region",
+    "United States",
+    "Canada"
+   ],
+   "inside": "Haitians are confronting widespread insecurity, political deadlock and a humanitarian emergency, and the UN call aims to improve safety, governance and aid delivery for millions of residents.",
+   "beyond": "Stabilising Haiti can reduce refugee flows and spill‑over violence in the Caribbean, and it influences international aid commitments and regional security cooperation.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 3,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169084"
+    }
+   ],
+   "published": "2026-12-29T12:00:00+00:00",
+   "updated": "2026-12-29T12:34:01.830973+00:00"
+  },
   {
    "id": "ede7930cee6b",
    "headline": "US military strikes Cuban shipyard, prompting Cuban defiance",
@@ -2801,90 +2988,6 @@
    ],
    "published": "2026-12-22T12:00:00+00:00",
    "updated": "2026-12-22T15:53:16.146404+00:00"
-  },
-  {
-   "id": "097b179cab6b",
-   "headline": "Saddam Haftar succeeds his father as commander of Libya's eastern forces",
-   "summary": "Saddam Haftar has taken over leadership of the eastern Libyan National Army, replacing his father Khalifa Haftar. The transition may shape Libya's reunification efforts and influence the country's ongoing conflict dynamics.",
-   "country": "Libya",
-   "regions": [
-    "Egypt",
-    "Tunisia",
-    "Sudan",
-    "Middle East"
-   ],
-   "inside": "Libyans in eastern Libya will experience continuity of Haftar's military leadership, affecting security, political prospects, and daily life in the region.",
-   "beyond": "Neighboring countries monitor the shift for possible impacts on border security and regional power balances, especially amid broader North African instability.",
-   "category": "Conflict",
-   "importance": 58,
-   "confidence": 7,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 4,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1024/p:16x9/AP26166348007107.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-     "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-     "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-21T14:01:14+00:00",
-   "updated": "2026-12-22T06:44:45.827312+00:00"
-  },
-  {
-   "id": "4b22e57b360d",
-   "headline": "Israeli Prime Minister Gadi Eisenkot to meet President Donald Trump in Florida to reset bilateral ties",
-   "summary": "Israel's new prime minister Gadi Eisenkot will meet U.S. President Donald Trump at Mar‑a‑Lago, aiming to repair relations strained under Benjamin Netanyahu and amid the Gaza conflict. The meeting signals a potential shift in U.S. policy toward Israel and the broader Middle East.",
-   "country": "Israel",
-   "regions": [
-    "United States",
-    "Palestinian territories",
-    "Middle East"
-   ],
-   "inside": "Israelis anticipate that a refreshed U.S. partnership could affect military aid, diplomatic backing, and the government's handling of the Gaza war.",
-   "beyond": "U.S. involvement may influence regional stability, aid flows to Gaza, and the broader geopolitical balance in the Middle East.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Eisenkot leaves for first meeting with President Trump",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-22T02:05:19+00:00",
-   "updated": "2026-12-22T06:44:45.827312+00:00"
   }
  ]
 }
