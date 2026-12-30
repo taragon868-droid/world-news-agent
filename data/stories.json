@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-30T02:42:12.608272+00:00",
+ "updated": "2026-12-30T11:53:38.383340+00:00",
  "stories": [
+  {
+   "id": "5e1c0e5d45b6",
+   "headline": "UN chief urges halt to US strikes in Cuba and calls for restraint",
+   "summary": "UN Secretary‑General Antonio Guterres appealed to stop any further military action in Cuba after recent US strikes, urging maximum restraint at an emergency Security Council meeting. The calls were echoed by protests in Amsterdam condemning the US intervention.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Netherlands",
+    "Caribbean region",
+    "Global"
+   ],
+   "inside": "Cuban residents face the threat of escalating conflict, possible casualties, and disruption to daily life and the economy.",
+   "beyond": "The United States faces growing diplomatic criticism, while European protests signal broader international pressure and concerns about regional stability.",
+   "category": "Conflict",
+   "importance": 70,
+   "confidence": 7,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 7,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/501edd3a-03a5-11f2-be9c-c96e65c7c051/w:1024/p:16x9/EN-20261229-160854-161903-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+     "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Amsterdam protesters condemn US military strikes on Cuba",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-29T16:48:03+00:00",
+   "updated": "2026-12-30T11:53:38.383340+00:00"
+  },
+  {
+   "id": "3f51d565a08d",
+   "headline": "Trump says US and Cuba holding 'extremely good' talks after US airstrikes",
+   "summary": "President Donald Trump announced that talks with Cuban officials are progressing well following recent US airstrikes on the island. The discussions are being conducted hourly as regional leaders watch, while countries such as Iran and North Korea have voiced reactions to the strike.",
+   "country": "United States",
+   "regions": [
+    "Cuba",
+    "Latin America",
+    "Iran",
+    "North Korea"
+   ],
+   "inside": "Cuban citizens are directly impacted by the airstrikes and the ensuing diplomatic negotiations, while Americans see their government's foreign‑policy actions and security posture shift.",
+   "beyond": "The incident draws attention from other Latin American nations, prompts condemnation from the UN Security Council, and elicits statements from Iran and North Korea, affecting broader regional and global diplomatic dynamics.",
+   "category": "Politics & law",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+    }
+   ],
+   "published": "2026-12-30T03:20:20+00:00",
+   "updated": "2026-12-30T11:53:38.383340+00:00"
+  },
   {
    "id": "604172a0e09d",
    "headline": "U.S. defends Cuba missile strike at UN Security Council amid international criticism",
@@ -2718,86 +2798,6 @@
    ],
    "published": "2026-12-23T12:00:00+00:00",
    "updated": "2026-12-23T18:59:43.826212+00:00"
-  },
-  {
-   "id": "a8bbcfcfd313",
-   "headline": "Russian missile and drone strikes kill civilians in Ukraine ahead of planned Christmas ceasefire",
-   "summary": "Russian forces launched missile and drone attacks on Kyiv and Zaporizhzhia, killing at least ten civilians and cutting power to thousands of residents. The assaults came hours before a three‑day Christmas ceasefire was scheduled to begin, highlighting the fragility of any pause in fighting.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "Poland",
-    "European Union",
-    "NATO"
-   ],
-   "inside": "Ukrainian civilians suffered deaths, injuries, loss of electricity and damage to homes, deepening fear and hardship amid the holiday season.",
-   "beyond": "The attacks heighten security concerns across Europe, strain diplomatic efforts for a ceasefire, and reinforce NATO’s focus on the Russia‑Ukraine conflict.",
-   "category": "Conflict",
-   "importance": 80,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 9,
-    "cross_border": 8,
-    "durability": 8
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-    },
-    {
-     "name": "BBC News",
-     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-    }
-   ],
-   "published": "2026-12-23T09:22:23+00:00",
-   "updated": "2026-12-23T11:29:20.756727+00:00"
-  },
-  {
-   "id": "e398d944daa7",
-   "headline": "Hezbollah supporters block major roads in Beirut, paralyzing traffic",
-   "summary": "Supporters of Hezbollah staged coordinated roadblocks across Beirut, shutting down bridges, highways and the main route to the international airport. The protests are part of an anti‑government wave as Lebanon seeks to disarm the Iran‑backed group, causing near‑total traffic paralysis in the capital.",
-   "country": "Lebanon",
-   "regions": [],
-   "inside": "Residents and commuters in Beirut face severe disruption to daily travel, commerce and access to the airport, while businesses suffer losses from the shutdown.",
-   "beyond": "",
-   "category": "Politics & law",
-   "importance": 54,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 6,
-    "cross_border": 3,
-    "durability": 5
-   },
-   "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
-    }
-   ],
-   "published": "2026-12-23T06:07:12+00:00",
-   "updated": "2026-12-23T11:29:20.756727+00:00"
   }
  ]
 }
