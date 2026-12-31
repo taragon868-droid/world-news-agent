@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-31T17:54:57.113577+00:00",
+ "updated": "2026-12-31T23:37:25.145780+00:00",
  "stories": [
+  {
+   "id": "29f7d0f631e7",
+   "headline": "Cuban President Denounces US Military Strike on Havana Shipyard",
+   "summary": "Cuban President Miguel Díaz-Canel stated that Cuba will remain defiant following a US military bombing of a shipyard in Havana. In response to heightened tensions after the attack, the US embassy has advised American citizens in Cuba to consider departing.",
+   "country": "Cuba",
+   "regions": [
+    "United States"
+   ],
+   "inside": "Residents face direct security risks from a military strike in Havana, while American citizens in the country have been urged to consider leaving.",
+   "beyond": "The military strike marks a significant escalation in hostilities between the United States and Cuba.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+    }
+   ],
+   "published": "2026-12-30T16:12:12+00:00",
+   "updated": "2026-12-31T23:37:25.145780+00:00"
+  },
+  {
+   "id": "e6705c51dd2c",
+   "headline": "Cuba stations troops and anti‑aircraft guns in Havana after US naval strike",
+   "summary": "Following a US air strike on a naval shipyard in Havana, Cuban authorities deployed armored vehicles and anti‑aircraft guns in the capital. President Miguel Diaz‑Canel called for respectful dialogue, while citizens observed the heightened military presence.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean"
+   ],
+   "inside": "Cuban residents see armored vehicles and anti‑aircraft guns in central Havana, raising concerns about safety and the possibility of further escalation.",
+   "beyond": "The incident heightens tensions between Cuba and the United States and could affect regional security across the Caribbean.",
+   "category": "Politics & law",
+   "importance": 63,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 6,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Cuba deploys military vehicle in Havana after US strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+     "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+    }
+   ],
+   "published": "2026-12-31T18:16:35+00:00",
+   "updated": "2026-12-31T23:37:25.145780+00:00"
+  },
+  {
+   "id": "b1ff2501edfc",
+   "headline": "Trump appoints EPA chief Lee Zeldin as acting US ambassador to the United Nations",
+   "summary": "President Trump named EPA administrator Lee Zeldin to serve as acting US ambassador to the UN, replacing Mike Waltz who is moving to the White House press secretary role. The appointment could alter the United States' diplomatic posture and influence at the United Nations. The change signals a reshuffling of senior officials within the Trump administration.",
+   "country": "United States",
+   "regions": [
+    "United Nations member states"
+   ],
+   "inside": "The appointment changes who represents the United States at the UN, potentially affecting how US policies and priorities are presented in multilateral forums.",
+   "beyond": "Other countries may experience shifts in US positions on UN resolutions, climate agreements, and security matters, influencing international negotiations and collaborations.",
+   "category": "Politics & law",
+   "importance": 58,
+   "confidence": 9,
+   "scores": {
+    "scale": 6,
+    "severity": 5,
+    "cross_border": 7,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=050f18d09936fd34e5d7c7d4848c5076",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+    }
+   ],
+   "published": "2026-12-31T22:27:48+00:00",
+   "updated": "2026-12-31T23:37:25.145780+00:00"
+  },
+  {
+   "id": "08f23fb1fd72",
+   "headline": "Escalating Violence in Sudan’s Gedaref State Displaces Civilians",
+   "summary": "The UN humanitarian office reports that fighting in Sudan’s eastern Gedaref state is intensifying, causing civilian deaths and a surge in displacement. The unrest threatens regional stability and humanitarian conditions.",
+   "country": "Sudan",
+   "regions": [
+    "South Sudan",
+    "Ethiopia",
+    "Chad"
+   ],
+   "inside": "Residents of Gedaref are being killed, injured, and forced to abandon their homes, losing access to food, water and basic services.",
+   "beyond": "The growing displacement could spill across borders, creating refugee flows and security pressures for neighboring countries.",
+   "category": "Conflict",
+   "importance": 64,
+   "confidence": 6,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 4,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+    }
+   ],
+   "published": "2026-12-31T12:00:00+00:00",
+   "updated": "2026-12-31T23:37:25.145780+00:00"
+  },
+  {
+   "id": "f3bb4e4f91b9",
+   "headline": "UN Human Rights Office Condemns Ongoing Violence and Displacement in Gaza and West Bank",
+   "summary": "The United Nations human rights office issued a condemnation on Thursday regarding continuous violence occurring in the Occupied Palestinian Territory. The statement highlighted persistent killings, forced displacement, and human rights abuses affecting residents across Gaza and the West Bank.",
+   "country": "Palestine",
+   "regions": [],
+   "inside": "Palestinians living in Gaza and the West Bank face ongoing deadly violence, forced displacement from their homes, and violations of their rights.",
+   "beyond": "",
+   "category": "Conflict",
+   "importance": 66,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 2,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Gaza and West Bank: Palestinians still facing death and violence",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169096"
+    }
+   ],
+   "published": "2026-12-31T12:00:00+00:00",
+   "updated": "2026-12-31T23:37:25.145780+00:00"
+  },
   {
    "id": "dfae56851528",
    "headline": "US Enacts Multi-Year Ban on Chinese Automobile Sales",
@@ -2430,113 +2606,6 @@
    ],
    "published": "2026-12-25T00:33:24+00:00",
    "updated": "2026-12-25T13:47:43.154567+00:00"
-  },
-  {
-   "id": "7503fdb05904",
-   "headline": "Brief Christmas truce starts in Ukraine following deadly Russian strikes",
-   "summary": "A fragile 48-hour holiday ceasefire between Ukraine and Russia has taken effect following lethal Russian drone and missile bombardments. Front-line troops remain on high alert amid mutual skepticism about whether the temporary truce will hold.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "United States"
-   ],
-   "inside": "Residents and front-line soldiers experience a brief, tense pause in fighting after strikes killed at least a dozen people, though troops remain prepared to respond to potential violations.",
-   "beyond": "The truce involves international diplomatic pressure, with US President Donald Trump publicly urging both nations to honor the temporary halt in combat.",
-   "category": "Conflict",
-   "importance": 64,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 7,
-    "cross_border": 7,
-    "durability": 3
-   },
-   "image": "https://s.france24.com/media/display/da9f980a-ff86-11f1-a57a-b345180e84f4/w:1024/p:16x9/EN-20261224-110153-110344-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
-    },
-    {
-     "name": "BBC News",
-     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-24T11:03:44+00:00",
-   "updated": "2026-12-24T22:55:58.135292+00:00"
-  },
-  {
-   "id": "1d21dfdbfde2",
-   "headline": "Trump Considers Potential US Military Action Against Cuba",
-   "summary": "According to France 24, US President Donald Trump stated he will decide in the next couple of weeks whether military operations against Cuba are necessary. BBC News reported that discussions and speculation regarding potential American military action against the island nation have been growing.",
-   "country": "Cuba",
-   "regions": [
-    "United States"
-   ],
-   "inside": "Residents of Cuba face uncertainty as the United States contemplates whether to initiate military operations in the country.",
-   "beyond": "Any prospective military action would directly involve the United States military and significantly impact relations between the two countries.",
-   "category": "Conflict",
-   "importance": 68,
-   "confidence": 7,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 8,
-    "durability": 6
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Trump says weighing whether Cuba military action necessary",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
-    }
-   ],
-   "published": "2026-12-24T19:30:36+00:00",
-   "updated": "2026-12-24T22:55:58.135292+00:00"
-  },
-  {
-   "id": "1172a9602ffd",
-   "headline": "UN rights chief urges United States to halt plan to deport Somali refugees",
-   "summary": "United Nations human rights chief Volker Türk has expressed alarm over a United States plan to deport Somali refugees who lack permanent resident status. Türk called on the US government to halt the proposed deportations.",
-   "country": "United States",
-   "regions": [
-    "Somalia"
-   ],
-   "inside": "Somali refugees residing in the US without permanent residency face the threat of removal and loss of legal protection.",
-   "beyond": "The US policy would affect Somalia through the return of deported refugees.",
-   "category": "Migration",
-   "importance": 52,
-   "confidence": 7,
-   "scores": {
-    "scale": 4,
-    "severity": 6,
-    "cross_border": 6,
-    "durability": 5
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169073"
-    }
-   ],
-   "published": "2026-12-24T12:00:00+00:00",
-   "updated": "2026-12-24T22:55:58.135292+00:00"
   }
  ]
 }
