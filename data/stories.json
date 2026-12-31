@@ -1,6 +1,233 @@
 {
- "updated": "2026-12-30T11:53:38.383340+00:00",
+ "updated": "2026-12-30T23:55:51.379835+00:00",
  "stories": [
+  {
+   "id": "ec9b88a33e96",
+   "headline": "US President Defends Airstrikes on Havana Shipyard Amid Reported Bilateral Talks",
+   "summary": "According to reporting from France 24 and The Guardian, US President Donald Trump defended military strikes on a Cuban naval shipyard in Havana, asserting the facility was producing weapons and aiming to counter regional communism. The outlets note that the action drew international condemnation, even as Trump stated that Secretary of State Marco Rubio was holding talks with unnamed Cuban officials.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Caribbean",
+    "Latin America",
+    "Iran"
+   ],
+   "inside": "A naval shipyard and military facility in Havana sustained airstrikes, directly affecting Cuban military infrastructure.",
+   "beyond": "The US military action prompted widespread international condemnation and heightened geopolitical tensions across Latin America and the Caribbean.",
+   "category": "Conflict",
+   "importance": 76,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://s.france24.com/media/display/67c0641a-0443-11f2-8acf-595a5dbdf734/w:1024/p:16x9/EN-20261230-110131-110313-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
+     "url": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba"
+    },
+    {
+     "name": "France 24",
+     "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+     "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks"
+    },
+    {
+     "name": "France 24",
+     "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+    }
+   ],
+   "published": "2026-12-30T11:34:03+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
+  {
+   "id": "cf8586da1281",
+   "headline": "Trump defends controversial US strike on Cuba amid doubts over alleged weapons program",
+   "summary": "President Donald Trump justified a recent US bombing of Havana by claiming Cuba was producing powerful weapons, some allegedly for Iran. Experts and the international community have questioned the validity of those claims, leading to widespread condemnation.",
+   "country": "Cuba",
+   "regions": [
+    "United States",
+    "Iran",
+    "Latin America"
+   ],
+   "inside": "Cuban civilians face potential casualties, damage to infrastructure, and heightened insecurity as a result of the US bombing of Havana.",
+   "beyond": "The strike strains US‑Cuba relations, raises regional tensions across the Americas, and could impact US‑Iran dynamics if the alleged weapons link is taken seriously.",
+   "category": "Conflict",
+   "importance": 68,
+   "confidence": 8,
+   "scores": {
+    "scale": 7,
+    "severity": 8,
+    "cross_border": 6,
+    "durability": 5
+   },
+   "image": "https://s.france24.com/media/display/89bff5ca-0444-11f2-ba50-b345180e84f4/w:1024/p:16x9/EN-20261230-120124-120348-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
+    },
+    {
+     "name": "NPR",
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+    }
+   ],
+   "published": "2026-12-30T11:38:11+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
+  {
+   "id": "6ab29b8ffef4",
+   "headline": "Snapchat parent agrees to $500 million US child‑safety settlement and new teen screen‑time limits",
+   "summary": "Snap Inc. has agreed to pay up to $500 million to settle US child‑safety claims. The company will also roll out new safeguards, including daily screen‑time caps for teenagers in several states. The settlement aims to improve safety and reduce excessive use among young users.",
+   "country": "United States",
+   "regions": [],
+   "inside": "Teenagers and their families in the United States will see new daily screen‑time limits on Snapchat and may benefit from programs funded by the settlement.",
+   "beyond": "The settlement could set a precedent for child‑safety regulations that other tech firms and countries might consider adopting.",
+   "category": "Politics & law",
+   "importance": 52,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 2,
+    "durability": 5
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+    }
+   ],
+   "published": "2026-12-30T18:02:06+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
+  {
+   "id": "5dfe900b76ad",
+   "headline": "Hundreds of thousands displaced in Yemen as crisis deepens",
+   "summary": "The UN migration agency reports that more than 450,000 people have been displaced in Yemen since early August, an increase of over 53,000 in three weeks. The surge adds to already dire conditions in the region, while a WHO funding shortfall threatens health services globally.",
+   "country": "Yemen",
+   "regions": [
+    "Gaza",
+    "Global"
+   ],
+   "inside": "Yemenis are being forced to abandon their homes, facing severe humanitarian needs and heightened insecurity as displacement numbers climb.",
+   "beyond": "The growing displacement pressures neighboring states and underscores regional instability, while the WHO funding crisis could limit health aid worldwide.",
+   "category": "Conflict",
+   "importance": 74,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
+    }
+   ],
+   "published": "2026-12-29T12:00:00+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
+  {
+   "id": "1627b754ec7f",
+   "headline": "Ebola outbreak in DRC exceeds 14,000 cases and 7,000 deaths",
+   "summary": "The Democratic Republic of the Congo's health authorities have recorded more than 14,000 confirmed Ebola cases and over 7,000 deaths across eight provinces. The epidemic continues to overwhelm local health services and raises concerns about further regional spread.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [
+    "Uganda",
+    "Rwanda",
+    "Burundi",
+    "South Sudan",
+    "Central African Republic"
+   ],
+   "inside": "Congolese citizens are confronting a severe health crisis with high mortality, strained medical facilities, and movement restrictions in affected provinces.",
+   "beyond": "Neighboring countries risk imported cases and are likely to increase surveillance, border controls, and preparedness measures to prevent spread.",
+   "category": "Health",
+   "importance": 65,
+   "confidence": 8,
+   "scores": {
+    "scale": 6,
+    "severity": 8,
+    "cross_border": 5,
+    "durability": 7
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169090"
+    }
+   ],
+   "published": "2026-12-30T12:00:00+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
+  {
+   "id": "150a274c4578",
+   "headline": "UN pledges continued support to Lebanon as peacekeeping mission withdraws",
+   "summary": "The United Nations announced it will maintain assistance to Lebanon after its long‑standing peacekeeping force departs. The statement signals ongoing political and humanitarian backing for the country.",
+   "country": "Lebanon",
+   "regions": [
+    "Israel",
+    "Syria",
+    "Middle East"
+   ],
+   "inside": "Lebanese citizens may face a security gap with the peacekeepers leaving and will rely on UN support for stability and aid.",
+   "beyond": "The withdrawal could affect neighboring Israel and Syria, with potential spill‑over of instability and diplomatic implications across the region.",
+   "category": "Politics & law",
+   "importance": 61,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 5,
+    "durability": 6
+   },
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-01-2026-UNIFIL-Lebanon-03.jpg/image560x340cropped.jpg",
+   "image_credit": "UN News",
+   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+   "sources": [
+    {
+     "name": "UN News",
+     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
+    }
+   ],
+   "published": "2026-12-30T12:00:00+00:00",
+   "updated": "2026-12-30T23:55:51.379835+00:00"
+  },
   {
    "id": "5e1c0e5d45b6",
    "headline": "UN chief urges halt to US strikes in Cuba and calls for restraint",
@@ -2623,181 +2850,6 @@
    ],
    "published": "2026-12-23T12:00:00+00:00",
    "updated": "2026-12-24T00:22:43.092242+00:00"
-  },
-  {
-   "id": "f832080bea56",
-   "headline": "Kenya declared Ebola‑free after 42 days with no new cases",
-   "summary": "Kenya's health ministry announced the country is free of Ebola after a 42‑day period without new infections, ending an outbreak that began in October and caused nine cases and two deaths linked to a traveler from the Democratic Republic of Congo. The declaration underscores improvements in border screening and the nation's public‑health response.",
-   "country": "Kenya",
-   "regions": [
-    "Democratic Republic of Congo",
-    "Uganda",
-    "East Africa"
-   ],
-   "inside": "Kenyan residents faced a health emergency with two deaths and heightened surveillance, prompting stricter border checks and public‑health measures across the country.",
-   "beyond": "Neighboring DRC and Uganda intensified their own border screening and health alerts to prevent further spread, and regional partners monitored the situation closely.",
-   "category": "Health",
-   "importance": 57,
-   "confidence": 9,
-   "scores": {
-    "scale": 5,
-    "severity": 7,
-    "cross_border": 6,
-    "durability": 4
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-23T11:09:01+00:00",
-   "updated": "2026-12-23T18:59:43.826212+00:00"
-  },
-  {
-   "id": "be4005ef9027",
-   "headline": "UN Secretary‑General urges peace as millions endure war during holiday season",
-   "summary": "UN Secretary‑General António Guterres called for an end to conflict, stressing that peace cannot be a seasonal gesture. He highlighted that millions of people are living through war while many around the world celebrate Christmas and the New Year.",
-   "country": "Global",
-   "regions": [
-    "Conflict‑affected countries worldwide"
-   ],
-   "inside": "Millions of civilians in war‑torn nations are experiencing violence, displacement and loss during the holiday period.",
-   "beyond": "The appeal may shape diplomatic initiatives, humanitarian aid and peace‑building efforts across the international community.",
-   "category": "Conflict",
-   "importance": 74,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 9,
-    "cross_border": 5,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169064"
-    }
-   ],
-   "published": "2026-12-23T12:00:00+00:00",
-   "updated": "2026-12-23T18:59:43.826212+00:00"
-  },
-  {
-   "id": "a1b89af4986b",
-   "headline": "UN reports Iran's repression of protests has intensified a year after crackdown",
-   "summary": "A UN Independent International Fact-Finding Mission says Iran's violent repression of nationwide protests over economic hardship has continued and grown more intense nearly a year after the original crackdown. The report highlights ongoing human‑rights violations and a tightening of state control.",
-   "country": "Iran",
-   "regions": [
-    "Middle East",
-    "Gulf Cooperation Council"
-   ],
-   "inside": "Iranians face heightened arrests, use of force, and restrictions on freedoms as the government intensifies its crackdown on dissent.",
-   "beyond": "The repression risks worsening Iran's diplomatic relations with neighboring states and the broader international community, potentially affecting regional stability.",
-   "category": "Politics & law",
-   "importance": 68,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 8,
-    "cross_border": 4,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Iran: Repression intensifies a year after protest crackdown",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169062"
-    }
-   ],
-   "published": "2026-12-23T12:00:00+00:00",
-   "updated": "2026-12-23T18:59:43.826212+00:00"
-  },
-  {
-   "id": "65eb12f4b770",
-   "headline": "UN reports 380,000 people displaced in Sudan as conflict escalates",
-   "summary": "UN agencies say fighting in Sudan's Darfur, Kordofan and Blue Nile states continues to drive mass displacement, with 380,000 people forced to flee and entire communities cut off from humanitarian aid. The escalation creates colossal humanitarian needs across the affected regions.",
-   "country": "Sudan",
-   "regions": [],
-   "inside": "Sudanese civilians are being forced from their homes, losing access to essential aid and facing heightened safety risks as fighting intensifies.",
-   "beyond": "",
-   "category": "Conflict",
-   "importance": 60,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 2,
-    "durability": 7
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
-    }
-   ],
-   "published": "2026-12-23T12:00:00+00:00",
-   "updated": "2026-12-23T18:59:43.826212+00:00"
-  },
-  {
-   "id": "cb201eb7d685",
-   "headline": "Kenya declared Ebola‑free by WHO, urges continued vigilance",
-   "summary": "The World Health Organization praised Kenya for completing 42 days without a confirmed Ebola case, declaring the country free of the disease. WHO also warned that the nation must stay alert as Ebola continues to circulate in the wider region.",
-   "country": "Kenya",
-   "regions": [
-    "Uganda",
-    "Tanzania",
-    "South Sudan",
-    "Democratic Republic of the Congo",
-    "Somalia"
-   ],
-   "inside": "Kenyan citizens can resume normal daily activities, travel and trade with reduced fear of Ebola, though health authorities advise continued monitoring and rapid response capacity.",
-   "beyond": "Kenya's Ebola‑free status lowers regional transmission risk and may ease travel restrictions for neighboring East African nations, prompting them to maintain strong surveillance to prevent re‑introduction.",
-   "category": "Health",
-   "importance": 59,
-   "confidence": 9,
-   "scores": {
-    "scale": 8,
-    "severity": 6,
-    "cross_border": 4,
-    "durability": 5
-   },
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
-   "image_credit": "UN News",
-   "image_link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "sources": [
-    {
-     "name": "UN News",
-     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
-    }
-   ],
-   "published": "2026-12-23T12:00:00+00:00",
-   "updated": "2026-12-23T18:59:43.826212+00:00"
   }
  ]
 }
