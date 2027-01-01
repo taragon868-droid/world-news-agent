@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-01T06:56:01.061451+00:00",
+ "updated": "2027-01-01T16:42:39.829740+00:00",
  "stories": [
+  {
+   "id": "097da07faddc",
+   "headline": "Israeli airstrikes kill dozens of Palestinians in Gaza amid new government",
+   "summary": "Israeli forces have carried out airstrikes in Gaza that killed at least 14‑18 Palestinians, including children and multiple members of a single family, marking the deadliest day since Prime Minister Gadi Eisenkot took office. The attacks continue despite the recent change in Israel’s leadership and raise concerns about escalating violence in the region.",
+   "country": "Israel",
+   "regions": [
+    "Palestinian territories",
+    "West Bank",
+    "Middle East"
+   ],
+   "inside": "Residents of Gaza have suffered significant loss of life, injuries, and destruction of homes, deepening an already severe humanitarian crisis.",
+   "beyond": "The violence heightens regional tensions, risks spillover into neighboring countries, and strains diplomatic relations across the Middle East.",
+   "category": "Conflict",
+   "importance": 80,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 9,
+    "cross_border": 7,
+    "durability": 8
+   },
+   "image": "https://s.france24.com/media/display/47724b88-05d8-11f2-bfb6-595a5dbdf734/w:1024/p:16x9/EN-20270101-120423-120743-CS.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "14 killed in Israeli strikes on Gaza",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
+    },
+    {
+     "name": "France 24",
+     "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+    },
+    {
+     "name": "BBC News",
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2027-01-01T11:43:12+00:00",
+   "updated": "2027-01-01T16:42:39.829740+00:00"
+  },
+  {
+   "id": "c2b0ad074917",
+   "headline": "Oil prices surge as Trump weighs new strike on Iran",
+   "summary": "Reports that President Trump discussed a large‑scale assault on Iran with national‑security officials have pushed Brent crude up more than 6%, putting the benchmark on track for a 45% annual gain. The prospect of renewed conflict in the Strait of Hormuz is driving market anxiety and higher fuel costs worldwide.",
+   "country": "United States",
+   "regions": [
+    "Iran",
+    "Global oil markets",
+    "Middle East",
+    "Europe",
+    "Asia"
+   ],
+   "inside": "U.S. consumers could see higher gasoline and heating costs, and the country may face the political and military fallout of a potential conflict.",
+   "beyond": "Higher oil prices will affect economies worldwide, while heightened tensions risk destabilising the Middle East and disrupting global trade routes.",
+   "category": "Politics & law",
+   "importance": 81,
+   "confidence": 7,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    },
+    {
+     "name": "BBC News",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-31T17:05:15+00:00",
+   "updated": "2027-01-01T16:42:39.829740+00:00"
+  },
   {
    "id": "8020f86b46e2",
    "headline": "US raises tariffs on Canadian cars and automotive parts to 35%",
@@ -2552,139 +2642,6 @@
    ],
    "published": "2026-12-25T10:48:41+00:00",
    "updated": "2026-12-25T19:50:47.867435+00:00"
-  },
-  {
-   "id": "4268b720ef85",
-   "headline": "Ukraine and Russia observe first holiday ceasefire amid mutual accusations of violations",
-   "summary": "A US‑brokered 48‑hour Christmas truce between Ukraine and Russia began with both sides reporting violations but no major attacks. The pause is largely holding, yet the broader conflict remains deadlocked and casualties continue to be reported.",
-   "country": "Ukraine",
-   "regions": [
-    "Russia",
-    "United States",
-    "Europe",
-    "NATO"
-   ],
-   "inside": "Ukrainians experience a brief reduction in large‑scale assaults during the 48‑hour window, but still face artillery, drone fire and civilian casualties, affecting safety and displacement.",
-   "beyond": "The ceasefire’s stability influences regional security dynamics, NATO and US diplomatic efforts, and signals to other nations the risk of wider escalation.",
-   "category": "Conflict",
-   "importance": 84,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 7,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
-    },
-    {
-     "name": "France 24",
-     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
-    },
-    {
-     "name": "France 24",
-     "title": "Kyiv, Moscow trade blame over ceasefire violations",
-     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-    },
-    {
-     "name": "BBC News",
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Russia says ceasefire holding as both sides report thousands of violations",
-     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-24T15:54:34+00:00",
-   "updated": "2026-12-25T13:47:43.154567+00:00"
-  },
-  {
-   "id": "a8aae0cb413c",
-   "headline": "Peru landslide kills dozens as heavy rains continue",
-   "summary": "Heavy rains linked to the El Nino phenomenon triggered a landslide in Peru that destroyed homes, a highway and buried vehicles, killing at least 64 people. Rescue operations are ongoing, marking the second major landslide in the country within weeks.",
-   "country": "Peru",
-   "regions": [],
-   "inside": "The disaster has caused significant loss of life, destroyed homes and infrastructure, and left many residents displaced while rescue teams work to recover victims.",
-   "beyond": "The event is tied to the El Nino climate pattern, which can bring similar extreme weather to other countries in the region, raising concerns about broader regional impacts.",
-   "category": "Climate & disasters",
-   "importance": 52,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 7,
-    "cross_border": 2,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "Peru landslide death toll jumps as rescue efforts continue",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-24T13:07:54+00:00",
-   "updated": "2026-12-25T13:47:43.154567+00:00"
-  },
-  {
-   "id": "a6231a97974c",
-   "headline": "Trump to sign bill restricting Chinese access to advanced U.S. AI chips",
-   "summary": "President Trump announced he will sign legislation that limits the export of advanced AI chips and related equipment to China, while retaining discretion over specific sales. The measure, already passed by Congress, is intended to curb China's AI capabilities and has broad implications for U.S.-China technology competition.",
-   "country": "United States",
-   "regions": [
-    "China",
-    "global technology markets"
-   ],
-   "inside": "U.S. chip manufacturers and national security agencies will see tighter export controls, affecting sales and supply chains within the United States.",
-   "beyond": "Chinese AI firms will face reduced access to cutting‑edge chips, potentially slowing their development and altering global tech supply dynamics.",
-   "category": "Economy & trade",
-   "importance": 76,
-   "confidence": 9,
-   "scores": {
-    "scale": 6,
-    "severity": 8,
-    "cross_border": 9,
-    "durability": 8
-   },
-   "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
-   "image_credit": "The Guardian",
-   "image_link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-    },
-    {
-     "name": "NPR",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    }
-   ],
-   "published": "2026-12-25T00:33:24+00:00",
-   "updated": "2026-12-25T13:47:43.154567+00:00"
   }
  ]
 }
