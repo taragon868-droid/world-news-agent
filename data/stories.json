@@ -1,6 +1,43 @@
 {
- "updated": "2027-01-01T16:42:39.829740+00:00",
+ "updated": "2027-01-01T23:38:38.230079+00:00",
  "stories": [
+  {
+   "id": "04cdca0372d5",
+   "headline": "DR Congo Government and Rebel Groups Agree to Month-Long Humanitarian Truce",
+   "summary": "The government of the Democratic Republic of the Congo has agreed to a one-month humanitarian ceasefire with rebel groups in the eastern region. The truce aims to facilitate aid delivery to civilians caught in the fighting and assist efforts to contain a deadly Ebola outbreak.",
+   "country": "Democratic Republic of the Congo",
+   "regions": [
+    "Rwanda"
+   ],
+   "inside": "Civilians caught in the conflict zone may receive humanitarian assistance and improved access to health measures aimed at controlling Ebola.",
+   "beyond": "The agreement involves Rwanda-backed rebel groups, directly touching on regional security dynamics between DR Congo and its neighbors.",
+   "category": "Conflict",
+   "importance": 56,
+   "confidence": 7,
+   "scores": {
+    "scale": 6,
+    "severity": 7,
+    "cross_border": 4,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    },
+    {
+     "name": "France 24",
+     "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+    }
+   ],
+   "published": "2027-01-01T15:49:49+00:00",
+   "updated": "2027-01-01T23:38:38.230079+00:00"
+  },
   {
    "id": "097da07faddc",
    "headline": "Israeli airstrikes kill dozens of Palestinians in Gaza amid new government",
@@ -2570,78 +2607,6 @@
    ],
    "published": "2026-12-25T12:00:00+00:00",
    "updated": "2026-12-25T23:59:53.140400+00:00"
-  },
-  {
-   "id": "6cc525514830",
-   "headline": "Severe floods in Kinshasa kill at least 115 and displace thousands",
-   "summary": "Heavy rains caused days of flooding in Kinshasa, the capital of the Democratic Republic of the Congo, resulting in at least 115 deaths and affecting more than 5,600 households. Dozens are missing and many residents suffered injuries from drowning, electrocution, and building collapses.",
-   "country": "Democratic Republic of the Congo",
-   "regions": [],
-   "inside": "Residents of Kinshasa faced loss of life, injuries, and the destruction of homes, with thousands of households left without shelter or basic services.",
-   "beyond": "",
-   "category": "Climate & disasters",
-   "importance": 60,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 3,
-    "durability": 5
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-   "image_credit": "BBC News",
-   "image_link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    {
-     "name": "BBC News",
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
-    }
-   ],
-   "published": "2026-12-24T23:14:26+00:00",
-   "updated": "2026-12-25T19:50:47.867435+00:00"
-  },
-  {
-   "id": "3e68168e8c05",
-   "headline": "Bangladesh tightens border security amid fears of former PM Sheikh Hasina's return",
-   "summary": "Bangladesh is on high alert as authorities reinforce border controls in anticipation of ousted Prime Minister Sheikh Hasina possibly re-entering from India. The prospect has sparked protests, especially in her stronghold of Gopalganj, raising concerns about unrest and regional tensions.",
-   "country": "Bangladesh",
-   "regions": [
-    "India"
-   ],
-   "inside": "People across Bangladesh, particularly supporters and opponents of Hasina, face heightened security measures, protests, and potential disruptions to daily life as the government prepares for her possible return.",
-   "beyond": "India may experience increased border scrutiny and diplomatic strain as Bangladesh tightens security to manage or prevent Hasina's crossing.",
-   "category": "Politics & law",
-   "importance": 66,
-   "confidence": 7,
-   "scores": {
-    "scale": 8,
-    "severity": 7,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": null,
-   "image_credit": null,
-   "image_link": null,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
-    },
-    {
-     "name": "DW",
-     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "published": "2026-12-25T10:48:41+00:00",
-   "updated": "2026-12-25T19:50:47.867435+00:00"
   }
  ]
 }
