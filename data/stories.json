@@ -1,6 +1,85 @@
 {
- "updated": "2026-12-31T23:37:25.145780+00:00",
+ "updated": "2027-01-01T06:56:01.061451+00:00",
  "stories": [
+  {
+   "id": "8020f86b46e2",
+   "headline": "US raises tariffs on Canadian cars and automotive parts to 35%",
+   "summary": "US President Donald Trump has escalated trade tensions with Canada by increasing tariffs on imported Canadian passenger vehicles and auto parts from 25% to 35%. While the increase stops short of earlier threats to double the duties, it reignites a simmering dispute between the two trading partners. Experts indicate that the new levies threaten to disrupt the heavily integrated North American automotive industry.",
+   "country": "Canada",
+   "regions": [
+    "United States"
+   ],
+   "inside": "Canadian automakers and parts suppliers face significantly higher export costs to their primary market, putting pressure on manufacturing operations and industry employment.",
+   "beyond": "The tariff hike escalates cross-border trade friction and threatens to disrupt supply chains throughout the broader North American automotive sector.",
+   "category": "Economy & trade",
+   "importance": 70,
+   "confidence": 9,
+   "scores": {
+    "scale": 7,
+    "severity": 6,
+    "cross_border": 8,
+    "durability": 7
+   },
+   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-31T23:20:27+00:00",
+   "updated": "2027-01-01T06:56:01.061451+00:00"
+  },
+  {
+   "id": "8dd571177b26",
+   "headline": "US Seeks to Evacuate Citizens From Cuba Following Travel Disruption and Military Action",
+   "summary": "According to reports from The Guardian and BBC News, Donald Trump announced that the US government is working to evacuate Americans stranded in Cuba after commercial flights were halted following a US strike on a naval shipyard. The reports note that Trump cited security concerns, including alleged intelligence regarding potential threats to his Florida property.",
+   "country": "Cuba",
+   "regions": [
+    "United States"
+   ],
+   "inside": "People in Cuba, including visiting Americans, are experiencing halted commercial flights and the fallout from a military strike on a naval shipyard.",
+   "beyond": "US citizens remain stranded abroad, while US authorities and leadership are managing diplomatic and security tensions involving Cuba and claims related to Israeli intelligence.",
+   "category": "Conflict",
+   "importance": 58,
+   "confidence": 6,
+   "scores": {
+    "scale": 5,
+    "severity": 6,
+    "cross_border": 7,
+    "durability": 5
+   },
+   "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d",
+   "image_credit": "The Guardian",
+   "image_link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    },
+    {
+     "name": "BBC News",
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-31T20:27:00+00:00",
+   "updated": "2027-01-01T06:56:01.061451+00:00"
+  },
   {
    "id": "29f7d0f631e7",
    "headline": "Cuban President Denounces US Military Strike on Havana Shipyard",
