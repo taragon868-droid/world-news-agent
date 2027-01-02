@@ -1,6 +1,145 @@
 {
- "updated": "2027-01-02T06:17:14.286130+00:00",
+ "updated": "2027-01-02T15:20:51.824816+00:00",
  "stories": [
+  {
+   "id": "474e49f92a18",
+   "headline": "Renewed US‑Israeli strikes on Iran spark regional tension and global concern",
+   "summary": "The United States and Israel have launched a new wave of attacks against Iran, prompting an Iranian response and drawing condemnation from countries worldwide. The escalation raises the risk of a broader conflict that could affect millions across the Americas and the Middle East throughout 2027.",
+   "country": "Iran",
+   "regions": [
+    "United States",
+    "Israel",
+    "Venezuela",
+    "Cuba",
+    "Middle East"
+   ],
+   "inside": "Iranian civilians face the threat of airstrikes, possible casualties, and disruption to daily life and the economy as the country responds to the attacks.",
+   "beyond": "The United States, Israel, and other nations risk being drawn into a wider confrontation, with potential impacts on regional stability, global oil markets, and diplomatic relations.",
+   "category": "Conflict",
+   "importance": 81,
+   "confidence": 8,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 7
+   },
+   "image": null,
+   "image_credit": null,
+   "image_link": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "The year ahead: What the world can expect in 2027",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+    },
+    {
+     "name": "NPR",
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "World reacts to renewed US-Israeli attacks on Iran",
+     "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "title": "Trump holds news conference on renewed attacks on Iran",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+    }
+   ],
+   "published": "2027-01-01T05:00:00+00:00",
+   "updated": "2027-01-02T15:20:51.824816+00:00"
+  },
+  {
+   "id": "66cb3f01041c",
+   "headline": "US drops largest non‑nuclear bomb on Iranian island, raising regional tensions",
+   "summary": "The United States used a GBU-43 \"Mother of All Bombs\" on Iran's Farsi island, marking only the second combat deployment of the weapon. The strike can cause extensive damage locally and is likely to heighten US‑Iran tensions throughout the Middle East.",
+   "country": "Iran",
+   "regions": [
+    "United States",
+    "Middle East",
+    "Gulf states"
+   ],
+   "inside": "Residents of the Iranian island face massive destruction, potential casualties and displacement as the 10‑ton bomb detonates within a 150‑metre radius.",
+   "beyond": "The attack escalates US‑Iran hostilities, potentially affecting regional security, oil markets and diplomatic relations across the Middle East and beyond.",
+   "category": "Conflict",
+   "importance": 65,
+   "confidence": 8,
+   "scores": {
+    "scale": 5,
+    "severity": 7,
+    "cross_border": 8,
+    "durability": 6
+   },
+   "image": "https://s.france24.com/media/display/e6118002-0695-11f2-b69f-b345180e84f4/w:1024/p:16x9/AFP-20260201-STK109888M-v1-HighRes-AMassiveOrdnanceAirBlastMoabWeaponIsPrepared.jpg",
+   "image_credit": "France 24",
+   "image_link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+   "sources": [
+    {
+     "name": "France 24",
+     "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+     "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran"
+    },
+    {
+     "name": "BBC News",
+     "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+     "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2027-01-02T11:05:05+00:00",
+   "updated": "2027-01-02T15:20:51.824816+00:00"
+  },
+  {
+   "id": "74c69e453201",
+   "headline": "US and Israeli strikes on Iran spark regional retaliation and widespread travel disruption",
+   "summary": "Coordinated strikes by the United States and Israel against Iran have led to retaliatory missile and drone attacks across at least eight Middle Eastern countries. Hostilities and explosions have affected locations in the Gulf, with US military bases and embassies targeted. The conflict has triggered major aviation disruptions, forcing airlines to cancel flights across the region.",
+   "country": "Iran",
+   "regions": [
+    "Israel",
+    "Saudi Arabia",
+    "Bahrain",
+    "Oman",
+    "Qatar",
+    "United Arab Emirates",
+    "Jordan",
+    "Kuwait"
+   ],
+   "inside": "People in Iran are directly impacted by renewed waves of US and Israeli military strikes across the country.",
+   "beyond": "Neighboring Gulf and Middle Eastern nations are experiencing retaliatory missile strikes near embassies and military bases, alongside widespread flight cancellations disrupting regional travel.",
+   "category": "Conflict",
+   "importance": 82,
+   "confidence": 9,
+   "scores": {
+    "scale": 8,
+    "severity": 8,
+    "cross_border": 9,
+    "durability": 8
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
+   "image_credit": "BBC News",
+   "image_link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "How fresh attacks on Iran by US and Israel have unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
+     "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Tehran retaliates: more than eight countries hit after US-Israel attacks on Iran",
+     "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran"
+    }
+   ],
+   "published": "2027-01-02T11:15:04+00:00",
+   "updated": "2027-01-02T15:20:51.824816+00:00"
+  },
   {
    "id": "79730323f917",
    "headline": "US and Israel conduct new air strikes on Iran, prompting regional retaliation",
@@ -2367,154 +2506,6 @@
    ],
    "published": "2026-12-26T15:42:01+00:00",
    "updated": "2026-12-26T18:52:22.554592+00:00"
-  },
-  {
-   "id": "2d1078a6391a",
-   "headline": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
-   "summary": "An attack by Boko Haram on a Chadian military patrol in the Lake Chad basin killed 56 soldiers and wounded 145, while the Chadian army reported killing more than 200 militants. The incident is part of a broader resurgence of jihadist violence affecting several West African nations.",
-   "country": "Chad",
-   "regions": [
-    "Nigeria",
-    "Niger",
-    "Lake Chad basin",
-    "Cameroon"
-   ],
-   "inside": "The heavy casualties weaken Chad's security forces and heighten fear among communities near the Lake Chad border, directly impacting daily safety and stability.",
-   "beyond": "The strike highlights the growing jihadist threat across the Lake Chad region, prompting security concerns and potential spill‑over effects for neighboring Nigeria, Niger and other bordering states.",
-   "category": "Conflict",
-   "importance": 70,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 6,
-    "durability": 7
-   },
-   "image": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    },
-    {
-     "name": "BBC News",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Chad says 56 soldiers killed in Boko Haram attack",
-     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-    }
-   ],
-   "published": "2026-12-26T07:15:13+00:00",
-   "updated": "2026-12-26T13:04:30.415671+00:00"
-  },
-  {
-   "id": "1a63a2680dcc",
-   "headline": "Ebola outbreak in DR Congo kills over 7,000 people",
-   "summary": "The Democratic Republic of Congo's 17th Ebola outbreak has surpassed 7,000 deaths, making it the deadliest on record. The disease spreads in the conflict‑ridden North Kivu province, where limited surveillance and ongoing fighting hinder containment. No approved vaccine or treatment exists for this strain, raising regional health concerns.",
-   "country": "DR Congo",
-   "regions": [
-    "Uganda",
-    "Rwanda",
-    "Burundi",
-    "South Sudan",
-    "East Africa"
-   ],
-   "inside": "More than 7,000 Congolese have died, overwhelming local health facilities and leaving many communities without adequate care or disease monitoring.",
-   "beyond": "The high fatality rate and porous borders risk spreading Ebola to neighboring East African nations, potentially straining regional health systems and prompting international response.",
-   "category": "Health",
-   "importance": 81,
-   "confidence": 9,
-   "scores": {
-    "scale": 9,
-    "severity": 9,
-    "cross_border": 6,
-    "durability": 8
-   },
-   "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
-    },
-    {
-     "name": "DW",
-     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Ebola death toll surpasses 7,000 in DR Congo",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
-    }
-   ],
-   "published": "2026-12-26T10:12:49+00:00",
-   "updated": "2026-12-26T13:04:30.415671+00:00"
-  },
-  {
-   "id": "335b4067857e",
-   "headline": "El Niño-triggered landslides kill over 70 in Peru and 17 in Ecuador",
-   "summary": "Heavy rains linked to a strong El Niño event caused deadly landslides in southeastern Peru and northwestern Ecuador. The mudslide in Peru left 73 dead and about 60 missing, while Ecuador reported at least 17 fatalities. The disasters have disrupted transport routes and displaced many residents.",
-   "country": "Peru",
-   "regions": [
-    "Ecuador"
-   ],
-   "inside": "In Peru, the mudslide buried a highway, killing dozens and leaving many families searching for missing relatives, while Ecuador’s landslides caused deaths and damage in the Esmeraldas region.",
-   "beyond": "The extreme El Niño conditions are affecting weather patterns across Latin America, raising concerns for neighboring countries about similar flood and landslide risks.",
-   "category": "Climate & disasters",
-   "importance": 66,
-   "confidence": 9,
-   "scores": {
-    "scale": 7,
-    "severity": 8,
-    "cross_border": 5,
-    "durability": 6
-   },
-   "image": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
-   "image_credit": "France 24",
-   "image_link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-   "sources": [
-    {
-     "name": "France 24",
-     "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-     "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
-    },
-    {
-     "name": "The Guardian",
-     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-    },
-    {
-     "name": "France 24",
-     "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-     "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
-    },
-    {
-     "name": "France 24",
-     "title": "Peru mudslide death toll rises to 73",
-     "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
-    }
-   ],
-   "published": "2026-12-25T18:45:39+00:00",
-   "updated": "2026-12-26T13:04:30.415671+00:00"
   }
  ]
 }
